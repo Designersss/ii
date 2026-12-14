@@ -1,0 +1,1 @@
+matrix=12288 states=896,128,0,9920,1248,96,0, arithmetic=6534 manual=28 PASS

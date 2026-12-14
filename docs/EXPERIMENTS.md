@@ -107,3 +107,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-07.4
 [Исходник, адаптер FOLIO, отчёт и журналы](../experiments/R07-4/README.md). C++20, seed 229989802 после локальной заморозки, 60 миров, 192000 состояний PASS, direct 4457/timeless 130124 mismatches, 4991+4991 proof checks, 141 stale rejected. p50/p99 derive 32 states+DAG 7421/55413 ns vs state-only scan 4667/11287, proof recheck 7131/55844, RSS полного процесса 1792 КиБ. FOLIO v0.0 public validation: 5/204 supported, 3/5 II vs classical 5/5, full correct/all 3/204, не полный языковой тест. UBSan PASS. R07.2 criterion, wider logic, full memory, LLM/ProofWriter/FEVER остаются открытыми. Далее R08.
+
+## R-08.1
+[Исходник, отчёт и журналы](../experiments/R08-1/README.md). C++20, 12288 сравнений допуска, статуса, значения и бюджета, 6534 арифметические проверки, 28 ручных, UBSan PASS. Неизменённые R07.1/R07.3. Фиксированный диспетчер, RSS процесса 1664 КиБ, latency NOT RUN. Не внешний benchmark, не адаптивность. R08.2 следующий.
