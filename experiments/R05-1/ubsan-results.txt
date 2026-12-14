@@ -1,0 +1,2 @@
+cases=28224 solved=1225 unknown=22491 budget=980 unverified=3528 rejected_candidates=392 invalid_inputs=3 edge_checks=3
+PASS
