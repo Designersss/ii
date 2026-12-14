@@ -1,0 +1,3 @@
+oracle_checks=1000 known=323 unknown=464 overflow=213 budget_checks=25000 invalid_rejected=3
+shared_depth=18 memo_visits=19 memo_hits=18 repeated_visits=524287 result=262144
+PASS
