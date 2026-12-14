@@ -1,0 +1,3 @@
+semantic_controls=PASS rejected_operations=8
+objects=3000 unknown=750 known=1453 conflict=797 oracle_checks=3000
+PASS
