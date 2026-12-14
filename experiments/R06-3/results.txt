@@ -1,0 +1,28 @@
+fit_equivalence_checks=513 revision_controls=PASS conflict_control=PASS snapshot_control=PASS statuses=PASS missing_revision=PASS
+base ambiguous=91 correct=2789 expanded=0 full=38 hypotheses=100 hypothesis=2789 observations=1440 refused=283 tasks=48 unavailable=192 learn_s=0.026133 predict_s=0.002446 snapshot_bytes=20245 total_s=0.034121
+base absolute correct=256 wrong=0 refused=0 full=4 expanded=0
+base affine correct=256 wrong=0 refused=0 full=4 expanded=0
+base alternating correct=256 wrong=0 refused=0 full=4 expanded=0
+base clamp correct=55 wrong=0 refused=201 full=0 expanded=0
+base cubic correct=256 wrong=0 refused=0 full=4 expanded=0
+base floor correct=231 wrong=0 refused=25 full=3 expanded=0
+base mixed correct=235 wrong=0 refused=21 full=3 expanded=0
+base quadratic correct=256 wrong=0 refused=0 full=4 expanded=0
+base quartic correct=256 wrong=0 refused=0 full=4 expanded=0
+base remainder correct=256 wrong=0 refused=0 full=4 expanded=0
+base sign_shift correct=220 wrong=0 refused=36 full=0 expanded=0
+base wide_affine correct=256 wrong=0 refused=0 full=4 expanded=0
+expand ambiguous=91 correct=2981 expanded=3 full=41 hypotheses=103 hypothesis=2981 observations=1440 refused=91 tasks=48 learn_s=0.038718 predict_s=0.002155 snapshot_bytes=20320 total_s=0.095012
+expand absolute correct=256 wrong=0 refused=0 full=4 expanded=0
+expand affine correct=256 wrong=0 refused=0 full=4 expanded=0
+expand alternating correct=256 wrong=0 refused=0 full=4 expanded=0
+expand clamp correct=247 wrong=0 refused=9 full=3 expanded=3
+expand cubic correct=256 wrong=0 refused=0 full=4 expanded=0
+expand floor correct=231 wrong=0 refused=25 full=3 expanded=0
+expand mixed correct=235 wrong=0 refused=21 full=3 expanded=0
+expand quadratic correct=256 wrong=0 refused=0 full=4 expanded=0
+expand quartic correct=256 wrong=0 refused=0 full=4 expanded=0
+expand remainder correct=256 wrong=0 refused=0 full=4 expanded=0
+expand sign_shift correct=220 wrong=0 refused=36 full=0 expanded=0
+expand wide_affine correct=256 wrong=0 refused=0 full=4 expanded=0
+seed=70601 PASS
