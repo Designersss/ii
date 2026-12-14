@@ -14,6 +14,6 @@
 
 ## Текущие задачи
 
-- [#1 — Импорт исторических экспериментов](https://github.com/Designersss/ii/issues/1) (исходники и логи ещё не загружены; контрольные суммы: [ARCHIVE-MANIFEST](docs/ARCHIVE-MANIFEST.md)).
+- [#1 — Исторические эксперименты](https://github.com/Designersss/ii/issues/1): результаты и контрольные суммы зафиксированы; перенос исторических исходников и архивов отменён по решению владельца.
 - [#2 — R-03.7: итоговая проверка масштабирования](https://github.com/Designersss/ii/issues/2).
 - [#3 — R-04: элементарные когнитивные операции](https://github.com/Designersss/ii/issues/3).
