@@ -104,3 +104,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-07.3
 [Исходник, отчёт и журналы](../experiments/R07-3/README.md). C++20, неизменённый Memory R07.1, 40 синтетических миров, 81920 status checks, 20684 proof checks PASS. 17360 повторных проверок при asof+1: 16296 сохранены, 1064 отклонены. Ручные контроли альтернатив, конфликтов, истечения и поддельных ссылок; UBSan PASS. RSS всего процесса 1664 КиБ, elapsed 0.14 с. Не latency запроса, не официальный benchmark, ограниченный ациклический фрагмент. R07.4 следующий.
+
+## R-07.4
+[Исходник, адаптер FOLIO, отчёт и журналы](../experiments/R07-4/README.md). C++20, seed 229989802 после локальной заморозки, 60 миров, 192000 состояний PASS, direct 4457/timeless 130124 mismatches, 4991+4991 proof checks, 141 stale rejected. p50/p99 derive 32 states+DAG 7421/55413 ns vs state-only scan 4667/11287, proof recheck 7131/55844, RSS полного процесса 1792 КиБ. FOLIO v0.0 public validation: 5/204 supported, 3/5 II vs classical 5/5, full correct/all 3/204, не полный языковой тест. UBSan PASS. R07.2 criterion, wider logic, full memory, LLM/ProofWriter/FEVER остаются открытыми. Далее R08.

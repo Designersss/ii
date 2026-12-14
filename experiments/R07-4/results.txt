@@ -1,0 +1,5 @@
+seed=229989802 worlds=60 snapshots=6000 checks=192000 states=160681/21731/7847/1741 direct_wrong=4457 timeless_wrong=130124 direct_false_assertions=564 timeless_false_assertions=88075 proof_checks=4991 skipped_no_proof=1009 stale_rejected=141 retained=4850 goal_support_lost=128 PASS
+derive_all_32_with_proofs n=6000 p50_p95_p99_ns=7421/10415/55413
+scan_all_32_states_only n=6000 p50_p95_p99_ns=4667/5388/11287
+verify_one_proof_including_rederive n=4991 p50_p95_p99_ns=7131/10726/55844
+record_count=18720 rule_count=3720 antecedents=7476 logical_wire_bytes_calculated=616140 (not serialized; excludes index, code and runtime)

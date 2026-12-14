@@ -47,3 +47,6 @@ R07.1: сначала формальная модель свидетельств
 
 ## Первый внешний структурированный пилот R07.2
 [Spectrum Population](https://github.com/totucuong/spectrum/tree/77628c14251f3078b83a505260d71e46ec56775b/data/population) реально проверен на подготовленной выборке (293 объекта), локальный split, не официальный leaderboard. [Отчёт и ограничения](../experiments/R07-2/README.md). Отдельно научные ориентиры Data Fusion и Selective Classification. FEVER/ProofWriter остаются NOT RUN; найденные HF structured mirrors — кандидаты, не проверенная замена официального набора.
+
+## R07.4: FOLIO
+[Han et al. EMNLP 2024](https://aclanthology.org/2024.emnlp-main.1229/), версия v0.0 validation (204). Формальный режим A: 5/204 поддерживаемых; II 3/5, классический перебор 5/5, 199 unsupported. [Отчёт](../experiments/R07-4/README.md). Не официальный языковой benchmark и не сопоставимо с рейтингами LLM. Учесть [аудит аннотаций](https://arxiv.org/abs/2606.02837). Внешние FEVER/ProofWriter/LLM остаются NOT RUN.
