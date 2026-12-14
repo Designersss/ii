@@ -1,0 +1,5 @@
+source_rows 699 unique 699 entities 405 groups 391 properties {31: 89, 279: 548, 361: 23, 527: 39}
+raw_tsv_bytes 16183 raw_with_metadata_bytes 16671 gzip_bytes 3699 derived_subclass 27 derived_instance 25
+Fixed bytes 8876 build_ns 458467 load_ns 100214 p50_p95_p99_ns [2514, 3115, 14302] hits 7137 queries 12000 roundtrip 699 inference_checks 810 rebuild_ns 434841 PASS
+Compact bytes 6252 build_ns 604912 load_ns 41534 p50_p95_p99_ns [3135, 4797, 7532] hits 7137 queries 12000 roundtrip 699 inference_checks 810 rebuild_ns 592854 PASS
+classification is relative to the projected positive graph; missing edges are unknown, not false. PASS
