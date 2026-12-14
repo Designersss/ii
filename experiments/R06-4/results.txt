@@ -1,0 +1,10 @@
+budget=16 mode=cold correct=512 full=8 observations=768 other_refused=512 pair_refused=2048 refused=2560 single_correct=512 tasks=48
+budget=16 mode=transfer correct=1920 full=30 observations=768 other_refused=512 pair_correct=1408 pair_refused=640 refused=1152 single_correct=512 tasks=48
+budget=16 mode=handcrafted correct=1920 full=30 observations=768 other_refused=512 pair_correct=1408 pair_refused=640 refused=1152 single_correct=512 tasks=48
+budget=16 cold_s=0.055985 transfer_extra_s=0.005520 cold_predict_s=0.001684 transfer_predict_s=0.003246 handcrafted_extra_s=0.003839 handcrafted_predict_s=0.002367 composed=22
+budget=30 mode=cold correct=512 full=8 observations=1440 other_refused=512 pair_refused=2048 refused=2560 single_correct=512 tasks=48
+budget=30 mode=transfer correct=2560 full=40 observations=1440 other_refused=512 pair_correct=2048 refused=512 single_correct=512 tasks=48
+budget=30 mode=handcrafted correct=2560 full=40 observations=1440 other_refused=512 pair_correct=2048 refused=512 single_correct=512 tasks=48
+budget=30 cold_s=0.054321 transfer_extra_s=0.008960 cold_predict_s=0.001555 transfer_predict_s=0.007597 handcrafted_extra_s=0.005402 handcrafted_predict_s=0.002781 composed=32
+sources=6 source_observations=180 source_checks=768 source_s=0.001300 source_bytes=2115 shared_bytes=22399 inline_bytes=44058
+snapshot_checks=3072 immutable_reference=PASS rank_controls=PASS seed=70641 PASS
