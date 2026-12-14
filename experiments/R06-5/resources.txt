@@ -1,0 +1,7 @@
+active-resources.txt rss_kib=99740 user_s=6.04 sys_s=0.10 elapsed_s=5.74 exit=0
+expand-resources.txt rss_kib=97300 user_s=0.98 sys_s=0.12 elapsed_s=0.70 exit=0
+handcrafted-resources.txt rss_kib=97296 user_s=1.06 sys_s=0.09 elapsed_s=0.74 exit=0
+native-resources.txt rss_kib=8400 user_s=0.34 sys_s=0.01 elapsed_s=0.36 exit=0
+passive-resources.txt rss_kib=98840 user_s=2.70 sys_s=0.11 elapsed_s=2.41 exit=0
+polynomial-resources.txt rss_kib=97040 user_s=1.07 sys_s=0.13 elapsed_s=0.80 exit=0
+transfer-resources.txt rss_kib=97300 user_s=1.06 sys_s=0.12 elapsed_s=0.78 exit=0
