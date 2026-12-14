@@ -1,0 +1,3 @@
+semantic_controls=PASS rejected_operations=9
+objects=100 concepts=10 known_memberships=348 membership_checks=1000 label_identity_checks=100
+PASS
