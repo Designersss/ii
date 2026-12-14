@@ -1,0 +1,24 @@
+R04-2
+semantic_controls=PASS rejected_operations=8
+objects=3000 unknown=750 known=1453 conflict=797 oracle_checks=3000
+PASS
+R04-3
+semantic_controls=PASS rejected_operations=8
+objects=40 relations=3 oracle_checks=4800 unknown=1184 true=1188 false=1235 conflict=1193
+PASS
+R04-4
+semantic_controls=PASS rejected_operations=11
+events=100 record_checks=100 order_checks=10000 unknown=4071 before=2436 after=2436 overlap=1057
+PASS
+R04-5
+semantic_controls=PASS rejected_operations=7
+models=100 oracle_checks=25600 observation_checks=12800 intervention_checks=12800
+PASS
+R04-6
+semantic_controls=PASS rejected_operations=5 forged_proofs_rejected=4
+models=200 entailment_checks=1600 proved=1215 unknown=385 proof_checks=1215 budget_checks=1600
+PASS
+R04-7
+semantic_controls=PASS rejected_operations=6 forged_proofs_rejected=1
+models=200 snapshots=600 state_checks=3600 proof_checks=4896 unknown=462 positive=703 negative=677 conflict=1758
+PASS
