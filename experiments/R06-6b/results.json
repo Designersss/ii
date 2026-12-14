@@ -1,0 +1,266 @@
+{
+  "sources": [
+    {
+      "name": "bridges",
+      "sha": "45253df35368db6768ff4e874bc7eae52197f1f2",
+      "bytes": 112704,
+      "rows": 4473,
+      "valid": 4473,
+      "rejected": []
+    },
+    {
+      "name": "countries",
+      "sha": "f74db6962abb39cc647983b652342836aa94318a",
+      "bytes": 118525,
+      "rows": 7933,
+      "valid": 7933,
+      "rejected": []
+    },
+    {
+      "name": "domesticatedanimals",
+      "sha": "322f559a20adc5de01a1457c3944966ecfdeb323",
+      "bytes": 490563,
+      "rows": 21000,
+      "valid": 21000,
+      "rejected": []
+    },
+    {
+      "name": "films",
+      "sha": "daf632cb649b629631acb1057c0e280ce16d4658",
+      "bytes": 295396,
+      "rows": 12454,
+      "valid": 12454,
+      "rejected": []
+    },
+    {
+      "name": "incorporatedplaces",
+      "sha": "1b43d2354a4ee8a6a85a439e47d8d8fdea8f98f1",
+      "bytes": 622120,
+      "rows": 30876,
+      "valid": 30875,
+      "rejected": [
+        {
+          "line": 1,
+          "value": "h\tr\tt"
+        }
+      ]
+    }
+  ],
+  "scales": [
+    {
+      "files": 2,
+      "input_valid": 12406,
+      "unique": 12401,
+      "deduplicated": 5,
+      "multi_source": 0,
+      "entities": 3422,
+      "properties": 52,
+      "groups": 5140,
+      "queries": 20000,
+      "hits": 10281,
+      "formats": {
+        "fixed": {
+          "bytes": 161689,
+          "build_ms": 4,
+          "open_ms": 0,
+          "batch_ms": [
+            51,
+            55,
+            50,
+            55,
+            52
+          ],
+          "checksum": 306656577796,
+          "update_ms": 4,
+          "revised_bytes": 161712,
+          "roundtrip": 12401,
+          "group_checks": 5140,
+          "query_checks": 20000,
+          "revision_checks": 12401
+        },
+        "group": {
+          "bytes": 91125,
+          "build_ms": 10,
+          "open_ms": 0,
+          "batch_ms": [
+            59,
+            58,
+            58,
+            64,
+            55
+          ],
+          "checksum": 306656577796,
+          "update_ms": 12,
+          "revised_bytes": 91164,
+          "roundtrip": 12401,
+          "group_checks": 5140,
+          "query_checks": 20000,
+          "revision_checks": 12401
+        },
+        "block32": {
+          "bytes": 57129,
+          "build_ms": 10,
+          "open_ms": 0,
+          "batch_ms": [
+            307,
+            306,
+            297,
+            319,
+            281
+          ],
+          "checksum": 306656577796,
+          "update_ms": 9,
+          "revised_bytes": 57172,
+          "roundtrip": 12401,
+          "group_checks": 5140,
+          "query_checks": 20000,
+          "revision_checks": 12401
+        }
+      }
+    },
+    {
+      "files": 3,
+      "input_valid": 33406,
+      "unique": 33401,
+      "deduplicated": 5,
+      "multi_source": 0,
+      "entities": 12277,
+      "properties": 64,
+      "groups": 20177,
+      "queries": 20000,
+      "hits": 10226,
+      "formats": {
+        "fixed": {
+          "bytes": 434784,
+          "build_ms": 12,
+          "open_ms": 0,
+          "batch_ms": [
+            63,
+            62,
+            59,
+            52,
+            51
+          ],
+          "checksum": 303100042703,
+          "update_ms": 10,
+          "revised_bytes": 434807,
+          "roundtrip": 33401,
+          "group_checks": 20177,
+          "query_checks": 20000,
+          "revision_checks": 33401
+        },
+        "group": {
+          "bytes": 339467,
+          "build_ms": 47,
+          "open_ms": 0,
+          "batch_ms": [
+            72,
+            74,
+            71,
+            68,
+            66
+          ],
+          "checksum": 303100042703,
+          "update_ms": 46,
+          "revised_bytes": 339506,
+          "roundtrip": 33401,
+          "group_checks": 20177,
+          "query_checks": 20000,
+          "revision_checks": 33401
+        },
+        "block32": {
+          "bytes": 197036,
+          "build_ms": 37,
+          "open_ms": 0,
+          "batch_ms": [
+            298,
+            285,
+            293,
+            324,
+            361
+          ],
+          "checksum": 303100042703,
+          "update_ms": 36,
+          "revised_bytes": 197079,
+          "roundtrip": 33401,
+          "group_checks": 20177,
+          "query_checks": 20000,
+          "revision_checks": 33401
+        }
+      }
+    },
+    {
+      "files": 5,
+      "input_valid": 76735,
+      "unique": 76206,
+      "deduplicated": 529,
+      "multi_source": 0,
+      "entities": 27986,
+      "properties": 115,
+      "groups": 40777,
+      "queries": 20000,
+      "hits": 10144,
+      "formats": {
+        "fixed": {
+          "bytes": 991424,
+          "build_ms": 21,
+          "open_ms": 0,
+          "batch_ms": [
+            73,
+            61,
+            58,
+            59,
+            59
+          ],
+          "checksum": 215840550497,
+          "update_ms": 21,
+          "revised_bytes": 991448,
+          "roundtrip": 76206,
+          "group_checks": 40777,
+          "query_checks": 20000,
+          "revision_checks": 76206
+        },
+        "group": {
+          "bytes": 704013,
+          "build_ms": 87,
+          "open_ms": 0,
+          "batch_ms": [
+            73,
+            64,
+            80,
+            64,
+            63
+          ],
+          "checksum": 215840550497,
+          "update_ms": 92,
+          "revised_bytes": 704053,
+          "roundtrip": 76206,
+          "group_checks": 40777,
+          "query_checks": 20000,
+          "revision_checks": 76206
+        },
+        "block32": {
+          "bytes": 419057,
+          "build_ms": 80,
+          "open_ms": 0,
+          "batch_ms": [
+            296,
+            301,
+            293,
+            293,
+            296
+          ],
+          "checksum": 215840550497,
+          "update_ms": 73,
+          "revised_bytes": 419101,
+          "roundtrip": 76206,
+          "group_checks": 40777,
+          "query_checks": 20000,
+          "revision_checks": 76206
+        }
+      }
+    }
+  ],
+  "clock": "Date.now milliseconds, five warm batches, not per-query latency; RSS unavailable",
+  "status": "PASS"
+}
