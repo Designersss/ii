@@ -1,0 +1,10 @@
+family=linear learn=hypothesis train_us=500.398 tried=1194 raw_correct=640 raw_total=640 verified=128 refused=0 skill_bytes=21 reference_bytes=16 snapshot_bytes=138 store_us=2.304 save_us=297.391 load_us=54.172
+family=quadratic learn=hypothesis train_us=2558.97 tried=9330 raw_correct=640 raw_total=640 verified=128 refused=0 skill_bytes=25 reference_bytes=1024 snapshot_bytes=1150 store_us=2.543 save_us=50.626 load_us=9.344
+family=cube learn=hypothesis train_us=60.621 tried=259 raw_correct=640 raw_total=640 verified=128 refused=0 skill_bytes=13 reference_bytes=1024 snapshot_bytes=1138 store_us=2.023 save_us=355.749 load_us=13.701
+bench=mixed queries=12000 answered=3600 checksum=3705304380 batch_ms=18.1343,15.4356,16.7307,14.6037,15.0399, median_ms=15.4356 cpu_ms=15.435 p50_ns=1221 p95_ns=1562 p99_ns=1592 answered_p50_ns=1493 answered_p99_ns=1603
+bench=table queries=12000 answered=3600 checksum=3705304380 batch_ms=0.15901,0.124138,0.096035,0.076716,0.069165, median_ms=0.096035 cpu_ms=0.095 p50_ns=30 p95_ns=30 p99_ns=31 answered_p50_ns=30 answered_p99_ns=31
+family=periodic learn=hypothesis train_us=96.707 tried=347 raw_correct=214 raw_total=640 verified=43 refused=85 skill_bytes=21 reference_bytes=1024 snapshot_bytes=1146 store_us=3.616 save_us=144.719 load_us=15.294
+family=shifted learn=hypothesis train_us=14.011 tried=19 raw_correct=0 raw_total=640 verified=0 refused=128 skill_bytes=13 reference_bytes=16 snapshot_bytes=130 store_us=0.581 save_us=35.113 load_us=6.53
+family=wide learn=exhausted train_us=8022.99 tried=31385 raw_correct=NA raw_total=0 verified=0 refused=128
+families=6 learned=5 raw_correct=2134 raw_total=3200 eligible=768 verified=427 refused=341 wrong_verified=0
+PASS

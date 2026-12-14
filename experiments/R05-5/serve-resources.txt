@@ -1,0 +1,20 @@
+mode=serve checksum=3705304380 PASS
+run=1 mode=serve rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
+mode=table checksum=3705304380 PASS
+run=1 mode=table rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
+mode=serve checksum=3705304380 PASS
+run=2 mode=serve rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
+mode=table checksum=3705304380 PASS
+run=2 mode=table rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
+mode=serve checksum=3705304380 PASS
+run=3 mode=serve rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
+mode=table checksum=3705304380 PASS
+run=3 mode=table rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
+mode=serve checksum=3705304380 PASS
+run=4 mode=serve rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
+mode=table checksum=3705304380 PASS
+run=4 mode=table rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
+mode=serve checksum=3705304380 PASS
+run=5 mode=serve rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
+mode=table checksum=3705304380 PASS
+run=5 mode=table rss_kib=1924 user_s=0.00 sys_s=0.00 elapsed_s=0.00 exit=0
