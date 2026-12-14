@@ -1,0 +1,2 @@
+worlds=384 oracle_checks=1536 proof_checks=2146 revision_controls=PASS
+PASS
