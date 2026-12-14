@@ -1,0 +1,27 @@
+passive correct=2810 full=39 initial=142914 learn_seconds=0.150455 observations=1440 refused=262 selection_evals=0 survivors=97 tasks=48
+active correct=2835 full=40 initial=142914 learn_seconds=3.568813 observations=1440 refused=237 selection_evals=14879164 survivors=96 tasks=48
+absolute active correct=256 wrong=0 refused=0 full=4
+absolute passive correct=256 wrong=0 refused=0 full=4
+affine active correct=256 wrong=0 refused=0 full=4
+affine passive correct=256 wrong=0 refused=0 full=4
+alternating active correct=256 wrong=0 refused=0 full=4
+alternating passive correct=256 wrong=0 refused=0 full=4
+clamp active correct=55 wrong=0 refused=201 full=0
+clamp passive correct=55 wrong=0 refused=201 full=0
+cubic active correct=256 wrong=0 refused=0 full=4
+cubic passive correct=256 wrong=0 refused=0 full=4
+floor active correct=256 wrong=0 refused=0 full=4
+floor passive correct=231 wrong=0 refused=25 full=3
+mixed active correct=256 wrong=0 refused=0 full=4
+mixed passive correct=256 wrong=0 refused=0 full=4
+quadratic active correct=256 wrong=0 refused=0 full=4
+quadratic passive correct=256 wrong=0 refused=0 full=4
+quartic active correct=256 wrong=0 refused=0 full=4
+quartic passive correct=256 wrong=0 refused=0 full=4
+remainder active correct=256 wrong=0 refused=0 full=4
+remainder passive correct=256 wrong=0 refused=0 full=4
+sign_shift active correct=220 wrong=0 refused=36 full=0
+sign_shift passive correct=220 wrong=0 refused=36 full=0
+wide_affine active correct=256 wrong=0 refused=0 full=4
+wide_affine passive correct=256 wrong=0 refused=0 full=4
+candidate_build_seconds=1.690931 total_seconds=5.660261 controls=PASS seed=70601 PASS
