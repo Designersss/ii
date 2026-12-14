@@ -1,0 +1,3 @@
+semantic_controls=PASS rejected_operations=5 forged_proofs_rejected=4
+models=200 entailment_checks=1600 proved=1215 unknown=385 proof_checks=1215 budget_checks=1600
+PASS
