@@ -1,0 +1,7 @@
+exhaustive=143360 verified=38144 unavailable=14336 budget=19200 unverified=71680 rejected=7680
+patterns=256 unknown=15 positive=1 negative=225 conflict=15
+method=0 tasks=12000 calls=31199 rejected=2401 checksum=23516 batch_ms=3.83017,5.08084,4.29337,3.68393,2.79094, median_ms=3.83017
+method=1 tasks=12000 calls=24000 rejected=0 checksum=23516 batch_ms=2.16348,2.27491,4.17142,2.26956,3.0399, median_ms=2.27491
+method=2 tasks=12000 calls=24000 rejected=0 checksum=23516 batch_ms=50.6618,45.6254,56.249,48.5803,45.5621, median_ms=48.5803
+method=3 tasks=12000 calls=24000 rejected=0 checksum=23516 batch_ms=2.40243,2.25569,2.18088,2.12605,2.10662, median_ms=2.18088
+PASS
