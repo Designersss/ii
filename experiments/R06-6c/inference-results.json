@@ -1,0 +1,37 @@
+{
+  "source": [
+    {
+      "name": "bridges",
+      "sha": "45253df35368db6768ff4e874bc7eae52197f1f2"
+    },
+    {
+      "name": "countries",
+      "sha": "f74db6962abb39cc647983b652342836aa94318a"
+    },
+    {
+      "name": "domesticatedanimals",
+      "sha": "322f559a20adc5de01a1457c3944966ecfdeb323"
+    },
+    {
+      "name": "films",
+      "sha": "daf632cb649b629631acb1057c0e280ce16d4658"
+    },
+    {
+      "name": "incorporatedplaces",
+      "sha": "1b43d2354a4ee8a6a85a439e47d8d8fdea8f98f1"
+    }
+  ],
+  "valid": 76735,
+  "excluded_header": 1,
+  "unique": 76206,
+  "entities": 27986,
+  "direct_subclass": 551,
+  "direct_instance": 137,
+  "derived_subclass": 27,
+  "derived_instance": 25,
+  "cyclic_entities": 0,
+  "closure_rounds": 3,
+  "inference_checks": 55972,
+  "synthetic_signed_controls": 448,
+  "status": "PASS"
+}

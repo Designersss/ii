@@ -1,0 +1,12 @@
+copies=1 mode=0 rss_kib=2304 elapsed_s=0.01 exit=0
+copies=1 mode=1 rss_kib=2304 elapsed_s=0.01 exit=0
+copies=1 mode=4 rss_kib=2304 elapsed_s=0.01 exit=0
+copies=1 mode=8 rss_kib=2304 elapsed_s=0.02 exit=0
+copies=1 mode=32 rss_kib=2304 elapsed_s=0.04 exit=0
+copies=1 mode=99 rss_kib=2304 elapsed_s=0.03 exit=0
+copies=128 mode=0 rss_kib=11988 elapsed_s=0.08 exit=0
+copies=128 mode=1 rss_kib=10644 elapsed_s=0.09 exit=0
+copies=128 mode=4 rss_kib=9336 elapsed_s=0.06 exit=0
+copies=128 mode=8 rss_kib=9204 elapsed_s=0.07 exit=0
+copies=128 mode=32 rss_kib=9180 elapsed_s=0.09 exit=0
+copies=128 mode=99 rss_kib=9204 elapsed_s=0.08 exit=0

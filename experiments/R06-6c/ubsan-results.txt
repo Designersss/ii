@@ -1,0 +1,2 @@
+copies=1 mode=99 facts=699 groups=391 bytes=5427 build_ms=0.224239 batch_ms=6.2744 p50_ns=290 p95_ns=470 p99_ns=641 checks=20000 checksum=17959 PASS
+copies=128 mode=99 facts=89472 groups=50048 bytes=440842 build_ms=26.7919 batch_ms=8.41211 p50_ns=360 p95_ns=541 p99_ns=711 checks=20000 checksum=17766 PASS

@@ -1,0 +1,24 @@
+copies=1 mode=0 facts=699 groups=391 bytes=9334 build_ms=0.018378 batch_ms=1.62947 p50_ns=81 p95_ns=141 p99_ns=161 checks=20000 checksum=17959 PASS
+gzip_binary_bytes=2918
+copies=1 mode=1 facts=699 groups=391 bytes=9000 build_ms=0.081423 batch_ms=1.72937 p50_ns=90 p95_ns=150 p99_ns=180 checks=20000 checksum=17959 PASS
+gzip_binary_bytes=3464
+copies=1 mode=4 facts=699 groups=391 bytes=5935 build_ms=0.021012 batch_ms=2.0345 p50_ns=100 p95_ns=161 p99_ns=211 checks=20000 checksum=17959 PASS
+gzip_binary_bytes=2802
+copies=1 mode=8 facts=699 groups=391 bytes=5427 build_ms=0.020271 batch_ms=2.68782 p50_ns=111 p95_ns=191 p99_ns=231 checks=20000 checksum=17959 PASS
+gzip_binary_bytes=2617
+copies=1 mode=32 facts=699 groups=391 bytes=5028 build_ms=0.019469 batch_ms=5.94404 p50_ns=300 p95_ns=431 p99_ns=500 checks=20000 checksum=17959 PASS
+gzip_binary_bytes=2434
+copies=1 mode=99 facts=699 groups=391 bytes=5427 build_ms=0.205853 batch_ms=3.89011 p50_ns=111 p95_ns=210 p99_ns=311 checks=20000 checksum=17959 PASS
+gzip_binary_bytes=2617
+copies=128 mode=0 facts=89472 groups=50048 bytes=1163385 build_ms=6.94092 batch_ms=2.60592 p50_ns=140 p95_ns=300 p99_ns=471 checks=20000 checksum=17766 PASS
+gzip_binary_bytes=235424
+copies=128 mode=1 facts=89472 groups=50048 bytes=966250 build_ms=7.34536 batch_ms=3.17681 p50_ns=150 p95_ns=331 p99_ns=470 checks=20000 checksum=17766 PASS
+gzip_binary_bytes=268363
+copies=128 mode=4 facts=89472 groups=50048 bytes=515882 build_ms=2.14898 batch_ms=3.56725 p50_ns=160 p95_ns=361 p99_ns=511 checks=20000 checksum=17766 PASS
+gzip_binary_bytes=154993
+copies=128 mode=8 facts=89472 groups=50048 bytes=440842 build_ms=3.6626 batch_ms=3.57264 p50_ns=170 p95_ns=301 p99_ns=391 checks=20000 checksum=17766 PASS
+gzip_binary_bytes=131921
+copies=128 mode=32 facts=89472 groups=50048 bytes=384562 build_ms=1.81581 batch_ms=6.79759 p50_ns=370 p95_ns=500 p99_ns=571 checks=20000 checksum=17766 PASS
+gzip_binary_bytes=109145
+copies=128 mode=99 facts=89472 groups=50048 bytes=440842 build_ms=18.379 batch_ms=3.57969 p50_ns=170 p95_ns=301 p99_ns=401 checks=20000 checksum=17766 PASS
+gzip_binary_bytes=131921
