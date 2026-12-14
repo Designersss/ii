@@ -1,0 +1,7 @@
+seed=70601 tasks=48 families=12 test_points=3072
+tasks_sha256=8679206f7abc08394cfd4c5109c3770cf452b15a24209edaed68d5cc47f5eb89
+labels_sha256=2316002d29adb5cc1b0cb4046bccdbbd5234010293b73e76101d7068c08a5a1f
+seed=70602 tasks=48 families=12 test_points=3072
+tasks_sha256=e217061e642880c531e9ba13de5414dba4f4326a0dbac4ea5b0bacf6e7c275ed
+labels_sha256=9f6fa52756a17a6d2d523792131e0e9cdb67df52e6c770b6e486788fa21f4925
+disjoint_splits=PASS distinct_functions=96 deterministic=PASS edge_controls=6 PASS
