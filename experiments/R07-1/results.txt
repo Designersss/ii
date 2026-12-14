@@ -1,0 +1,4 @@
+records=1000 sources=8 keys=191 queries=49152 unknown=31821 supported=6376 refuted=7342 conflict=3613 witness_checks=25888 controls=PASS invalid=7 PASS
+scan batch_us=16822,16907,16563,17116,21466, p50_p95_p99_ns=791/941/1141 checksum=81373
+indexed batch_us=2506,2534,2323,2366,2347, p50_p95_p99_ns=131/220/261 checksum=81373
+record_bytes=32 record_payload=32000 index_id_payload=4000 index_keys=191 (excludes containers and source strings)
