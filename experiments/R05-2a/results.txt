@@ -1,0 +1,18 @@
+cal bucket=0 hint=0 work_scan=1236 work_binary=960 work_hint=960 choice=1
+cal bucket=0 hint=1 work_scan=5201 work_binary=4031 work_hint=3929 choice=2
+cal bucket=1 hint=0 work_scan=7425 work_binary=1666 work_hint=1666 choice=1
+cal bucket=1 hint=1 work_scan=27713 work_binary=6338 work_hint=2389 choice=2
+cal bucket=2 hint=0 work_scan=56665 work_binary=2320 work_hint=2320 choice=1
+cal bucket=2 hint=1 work_scan=207581 work_binary=8680 work_hint=8689 choice=1
+cal bucket=3 hint=0 work_scan=381615 work_binary=2464 work_hint=2464 choice=1
+cal bucket=3 hint=1 work_scan=1690134 work_binary=11536 work_hint=2739 choice=2
+heldout method=0 solved=12000 work=7110204 attempts=12000 p50_ns=60 p95_ns=1382 p99_ns=1662 loop_ms=4.31033
+heldout method=1 solved=12000 work=113984 attempts=12000 p50_ns=60 p95_ns=90 p99_ns=91 loop_ms=1.01087
+heldout method=2 solved=12000 work=76210 attempts=16610 p50_ns=40 p95_ns=81 p99_ns=100 loop_ms=0.944658
+heldout method=3 solved=12000 work=76213 attempts=14442 p50_ns=40 p95_ns=80 p99_ns=100 loop_ms=1.08278
+shift method=0 solved=12000 work=7147916 attempts=12000 p50_ns=60 p95_ns=1473 p99_ns=1973 loop_ms=4.06701
+shift method=1 solved=12000 work=114039 attempts=12000 p50_ns=60 p95_ns=90 p99_ns=100 loop_ms=1.1262
+shift method=2 solved=12000 work=123684 attempts=21645 p50_ns=60 p95_ns=90 p99_ns=100 loop_ms=1.18225
+shift method=3 solved=12000 work=121296 attempts=19257 p50_ns=60 p95_ns=90 p99_ns=100 loop_ms=1.17605
+bounded_checks=102400 solved=19566 unknown=10126 budget=21508 unverified=51200
+PASS
