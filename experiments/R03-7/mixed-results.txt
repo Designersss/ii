@@ -1,0 +1,9 @@
+learned,0,197.228,1055,0,21
+learned,1,420.596,2008,1,17
+learned,2,344.551,2603,2,21
+learned,3,3509.364,14771,3,45
+learned,4,42.745,265,4,25
+learned,5,2973.783,14381,5,37
+mixed_checks,4
+learned_checks,12000,revision_checks,6000,snapshot_bytes,418,rss_kib,5212
+PASS
