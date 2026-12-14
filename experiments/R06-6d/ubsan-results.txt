@@ -1,0 +1,1 @@
+source=688 entities=452 derived=52 all_pair_checks=408608 revision_checks=78440 stale_proofs_rejected=52 revoked=52 alternate=0 edits=105 journal_bytes=2784 header_bytes=47 retract_total_ns=3298665 controls=PASS replay=PASS PASS
