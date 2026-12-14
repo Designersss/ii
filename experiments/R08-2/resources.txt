@@ -1,0 +1,1 @@
+rss_kib=9344 user_s=0.24 sys_s=0.01 elapsed_s=0.25 exit=0

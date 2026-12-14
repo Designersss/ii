@@ -1,0 +1,10 @@
+classical tight=0 mode=0 n=1800 correct=1694 wrong=0 budget=0 unsupported=106 reduced=0 calls=1694 assignments=877880 p50_p95_p99_ns=3015/81954/170548 batch_us=26544,27276,28181,27460,25451, checksum=952415
+classical tight=0 mode=1 n=1800 correct=1694 wrong=0 budget=0 unsupported=106 reduced=1694 calls=1694 assignments=500102 p50_p95_p99_ns=2023/10426/24046 batch_us=5594,5123,4800,5108,5329, checksum=574637
+classical tight=0 mode=2 n=1800 correct=1694 wrong=0 budget=0 unsupported=106 reduced=1252 calls=1694 assignments=500890 p50_p95_p99_ns=1853/9594/21362 batch_us=4963,4847,4884,5483,5590, checksum=575425
+classical tight=1 mode=0 n=1800 correct=223 wrong=0 budget=1471 unsupported=106 reduced=0 calls=223 assignments=78480 p50_p95_p99_ns=41/2033/38798 batch_us=2122,2155,2069,1960,1937, checksum=278830
+classical tight=1 mode=1 n=1800 correct=732 wrong=0 budget=962 unsupported=106 reduced=1694 calls=1605 assignments=52627 p50_p95_p99_ns=1432/3586/7391 batch_us=3086,2789,2767,2637,2569, checksum=218185
+classical tight=1 mode=2 n=1800 correct=732 wrong=0 budget=962 unsupported=106 reduced=1582 calls=1605 assignments=52738 p50_p95_p99_ns=1262/2814/8122 batch_us=2903,2558,2601,2430,2800, checksum=218296
+other tight=0 mode=0 n=2400 correct=2400 wrong=0 budget=0 unsupported=0 reduced=0 calls=2400 assignments=0 p50_p95_p99_ns=150/4477/7852 batch_us=2376,2857,2479,2395,2350, checksum=77491
+other tight=0 mode=1 n=2400 correct=2400 wrong=0 budget=0 unsupported=0 reduced=0 calls=2400 assignments=0 p50_p95_p99_ns=141/3925/7231 batch_us=2351,2232,2911,2324,2110, checksum=77491
+other tight=0 mode=2 n=2400 correct=2400 wrong=0 budget=0 unsupported=0 reduced=0 calls=2400 assignments=0 p50_p95_p99_ns=141/3936/7741 batch_us=2359,2390,2278,2264,2224, checksum=77491
+controls=6 PASS
