@@ -1,0 +1,2 @@
+worlds=40 status_checks=81920 unknown=59197 supported=15700 refuted=4984 conflict=2039 proof_checks=20684 next_time_checks=17360 retained=16296 rejected=1064 controls=PASS PASS
+elapsed_ms=145
