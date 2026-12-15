@@ -1,0 +1,57 @@
+learner.py: OK
+previous.cpp: OK
+run.sh: OK
+../R10-1/curriculum.py: OK
+../R09-2/compose.cpp: OK
+../R09-1/semantic.cpp: OK
+train rows=960 known=960 unknown=0 pairs=40
+dev rows=336 known=312 unknown=24 pairs=13
+test rows=336 known=312 unknown=24 pairs=13
+mode=empty
+fit_ns=2378824 state_bytes=17
+fit_rss_kib=16496
+split=dev
+predict_ns=106242 queries=336
+predict_rss_kib=16264
+{"exact": 0, "known": 312, "refused": 312, "unknown": 24, "unknown_refused": 24, "unknown_wrong": 0, "wrong": 0}
+split=test
+predict_ns=99582 queries=336
+predict_rss_kib=16104
+{"exact": 0, "known": 312, "refused": 312, "unknown": 24, "unknown_refused": 24, "unknown_wrong": 0, "wrong": 0}
+mode=memorize
+fit_ns=3168939 state_bytes=32646
+fit_rss_kib=16604
+split=dev
+predict_ns=133132 queries=336
+predict_rss_kib=16300
+{"exact": 0, "known": 312, "refused": 312, "unknown": 24, "unknown_refused": 24, "unknown_wrong": 0, "wrong": 0}
+split=test
+predict_ns=139582 queries=336
+predict_rss_kib=16324
+{"exact": 0, "known": 312, "refused": 312, "unknown": 24, "unknown_refused": 24, "unknown_wrong": 0, "wrong": 0}
+mode=factorized
+fit_ns=4380453 state_bytes=421
+fit_rss_kib=16892
+split=dev
+predict_ns=760624 queries=336
+predict_rss_kib=16220
+{"exact": 312, "known": 312, "refused": 0, "unknown": 24, "unknown_refused": 24, "unknown_wrong": 0, "wrong": 0}
+split=test
+predict_ns=735024 queries=336
+predict_rss_kib=16260
+{"exact": 312, "known": 312, "refused": 0, "unknown": 24, "unknown_refused": 24, "unknown_wrong": 0, "wrong": 0}
+train_exact=960 controls=9 PASS
+previous_r09_2 lines=336 parsed=0
+acquired_state:
+{"layouts":{"1":[2,0,3,1],"2":[1,3,0,2]},"lexicon":{"affirm":["polarity",true],"deny":["polarity",false],"n01":["entity",5],"n02":["entity",10],"n03":["entity",1],"n04":["entity",3],"n05":["entity",6],"n06":["entity",4],"n07":["entity",8],"n08":["entity",9],"n09":["entity",12],"n10":["entity",2],"n11":["entity",7],"n12":["entity",11],"v01":["relation",1],"v02":["relation",3],"v03":["relation",2]},"mode":"factorized"}
+dataset_manifest:
+{
+  "seed": 1106682856,
+  "sha256": {
+    "dev-gold.jsonl": "a9697be8f125ab87b19c0cd8aa684a6287a0958dac7ee27528e800a90a490c08",
+    "dev-inputs.jsonl": "00d47572b74a9500b4b43c5ae7f58fc1b80aeaafb8e4defcddfc2a7ed69dd06e",
+    "test-gold.jsonl": "64b492f5829d2690efeb3777b72d4e2534627a9b8f25d8e5288616cbc740839a",
+    "test-inputs.jsonl": "1e1bbcab3e4adfe9efc61758e7b7ba4bccc7bff776f5ddbaad28eeaa61f7c0f5",
+    "train.jsonl": "ff8d11c39381ea1ea66fcaa26e32d7cfbe1ebeaada542900a56a17f6a30cd20e"
+  }
+}

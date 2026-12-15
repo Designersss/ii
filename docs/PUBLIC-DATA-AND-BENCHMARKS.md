@@ -68,3 +68,6 @@ COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориент
 
 ## R10.1: образовательный протокол
 [Протокол](../experiments/R10-1/README.md). COGS pinned commit 165a7b669eade971fa47bf568a2e51925360fed8, MIT, train 24155 lines, dev/test/gen metadata only; learner/benchmark NOT RUN. Wikidata structured CC0, SCAN and UD English EWT candidates (conditions of underlying text separately). Holdout pairs and labels separated, final seed after freeze. Не смешивать учебные и оценочные данные; контроль ресурсов и качества перед ростом корпуса.
+
+## R10.2: малый обучаемый пилот
+[R10.2](../experiments/R10-2/README.md), supervised fixed four-token grammar, new pairs held out. 312/312 known, 24/24 unknown refusal, 421 B serialized state. COGS/SCAN/SLOG/LLM NOT RUN; not raw language benchmark; raw R09.2 coverage comparison only. R10.3 structured knowledge next.

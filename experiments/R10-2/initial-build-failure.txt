@@ -1,0 +1,23 @@
+learner.py: OK
+previous.cpp: OK
+run.sh: OK
+../R10-1/curriculum.py: OK
+../R09-2/compose.cpp: OK
+../R09-1/semantic.cpp: OK
+train rows=960 known=960 unknown=0 pairs=40
+dev rows=336 known=312 unknown=24 pairs=13
+test rows=336 known=312 unknown=24 pairs=13
+In file included from previous.cpp:2:
+../R09-2/compose.cpp:2:9: error: ‘main’ redefined [-Werror]
+    2 | #define main r09_1_experiment_main
+      |         ^~~~
+previous.cpp:1:9: note: this is the location of the previous definition
+    1 | #define main r09_compose_main
+      |         ^~~~
+previous.cpp:4:5: error: conflicting declaration of C function ‘int main()’
+    4 | int main(){std::string line;size_t n=0,parsed=0;while(std::getline(std::cin,line)){++n;auto d=compose(line,{{1,5},{}},2);parsed+=d.status==Status::Parsed;}std::cout<<"previous_r09_2 lines="<<n<<" parsed="<<parsed<<"\n";return parsed?1:0;}
+      |     ^~~~
+../R09-2/compose.cpp:41:5: note: previous declaration ‘int main(int, char**)’
+   41 | int main(int argc,char** argv){try{
+      |     ^~~~
+cc1plus: all warnings being treated as errors

@@ -134,3 +134,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-10.1
 [Протокол, генератор и логи](../experiments/R10-1/README.md). VPS Python 3.14.4, seed 818616932, 960 train/336 dev/336 test, 40/13/13 disjoint pairs, five deterministic dataset hashes, 7 scorer controls PASS, py_compile PASS. COGS source pinned and train line count verified; learner and external benchmark NOT RUN. R10.2 next.
+
+## R-10.2
+[Исходник, отчёт, логи](../experiments/R10-2/README.md). VPS Python 3.14.4, seed 1106682856 after freeze; 960 train, dev/test 312 known +24 unknown each, factorized 312/312 both vs empty/memorize 0, 0 wrong, 24/24 unknown refused. 17 token bindings, 2 layouts, 421 vs 32646 state bytes; fit RSS 16892 KiB, test batch 735024 ns/336. R09.2 raw coverage 0/336, not equivalent trained baseline. Nine controls and py_compile PASS. Initial harness compile failure preserved, corrected before evaluation. External benchmarks/integration NOT RUN. R10.3 next.
