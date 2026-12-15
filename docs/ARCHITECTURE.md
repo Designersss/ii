@@ -88,3 +88,17 @@ BABI-native-memory (R09/R10): [отчёт](../experiments/BABI-native-memory/REA
 BABI-persistent-memory (R09/R10): [отчёт](../experiments/BABI-persistent-memory/README.md), canonical native event snapshot 29091 B, 200 scopes/850 events; independent processes write/read 1000/1000 paired parity to Python, 820 exact/2 wrong/178 refused, 822 internal checks, 820 gold support matches. Snapshot 14/14 (7 malformed rejected), restart revision 6/6, canonical cmp and UBSan PASS. Read RSS 4964 KiB. Bounded logical persistence, no fsync/crash/concurrency guarantees; full core and fresh independent validation NOT RUN. Multi-fact reasoning next; mass NO-GO.
 
 BABI-multifact (R09/R10): [отчёт](../experiments/BABI-multifact/README.md), new bAbI QA2 test, train-informed manual grounding and native two-fact temporal replay with independent backward evidence verification. 4398 facts, 1000/1000 answers and gold support sets exact, Python baseline paired parity, 12 controls and UBSan PASS. Native query+verification p50/p95/p99 5410/11300/25061 ns, RSS 4172 KiB. No general learned reasoning, conflict test, transfer snapshot or COGS integration; longer chains and independent validation next. Mass NO-GO.
+
+## Приоритет с 2026-12-15 — II Prototype v0.1
+
+Решение владельца: перейти от последовательной разработки элементарных учебных навыков к сборке целостного прототипа; использовать существующие открытые знания, синтаксические анализаторы и формальные алгоритмы как заменяемые инструменты, развивать собственное ядро памяти, обучения, мышления, метамышления, композиции навыков и проверки. Не строить оболочку LLM. COGS/SLOG/bAbI и исторические эксперименты остаются регрессиями, не отдельными целями оптимизации. Незакрытые R06–R10 не объявляются завершёнными.
+
+| Этап | Результат |
+|---|---|
+| P01 | Первый запускаемый нативный CLI: импорт, snapshot, прямой поиск, классификационный вывод и проверяемые основания — ограниченная сборка PASS |
+| P02 | Подключить готовый языковой компонент и grounding к CLI; измерить качество и полные ресурсы — следующий |
+| P03 | Контролируемый импорт нескольких лицензированных открытых источников; компактность, provenance, обновление |
+| P04 | Целостный пользовательский цикл и независимые реальные задачи, в том числе многофактные; отказы/ошибки/покрытие |
+| P05 | Сопоставимое сравнение с ChatGPT, Claude, DeepSeek и сильными специализированными эталонами, при наличии разрешённого доступа |
+
+[Задача #69](https://github.com/Designersss/ii/issues/69) — основной приоритет. [P01: исходники, запуск и результаты](../prototype/v0.1/README.md). 840/840 регрессионных запросов (688 прямых, 52 выводимых, 100 unknown), 12 controls, UBSan PASS. Полная интеграция и естественный язык не достигнуты. Массовое образование и публичная публикация только после измеримых ворот, прежнее NO-GO сохраняется.

@@ -1,0 +1,21 @@
+core.cpp: OK
+check.py: OK
+build.sh: OK
+run.sh: OK
+../../experiments/R10-3/acquisition.cpp: OK
+../../experiments/R10-4/retention.cpp: OK
+../../experiments/R07-1/evidence.cpp: OK
+../../experiments/R06-6d/projection.tsv: OK
+controls=12 PASS
+imported 688 triples 688 evidence
+import_rss_kib=4348 elapsed_s=0.00 exit=0
+triples=688 evidence=688 sources=5
+queries 840 derived 52 counts [(('supported', 'closure'), 52), (('supported', 'direct'), 688), (('unknown', 'closure'), 100)]
+regression_rss_kib=13964 elapsed_s=0.04 exit=0
+126248 /tmp/tmp.32RDN8X9qe/ii
+ 39016 /tmp/tmp.32RDN8X9qe/knowledge.snapshot
+165264 total
+controls=12 PASS
+triples=688 evidence=688 sources=5
+queries 840 derived 52 counts [(('supported', 'closure'), 52), (('supported', 'direct'), 688), (('unknown', 'closure'), 100)]
+UBSan PASS
