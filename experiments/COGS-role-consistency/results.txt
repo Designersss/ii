@@ -1,0 +1,42 @@
+consistency.py: OK
+run.sh: OK
+../COGS-roles/roles.py: OK
+../COGS-clauses/clauses.py: OK
+../COGS-composition/compose.py: OK
+../COGS-pilot/pilot.py: OK
+controls=9 PASS
+train=24155 aligned=24012 patterns=1416 template_variants=1431 lexical_bindings=668 ambiguous_lex=0
+primitive_rows=143 new_bindings=63 preps={'beside': 1861, 'on': 1795, 'in': 1839} determiner_rules={'a': False, 'the': True}
+prefix_bindings=40 single_role_lemmas=84 ambiguous_single_roles=20
+state_bytes=468630 fit_ns=1280738597
+fit_rss_kib=49556 exit=0
+split=dev
+baseline_batch_ns=62803229
+guard_extra_ns=16971701 reasons={'unchanged': 2998, 'contradiction': 2}
+repair_extra_ns=16788248 reasons={'unchanged': 2998, 'repaired': 2}
+predict_rss_kib=24732 exit=0
+baseline {'total': 3000, 'exact': 2781, 'wrong': 2, 'refused': 217, 'coverage': 2783}
+guard {'total': 3000, 'exact': 2781, 'wrong': 0, 'refused': 219, 'coverage': 2781}
+paired [(('wrong', 'refused'), 2)]
+repair {'total': 3000, 'exact': 2783, 'wrong': 0, 'refused': 217, 'coverage': 2783}
+paired [(('wrong', 'exact'), 2)]
+split=test
+baseline_batch_ns=56420788
+guard_extra_ns=17326268 reasons={'unchanged': 2998, 'contradiction': 2}
+repair_extra_ns=17344468 reasons={'unchanged': 2998, 'repaired': 2}
+predict_rss_kib=24604 exit=0
+baseline {'total': 3000, 'exact': 2789, 'wrong': 2, 'refused': 209, 'coverage': 2791}
+guard {'total': 3000, 'exact': 2789, 'wrong': 0, 'refused': 211, 'coverage': 2789}
+paired [(('wrong', 'refused'), 2)]
+repair {'total': 3000, 'exact': 2791, 'wrong': 0, 'refused': 209, 'coverage': 2791}
+paired [(('wrong', 'exact'), 2)]
+split=gen
+baseline_batch_ns=659231497
+guard_extra_ns=140478818 reasons={'unchanged': 20953, 'contradiction': 47}
+repair_extra_ns=152153199 reasons={'unchanged': 20953, 'repaired': 47}
+predict_rss_kib=48156 exit=0
+baseline {'total': 21000, 'exact': 17458, 'wrong': 58, 'refused': 3484, 'coverage': 17516}
+guard {'total': 21000, 'exact': 17458, 'wrong': 11, 'refused': 3531, 'coverage': 17469}
+paired [(('wrong', 'refused'), 47)]
+repair {'total': 21000, 'exact': 17505, 'wrong': 11, 'refused': 3484, 'coverage': 17516}
+paired [(('wrong', 'exact'), 47)]
