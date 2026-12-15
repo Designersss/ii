@@ -43,3 +43,5 @@ SLOG-relative: strict test/gen exact 2947/4046, 7436/17000; center embedding 200
 SLOG-questions: strict test/gen exact 3237/4046, 12187/17000; COGS gen unchanged. [Отчёт](experiments/SLOG-questions/README.md). Mass NO-GO.
 
 SLOG-relative-gaps (experimental): strict test/gen exact 3451/4046, 13642/17000; new semantic errors require boundary resolution. COGS gen unchanged. [Отчёт](experiments/SLOG-relative-gaps/README.md). Mass NO-GO.
+
+SLOG-boundaries (experimental): strict test/gen exact 3547/4046, 13890/17000; gen 90 wrong (85 case-only). COGS gen unchanged. [Отчёт](experiments/SLOG-boundaries/README.md). Mass NO-GO.
