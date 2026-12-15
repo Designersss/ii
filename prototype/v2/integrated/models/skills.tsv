@@ -1,0 +1,4 @@
+II-SKILL-1
+skill_quote	1	8	5	2 a b * +
+skill_square	1	8	5	a b - a b - *
+skill_double	1	8	5	2 a b + *

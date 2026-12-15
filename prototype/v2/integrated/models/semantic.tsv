@@ -1,0 +1,1154 @@
+II-SEM-1
+I	b:*|@n	4.62434093298
+I	b:+|@n	4.62434093298
+I	b:,|@n	2.05939157551
+I	b:-|@n	4.62434093298
+I	b:?|$	1.98528360336
+I	b:@e|$	4.21887582487
+I	b:@e|?	2.83258146375
+I	b:@e|a	3.7080502011
+I	b:@e|an	4.62434093298
+I	b:@e|and	4.62434093298
+I	b:@e|be	4.21887582487
+I	b:@e|belong	4.62434093298
+I	b:@e|classified	4.62434093298
+I	b:@e|inherit	4.62434093298
+I	b:@e|into	4.62434093298
+I	b:@e|with	4.62434093298
+I	b:@n|$	1.98528360336
+I	b:@n|*	4.62434093298
+I	b:@n|+	4.62434093298
+I	b:@n|,	2.05939157551
+I	b:@n|-	4.62434093298
+I	b:@n|?	3.1202635362
+I	b:@n|and	2.37304913437
+I	b:@n|away	4.62434093298
+I	b:@n|by	3.93119375242
+I	b:@n|from	3.93119375242
+I	b:@n|into	4.62434093298
+I	b:@n|minus	4.21887582487
+I	b:@n|move	3.1202635362
+I	b:@n|or	4.62434093298
+I	b:@n|please	4.62434093298
+I	b:@n|plus	4.62434093298
+I	b:@n|times	4.62434093298
+I	b:@n|to	4.62434093298
+I	b:@n|what	3.1202635362
+I	b:@n|with	2.91959284074
+I	b:^|add	4.21887582487
+I	b:^|at	3.1202635362
+I	b:^|calculate	3.93119375242
+I	b:^|can	4.21887582487
+I	b:^|compare	4.62434093298
+I	b:^|compute	3.7080502011
+I	b:^|convert	4.62434093298
+I	b:^|deduct	4.62434093298
+I	b:^|describe	4.62434093298
+I	b:^|difference	4.62434093298
+I	b:^|divide	4.62434093298
+I	b:^|does	4.21887582487
+I	b:^|double	4.62434093298
+I	b:^|find	3.7080502011
+I	b:^|from	3.1202635362
+I	b:^|is	3.37157796448
+I	b:^|multiply	4.62434093298
+I	b:^|please	4.21887582487
+I	b:^|predict	3.1202635362
+I	b:^|product	4.62434093298
+I	b:^|shipping	4.62434093298
+I	b:^|square	4.62434093298
+I	b:^|subtract	4.21887582487
+I	b:^|sum	4.62434093298
+I	b:^|take	4.62434093298
+I	b:^|translate	4.62434093298
+I	b:^|what	3.1202635362
+I	b:^|which	4.62434093298
+I	b:add|@n	4.21887582487
+I	b:after|moving	3.1202635362
+I	b:and|@e	4.62434093298
+I	b:and|@n	2.37304913437
+I	b:an|instance	4.62434093298
+I	b:as|@e	4.62434093298
+I	b:at|@n	3.1202635362
+I	b:away|from	4.62434093298
+I	b:a|@e	4.62434093298
+I	b:a|kind	4.62434093298
+I	b:a|member	4.62434093298
+I	b:a|subclass	4.21887582487
+I	b:a|subtype	4.62434093298
+I	b:belong|to	4.62434093298
+I	b:between|@n	4.62434093298
+I	b:be|a	4.21887582487
+I	b:blocked|?	3.7080502011
+I	b:blocked|ground	3.7080502011
+I	b:blocked|path	3.7080502011
+I	b:by|@n	3.93119375242
+I	b:calculate|@n	4.21887582487
+I	b:calculate|the	4.62434093298
+I	b:can|@e	4.21887582487
+I	b:classified|as	4.62434093298
+I	b:class|@e	4.21887582487
+I	b:combined|value	4.21887582487
+I	b:compare|@n	4.62434093298
+I	b:compute|@n	4.62434093298
+I	b:compute|double	4.62434093298
+I	b:compute|shipping	4.62434093298
+I	b:compute|squared	4.62434093298
+I	b:compute|the	4.62434093298
+I	b:connects|@e	4.62434093298
+I	b:convert|@n	4.62434093298
+I	b:deduct|@n	4.62434093298
+I	b:describe|@e	4.62434093298
+I	b:difference|between	4.62434093298
+I	b:difference|for	4.62434093298
+I	b:difference|of	3.7080502011
+I	b:divide|@n	4.62434093298
+I	b:does|@e	4.62434093298
+I	b:does|the	4.62434093298
+I	b:double|combined	4.21887582487
+I	b:double|sum	4.62434093298
+I	b:east|from	4.21887582487
+I	b:east|on	4.21887582487
+I	b:east|path	4.21887582487
+I	b:find|the	3.7080502011
+I	b:for|@n	3.7080502011
+I	b:free|?	3.7080502011
+I	b:free|ground	3.7080502011
+I	b:free|path	3.7080502011
+I	b:from|@e	4.62434093298
+I	b:from|@n	2.27296567581
+I	b:ground|$	3.1202635362
+I	b:happens|if	3.1202635362
+I	b:if|the	3.1202635362
+I	b:inherit|from	4.62434093298
+I	b:instance|of	4.62434093298
+I	b:into|@e	4.62434093298
+I	b:into|spanish	4.62434093298
+I	b:is|@e	3.52572864431
+I	b:is|@n	3.7080502011
+I	b:is|blocked	3.7080502011
+I	b:is|free	3.7080502011
+I	b:is|larger	4.62434093298
+I	b:is|the	3.93119375242
+I	b:is|twice	4.62434093298
+I	b:kind|of	4.62434093298
+I	b:larger|@n	4.62434093298
+I	b:member|of	4.62434093298
+I	b:minus|@n	4.21887582487
+I	b:move|east	4.21887582487
+I	b:move|north	4.21887582487
+I	b:move|south	4.21887582487
+I	b:move|west	4.21887582487
+I	b:moving|east	4.21887582487
+I	b:moving|north	4.21887582487
+I	b:moving|south	4.21887582487
+I	b:moving|west	4.21887582487
+I	b:multiply|@n	4.62434093298
+I	b:north|from	4.21887582487
+I	b:north|on	4.21887582487
+I	b:north|path	4.21887582487
+I	b:of|@e	3.37157796448
+I	b:of|@n	2.83258146375
+I	b:on|blocked	3.7080502011
+I	b:on|free	3.7080502011
+I	b:or|@n	4.62434093298
+I	b:path|$	3.1202635362
+I	b:path|is	3.1202635362
+I	b:please|$	4.62434093298
+I	b:please|compute	4.62434093298
+I	b:please|subtract	4.62434093298
+I	b:plus|@n	4.62434093298
+I	b:position|after	3.1202635362
+I	b:predict|position	3.1202635362
+I	b:product|of	4.21887582487
+I	b:quote|for	3.93119375242
+I	b:quote|with	4.62434093298
+I	b:shipping|quote	3.7080502011
+I	b:south|from	4.21887582487
+I	b:south|on	4.21887582487
+I	b:south|path	4.21887582487
+I	b:spanish|$	4.62434093298
+I	b:squared|difference	4.62434093298
+I	b:square|difference	3.93119375242
+I	b:subclass|of	4.21887582487
+I	b:subtract|@n	3.93119375242
+I	b:subtype|of	4.62434093298
+I	b:sum|@n	4.62434093298
+I	b:sum|of	3.93119375242
+I	b:take|@n	4.62434093298
+I	b:the|class	4.21887582487
+I	b:the|difference	4.62434093298
+I	b:the|double	4.62434093298
+I	b:the|east	4.21887582487
+I	b:the|north	4.21887582487
+I	b:the|product	4.62434093298
+I	b:the|shipping	4.21887582487
+I	b:the|south	4.21887582487
+I	b:the|square	4.21887582487
+I	b:the|sum	4.21887582487
+I	b:the|type	4.62434093298
+I	b:the|west	4.21887582487
+I	b:times|@n	4.62434093298
+I	b:to|@n	4.62434093298
+I	b:to|the	4.62434093298
+I	b:translate|@e	4.62434093298
+I	b:twice|the	4.62434093298
+I	b:type|@e	4.62434093298
+I	b:value|of	4.21887582487
+I	b:west|from	4.21887582487
+I	b:west|on	4.21887582487
+I	b:west|path	4.21887582487
+I	b:what|connects	4.62434093298
+I	b:what|happens	3.1202635362
+I	b:what|is	3.23804657186
+I	b:which|is	4.62434093298
+I	b:with|@e	4.62434093298
+I	b:with|@n	3.93119375242
+I	b:with|blocked	3.7080502011
+I	b:with|free	3.7080502011
+I	u:$	1
+I	u:*	4.62434093298
+I	u:+	4.62434093298
+I	u:,	2.05939157551
+I	u:-	4.62434093298
+I	u:?	1.98528360336
+I	u:@e	2.67843078392
+I	u:@n	1.19035372849
+I	u:^	1
+I	u:a	3.37157796448
+I	u:add	4.21887582487
+I	u:after	3.1202635362
+I	u:an	4.62434093298
+I	u:and	2.32175583998
+I	u:as	4.62434093298
+I	u:at	3.1202635362
+I	u:away	4.62434093298
+I	u:be	4.21887582487
+I	u:belong	4.62434093298
+I	u:between	4.62434093298
+I	u:blocked	2.75253875607
+I	u:by	3.93119375242
+I	u:calculate	3.93119375242
+I	u:can	4.21887582487
+I	u:class	4.21887582487
+I	u:classified	4.62434093298
+I	u:combined	4.21887582487
+I	u:compare	4.62434093298
+I	u:compute	3.52572864431
+I	u:connects	4.62434093298
+I	u:convert	4.62434093298
+I	u:deduct	4.62434093298
+I	u:describe	4.62434093298
+I	u:difference	3.37157796448
+I	u:divide	4.62434093298
+I	u:does	4.21887582487
+I	u:double	3.93119375242
+I	u:east	3.37157796448
+I	u:find	3.7080502011
+I	u:for	3.7080502011
+I	u:free	2.75253875607
+I	u:from	2.22644566018
+I	u:ground	3.1202635362
+I	u:happens	3.1202635362
+I	u:if	3.1202635362
+I	u:inherit	4.62434093298
+I	u:instance	4.62434093298
+I	u:into	4.21887582487
+I	u:is	2.18199389761
+I	u:kind	4.62434093298
+I	u:larger	4.62434093298
+I	u:member	4.62434093298
+I	u:minus	4.21887582487
+I	u:move	3.1202635362
+I	u:moving	3.1202635362
+I	u:multiply	4.62434093298
+I	u:north	3.37157796448
+I	u:of	2.42711635564
+I	u:on	3.1202635362
+I	u:or	4.62434093298
+I	u:path	2.48427476948
+I	u:please	3.93119375242
+I	u:plus	4.62434093298
+I	u:position	3.1202635362
+I	u:predict	3.1202635362
+I	u:product	4.21887582487
+I	u:quote	3.7080502011
+I	u:shipping	3.7080502011
+I	u:south	3.37157796448
+I	u:spanish	4.62434093298
+I	u:square	3.93119375242
+I	u:squared	4.62434093298
+I	u:subclass	4.21887582487
+I	u:subtract	3.93119375242
+I	u:subtype	4.62434093298
+I	u:sum	3.7080502011
+I	u:take	4.62434093298
+I	u:the	2.27296567581
+I	u:times	4.62434093298
+I	u:to	4.21887582487
+I	u:translate	4.62434093298
+I	u:twice	4.62434093298
+I	u:type	4.62434093298
+I	u:value	4.21887582487
+I	u:west	3.37157796448
+I	u:what	2.48427476948
+I	u:which	4.62434093298
+I	u:with	2.75253875607
+W	add	b:+|@n	0.123308116214
+W	add	b:?|$	0.105875230581
+W	add	b:@n|$	0.174738097045
+W	add	b:@n|+	0.123308116214
+W	add	b:@n|?	0.166403742422
+W	add	b:@n|and	0.135408577533
+W	add	b:@n|please	0.106570660245
+W	add	b:@n|plus	0.123308116214
+W	add	b:@n|to	0.106570660245
+W	add	b:@n|with	0.090377993405
+W	add	b:^|add	0.241519198242
+W	add	b:^|please	0.0964405903514
+W	add	b:^|sum	0.143149636659
+W	add	b:^|what	0.166403742422
+W	add	b:add|@n	0.241519198242
+W	add	b:and|@n	0.135408577533
+W	add	b:compute|the	0.105709242954
+W	add	b:is|@n	0.197750421845
+W	add	b:of|@n	0.064750857793
+W	add	b:please|$	0.106570660245
+W	add	b:please|compute	0.105709242954
+W	add	b:plus|@n	0.123308116214
+W	add	b:sum|@n	0.143149636659
+W	add	b:sum|of	0.0898643766745
+W	add	b:the|sum	0.0964405903514
+W	add	b:to|@n	0.106570660245
+W	add	b:what|is	0.172685115036
+W	add	b:with|@n	0.121692791567
+W	add	u:$	0.164392309955
+W	add	u:+	0.123308116214
+W	add	u:?	0.105875230581
+W	add	u:@n	0.39136999818
+W	add	u:^	0.164392309955
+W	add	u:add	0.241519198242
+W	add	u:and	0.132481730411
+W	add	u:compute	0.0805957240722
+W	add	u:is	0.116365796123
+W	add	u:of	0.0554822051907
+W	add	u:please	0.180461051924
+W	add	u:plus	0.123308116214
+W	add	u:sum	0.199548699364
+W	add	u:the	0.0519584270131
+W	add	u:to	0.0972264780355
+W	add	u:what	0.132486443548
+W	add	u:with	0.0852067199482
+W	ask279	b:?|$	0.190650231438
+W	ask279	b:@e|?	0.272017716117
+W	ask279	b:@e|a	0.22391323211
+W	ask279	b:@e|be	0.0773037337563
+W	ask279	b:@e|inherit	0.0801062002048
+W	ask279	b:^|can	0.0773037337563
+W	ask279	b:^|does	0.0730824384197
+W	ask279	b:^|is	0.203595118295
+W	ask279	b:a|kind	0.0833533115482
+W	ask279	b:a|subclass	0.168024458544
+W	ask279	b:a|subtype	0.0964511279187
+W	ask279	b:be|a	0.0773037337563
+W	ask279	b:can|@e	0.0773037337563
+W	ask279	b:class|@e	0.0760448410077
+W	ask279	b:does|the	0.0801062002048
+W	ask279	b:from|@e	0.0801062002048
+W	ask279	b:inherit|from	0.0801062002048
+W	ask279	b:is|@e	0.149352687949
+W	ask279	b:is|the	0.0708593986366
+W	ask279	b:kind|of	0.0833533115482
+W	ask279	b:of|@e	0.26537355789
+W	ask279	b:subclass|of	0.168024458544
+W	ask279	b:subtype|of	0.0964511279187
+W	ask279	b:the|class	0.0760448410077
+W	ask279	b:the|type	0.0801062002048
+W	ask279	b:type|@e	0.0801062002048
+W	ask279	u:$	0.0960317362797
+W	ask279	u:?	0.190650231438
+W	ask279	u:@e	0.51442871737
+W	ask279	u:^	0.0960317362797
+W	ask279	u:a	0.26537355789
+W	ask279	u:be	0.0773037337563
+W	ask279	u:can	0.0773037337563
+W	ask279	u:class	0.0760448410077
+W	ask279	u:does	0.0730824384197
+W	ask279	u:from	0.038568112599
+W	ask279	u:inherit	0.0801062002048
+W	ask279	u:is	0.131761243662
+W	ask279	u:kind	0.0833533115482
+W	ask279	u:of	0.191035921309
+W	ask279	u:subclass	0.168024458544
+W	ask279	u:subtype	0.0964511279187
+W	ask279	u:the	0.0803439592765
+W	ask279	u:type	0.0801062002048
+W	ask31	b:?|$	0.214328033728
+W	ask31	b:@e|?	0.305800951799
+W	ask31	b:@e|a	0.100616905738
+W	ask31	b:@e|an	0.0980290614745
+W	ask31	b:@e|be	0.0804784676187
+W	ask31	b:@e|belong	0.0849444942181
+W	ask31	b:@e|classified	0.102569633666
+W	ask31	b:^|can	0.0804784676187
+W	ask31	b:^|does	0.0774965077849
+W	ask31	b:^|is	0.237742075864
+W	ask31	b:an|instance	0.0980290614745
+W	ask31	b:as|@e	0.102569633666
+W	ask31	b:a|@e	0.125480198627
+W	ask31	b:a|member	0.088213042403
+W	ask31	b:belong|to	0.0849444942181
+W	ask31	b:be|a	0.0804784676187
+W	ask31	b:can|@e	0.0804784676187
+W	ask31	b:classified|as	0.102569633666
+W	ask31	b:class|@e	0.0774965077849
+W	ask31	b:does|@e	0.0849444942181
+W	ask31	b:instance|of	0.0980290614745
+W	ask31	b:is|@e	0.24861179414
+W	ask31	b:member|of	0.088213042403
+W	ask31	b:of|@e	0.13578794959
+W	ask31	b:the|class	0.0774965077849
+W	ask31	b:to|the	0.0849444942181
+W	ask31	u:$	0.107958396153
+W	ask31	u:?	0.214328033728
+W	ask31	u:@e	0.578318183278
+W	ask31	u:^	0.107958396153
+W	ask31	u:a	0.155802401479
+W	ask31	u:an	0.0980290614745
+W	ask31	u:as	0.102569633666
+W	ask31	u:be	0.0804784676187
+W	ask31	u:belong	0.0849444942181
+W	ask31	u:can	0.0804784676187
+W	ask31	u:class	0.0774965077849
+W	ask31	u:classified	0.102569633666
+W	ask31	u:does	0.0774965077849
+W	ask31	u:instance	0.0980290614745
+W	ask31	u:is	0.153860229307
+W	ask31	u:member	0.088213042403
+W	ask31	u:of	0.0977504174068
+W	ask31	u:the	0.0417520945158
+W	ask31	u:to	0.0774965077849
+W	mul	b:*|@n	0.149078546392
+W	mul	b:?|$	0.0616044790956
+W	mul	b:@n|$	0.259499947715
+W	mul	b:@n|*	0.149078546392
+W	mul	b:@n|?	0.0968235517903
+W	mul	b:@n|and	0.156450865402
+W	mul	b:@n|by	0.127943769968
+W	mul	b:@n|times	0.143495928669
+W	mul	b:^|calculate	0.126733010972
+W	mul	b:^|find	0.11053530513
+W	mul	b:^|multiply	0.150502786136
+W	mul	b:^|product	0.1670249696
+W	mul	b:^|what	0.0968235517903
+W	mul	b:and|@n	0.156450865402
+W	mul	b:by|@n	0.127943769968
+W	mul	b:calculate|@n	0.136007246113
+W	mul	b:find|the	0.11053530513
+W	mul	b:is|@n	0.115062906233
+W	mul	b:multiply|@n	0.150502786136
+W	mul	b:of|@n	0.186747006165
+W	mul	b:product|of	0.278142902423
+W	mul	b:the|product	0.137849518839
+W	mul	b:times|@n	0.143495928669
+W	mul	b:what|is	0.100478426361
+W	mul	u:$	0.161742345661
+W	mul	u:*	0.149078546392
+W	mul	u:?	0.0616044790956
+W	mul	u:@n	0.385061208425
+W	mul	u:^	0.161742345661
+W	mul	u:and	0.15306919067
+W	mul	u:by	0.127943769968
+W	mul	u:calculate	0.126733010972
+W	mul	u:find	0.11053530513
+W	mul	u:is	0.0677085113805
+W	mul	u:multiply	0.150502786136
+W	mul	u:of	0.16001542015
+W	mul	u:product	0.278142902423
+W	mul	u:the	0.0677560822804
+W	mul	u:times	0.143495928669
+W	mul	u:what	0.0770884587194
+W	reject_entity	b:?|$	0.0719965793868
+W	reject_entity	b:@e|$	0.315184186262
+W	reject_entity	b:@e|?	0.102723951318
+W	reject_entity	b:@e|and	0.175947402433
+W	reject_entity	b:@e|into	0.169528310638
+W	reject_entity	b:@e|with	0.167702351709
+W	reject_entity	b:^|describe	0.175947402433
+W	reject_entity	b:^|translate	0.169528310638
+W	reject_entity	b:^|what	0.11315678073
+W	reject_entity	b:and|@e	0.175947402433
+W	reject_entity	b:connects|@e	0.167702351709
+W	reject_entity	b:describe|@e	0.175947402433
+W	reject_entity	b:into|@e	0.169528310638
+W	reject_entity	b:translate|@e	0.169528310638
+W	reject_entity	b:what|connects	0.167702351709
+W	reject_entity	b:with|@e	0.167702351709
+W	reject_entity	u:$	0.110973233206
+W	reject_entity	u:?	0.0719965793868
+W	reject_entity	u:@e	0.594468248022
+W	reject_entity	u:^	0.110973233206
+W	reject_entity	u:and	0.0883384064993
+W	reject_entity	u:connects	0.167702351709
+W	reject_entity	u:describe	0.175947402433
+W	reject_entity	u:into	0.154663962227
+W	reject_entity	u:translate	0.169528310638
+W	reject_entity	u:what	0.0900925617663
+W	reject_entity	u:with	0.0998211916582
+W	reject_num	b:?|$	0.0615451227072
+W	reject_num	b:@n|$	0.171693664021
+W	reject_num	b:@n|?	0.0967302615551
+W	reject_num	b:@n|and	0.0792343491853
+W	reject_num	b:@n|by	0.164499821906
+W	reject_num	b:@n|into	0.154403311305
+W	reject_num	b:@n|or	0.143357669241
+W	reject_num	b:@n|with	0.130326075536
+W	reject_num	b:^|compare	0.206423374289
+W	reject_num	b:^|convert	0.154403311305
+W	reject_num	b:^|divide	0.193504392766
+W	reject_num	b:^|which	0.143357669241
+W	reject_num	b:and|@n	0.0792343491853
+W	reject_num	b:by|@n	0.164499821906
+W	reject_num	b:compare|@n	0.206423374289
+W	reject_num	b:convert|@n	0.154403311305
+W	reject_num	b:divide|@n	0.193504392766
+W	reject_num	b:into|spanish	0.154403311305
+W	reject_num	b:is|larger	0.143357669241
+W	reject_num	b:larger|@n	0.143357669241
+W	reject_num	b:or|@n	0.143357669241
+W	reject_num	b:spanish|$	0.154403311305
+W	reject_num	b:which|is	0.143357669241
+W	reject_num	b:with|@n	0.175482364108
+W	reject_num	u:$	0.15087312067
+W	reject_num	u:?	0.0615451227072
+W	reject_num	u:@n	0.359184763438
+W	reject_num	u:^	0.15087312067
+W	reject_num	u:and	0.0775217041584
+W	reject_num	u:by	0.164499821906
+W	reject_num	u:compare	0.206423374289
+W	reject_num	u:convert	0.154403311305
+W	reject_num	u:divide	0.193504392766
+W	reject_num	u:into	0.140865132304
+W	reject_num	u:is	0.0676432737102
+W	reject_num	u:larger	0.143357669241
+W	reject_num	u:or	0.143357669241
+W	reject_num	u:spanish	0.154403311305
+W	reject_num	u:which	0.143357669241
+W	reject_num	u:with	0.122869041476
+W	rsub	b:@n|$	0.268716018181
+W	rsub	b:@n|away	0.134777959481
+W	rsub	b:@n|from	0.417526729369
+W	rsub	b:^|deduct	0.163995016578
+W	rsub	b:^|please	0.135952750536
+W	rsub	b:^|subtract	0.162512468721
+W	rsub	b:^|take	0.134777959481
+W	rsub	b:away|from	0.134777959481
+W	rsub	b:deduct|@n	0.163995016578
+W	rsub	b:from|@n	0.307654928915
+W	rsub	b:please|subtract	0.149018813388
+W	rsub	b:subtract|@n	0.278113093146
+W	rsub	b:take|@n	0.134777959481
+W	rsub	u:$	0.135353970449
+W	rsub	u:@n	0.322238206779
+W	rsub	u:^	0.135353970449
+W	rsub	u:away	0.134777959481
+W	rsub	u:deduct	0.163995016578
+W	rsub	u:from	0.301358260093
+W	rsub	u:please	0.126682231408
+W	rsub	u:subtract	0.278113093146
+W	rsub	u:take	0.134777959481
+W	skill_double	b:?|$	0.0478233945594
+W	skill_double	b:@n|$	0.153816541582
+W	skill_double	b:@n|?	0.075163867756
+W	skill_double	b:@n|and	0.241024242131
+W	skill_double	b:^|compute	0.102047613838
+W	skill_double	b:^|double	0.12254662809
+W	skill_double	b:^|find	0.0869814711258
+W	skill_double	b:^|what	0.075163867756
+W	skill_double	b:and|@n	0.241024242131
+W	skill_double	b:combined|value	0.210765810169
+W	skill_double	b:compute|double	0.127264446863
+W	skill_double	b:double|combined	0.210765810169
+W	skill_double	b:double|sum	0.127264446863
+W	skill_double	b:find|the	0.0869814711258
+W	skill_double	b:is|twice	0.111395510768
+W	skill_double	b:of|@n	0.287697709535
+W	skill_double	b:sum|of	0.202886973081
+W	skill_double	b:the|double	0.108475332189
+W	skill_double	b:the|sum	0.101628282644
+W	skill_double	b:twice|the	0.111395510768
+W	skill_double	b:value|of	0.210765810169
+W	skill_double	b:what|is	0.0780011372408
+W	skill_double	u:$	0.101567320558
+W	skill_double	u:?	0.0478233945594
+W	skill_double	u:@n	0.241802077438
+W	skill_double	u:^	0.101567320558
+W	skill_double	u:and	0.235814519657
+W	skill_double	u:combined	0.210765810169
+W	skill_double	u:compute	0.0970300227014
+W	skill_double	u:double	0.304582492023
+W	skill_double	u:find	0.0869814711258
+W	skill_double	u:is	0.0525619387149
+W	skill_double	u:of	0.246515704925
+W	skill_double	u:sum	0.191370644317
+W	skill_double	u:the	0.108071374147
+W	skill_double	u:twice	0.111395510768
+W	skill_double	u:value	0.210765810169
+W	skill_double	u:what	0.0598435670822
+W	skill_quote	b:,|@n	0.0468471403617
+W	skill_quote	b:?|$	0.0451613285837
+W	skill_quote	b:@n|$	0.148921420694
+W	skill_quote	b:@n|,	0.0468471403617
+W	skill_quote	b:@n|?	0.0709799076503
+W	skill_quote	b:@n|and	0.178008747903
+W	skill_quote	b:^|calculate	0.090389401116
+W	skill_quote	b:^|compute	0.0919227138251
+W	skill_quote	b:^|shipping	0.125919715593
+W	skill_quote	b:^|what	0.0709799076503
+W	skill_quote	b:and|@n	0.178008747903
+W	skill_quote	b:calculate|the	0.106326839584
+W	skill_quote	b:compute|shipping	0.114637597971
+W	skill_quote	b:for|@n	0.270578933935
+W	skill_quote	b:is|the	0.0894269879017
+W	skill_quote	b:quote|for	0.286861869967
+W	skill_quote	b:quote|with	0.114637597971
+W	skill_quote	b:shipping|quote	0.36250164776
+W	skill_quote	b:the|shipping	0.19297522949
+W	skill_quote	b:what|is	0.0736592419105
+W	skill_quote	b:with|@n	0.0974544514491
+W	skill_quote	u:$	0.0977607173852
+W	skill_quote	u:,	0.0468471403617
+W	skill_quote	u:?	0.0451613285837
+W	skill_quote	u:@n	0.232739668879
+W	skill_quote	u:^	0.0977607173852
+W	skill_quote	u:and	0.174161101018
+W	skill_quote	u:calculate	0.090389401116
+W	skill_quote	u:compute	0.0874029550892
+W	skill_quote	u:for	0.270578933935
+W	skill_quote	u:is	0.0496361039857
+W	skill_quote	u:quote	0.36250164776
+W	skill_quote	u:shipping	0.36250164776
+W	skill_quote	u:the	0.103967523843
+W	skill_quote	u:what	0.0565124040549
+W	skill_quote	u:with	0.0682355466201
+W	skill_square	b:?|$	0.0459772889409
+W	skill_square	b:@n|$	0.166082735064
+W	skill_square	b:@n|?	0.0722623497886
+W	skill_square	b:@n|and	0.253479581228
+W	skill_square	b:^|compute	0.0947972919557
+W	skill_square	b:^|find	0.0994768982913
+W	skill_square	b:^|square	0.144577179729
+W	skill_square	b:^|what	0.0722623497886
+W	skill_square	b:and|@n	0.253479581228
+W	skill_square	b:between|@n	0.107095358505
+W	skill_square	b:compute|squared	0.118222508799
+W	skill_square	b:difference|between	0.107095358505
+W	skill_square	b:difference|for	0.118222508799
+W	skill_square	b:difference|of	0.215406810929
+W	skill_square	b:find|the	0.0994768982913
+W	skill_square	b:for|@n	0.0947972919557
+W	skill_square	b:is|the	0.0910427259519
+W	skill_square	b:of|@n	0.164549374122
+W	skill_square	b:squared|difference	0.118222508799
+W	skill_square	b:square|difference	0.319412317362
+W	skill_square	b:the|square	0.210886130382
+W	skill_square	b:what|is	0.0749900933985
+W	skill_square	u:$	0.106815985205
+W	skill_square	u:?	0.0459772889409
+W	skill_square	u:@n	0.254297612503
+W	skill_square	u:^	0.106815985205
+W	skill_square	u:and	0.248000637454
+W	skill_square	u:between	0.107095358505
+W	skill_square	u:compute	0.0901361927494
+W	skill_square	u:difference	0.360138421972
+W	skill_square	u:find	0.0994768982913
+W	skill_square	u:for	0.0947972919557
+W	skill_square	u:is	0.0505329131454
+W	skill_square	u:of	0.1409952308
+W	skill_square	u:square	0.319412317362
+W	skill_square	u:squared	0.118222508799
+W	skill_square	u:the	0.113617218368
+W	skill_square	u:what	0.0575334519923
+W	sub	b:-|@n	0.127630277667
+W	sub	b:?|$	0.0547357324168
+W	sub	b:@n|$	0.287739153832
+W	sub	b:@n|-	0.127630277667
+W	sub	b:@n|?	0.0860279658272
+W	sub	b:@n|and	0.13981631047
+W	sub	b:@n|by	0.116658966847
+W	sub	b:@n|minus	0.237579621404
+W	sub	b:^|calculate	0.112993330231
+W	sub	b:^|compute	0.102340957042
+W	sub	b:^|difference	0.150513246761
+W	sub	b:^|find	0.0977826899988
+W	sub	b:^|subtract	0.125195990323
+W	sub	b:^|what	0.0860279658272
+W	sub	b:and|@n	0.13981631047
+W	sub	b:by|@n	0.116658966847
+W	sub	b:calculate|@n	0.121262104924
+W	sub	b:compute|@n	0.127630277667
+W	sub	b:difference|of	0.218472466771
+W	sub	b:find|the	0.0977826899988
+W	sub	b:is|@n	0.102233677472
+W	sub	b:minus|@n	0.237579621404
+W	sub	b:of|@n	0.166891230203
+W	sub	b:subtract|@n	0.116658966847
+W	sub	b:the|difference	0.121945624081
+W	sub	b:what|is	0.0892753309453
+W	sub	u:$	0.172506782239
+W	sub	u:-	0.127630277667
+W	sub	u:?	0.0547357324168
+W	sub	u:@n	0.410688182857
+W	sub	u:^	0.172506782239
+W	sub	u:and	0.136794190502
+W	sub	u:by	0.116658966847
+W	sub	u:calculate	0.112993330231
+W	sub	u:compute	0.0973089424796
+W	sub	u:difference	0.198648053522
+W	sub	u:find	0.0977826899988
+W	sub	u:is	0.0601591802362
+W	sub	u:minus	0.237579621404
+W	sub	u:of	0.143001865832
+W	sub	u:subtract	0.116658966847
+W	sub	u:the	0.059938966843
+W	sub	u:what	0.0684932867031
+W	world_east_blocked	b:,|@n	0.207877133807
+W	world_east_blocked	b:?|$	0.0630888693754
+W	world_east_blocked	b:@n|,	0.207877133807
+W	world_east_blocked	b:@n|move	0.114993183088
+W	world_east_blocked	b:@n|what	0.0991565629812
+W	world_east_blocked	b:@n|with	0.0943294202689
+W	world_east_blocked	b:^|at	0.0991565629812
+W	world_east_blocked	b:^|from	0.114993183088
+W	world_east_blocked	b:^|predict	0.100812910057
+W	world_east_blocked	b:after|moving	0.100812910057
+W	world_east_blocked	b:at|@n	0.0991565629812
+W	world_east_blocked	b:blocked|?	0.117835403657
+W	world_east_blocked	b:blocked|ground	0.136655282712
+W	world_east_blocked	b:blocked|path	0.11980376884
+W	world_east_blocked	b:east|from	0.136308085564
+W	world_east_blocked	b:east|on	0.155481085019
+W	world_east_blocked	b:east|path	0.134068555936
+W	world_east_blocked	b:from|@n	0.157204619629
+W	world_east_blocked	b:ground|$	0.114993183088
+W	world_east_blocked	b:happens|if	0.0991565629812
+W	world_east_blocked	b:if|the	0.0991565629812
+W	world_east_blocked	b:is|blocked	0.117835403657
+W	world_east_blocked	b:move|east	0.155481085019
+W	world_east_blocked	b:moving|east	0.136308085564
+W	world_east_blocked	b:on|blocked	0.136655282712
+W	world_east_blocked	b:path|$	0.100812910057
+W	world_east_blocked	b:path|is	0.0991565629812
+W	world_east_blocked	b:position|after	0.100812910057
+W	world_east_blocked	b:predict|position	0.100812910057
+W	world_east_blocked	b:the|east	0.134068555936
+W	world_east_blocked	b:what|happens	0.0991565629812
+W	world_east_blocked	b:with|blocked	0.11980376884
+W	world_east_blocked	u:$	0.100941043111
+W	world_east_blocked	u:,	0.207877133807
+W	world_east_blocked	u:?	0.0630888693754
+W	world_east_blocked	u:@n	0.24031109405
+W	world_east_blocked	u:^	0.100941043111
+W	world_east_blocked	u:after	0.100812910057
+W	world_east_blocked	u:at	0.0991565629812
+W	world_east_blocked	u:blocked	0.277844133242
+W	world_east_blocked	u:east	0.340330596666
+W	world_east_blocked	u:from	0.153987166131
+W	world_east_blocked	u:ground	0.114993183088
+W	world_east_blocked	u:happens	0.0991565629812
+W	world_east_blocked	u:if	0.0991565629812
+W	world_east_blocked	u:is	0.0693399813261
+W	world_east_blocked	u:move	0.114993183088
+W	world_east_blocked	u:moving	0.100812910057
+W	world_east_blocked	u:on	0.114993183088
+W	world_east_blocked	u:path	0.159210627811
+W	world_east_blocked	u:position	0.100812910057
+W	world_east_blocked	u:predict	0.100812910057
+W	world_east_blocked	u:the	0.072230906644
+W	world_east_blocked	u:what	0.0789459431182
+W	world_east_blocked	u:with	0.088932052958
+W	world_east_free	b:,|@n	0.207877133807
+W	world_east_free	b:?|$	0.0630888693754
+W	world_east_free	b:@n|,	0.207877133807
+W	world_east_free	b:@n|move	0.114993183088
+W	world_east_free	b:@n|what	0.0991565629812
+W	world_east_free	b:@n|with	0.0943294202689
+W	world_east_free	b:^|at	0.0991565629812
+W	world_east_free	b:^|from	0.114993183088
+W	world_east_free	b:^|predict	0.100812910057
+W	world_east_free	b:after|moving	0.100812910057
+W	world_east_free	b:at|@n	0.0991565629812
+W	world_east_free	b:east|from	0.136308085564
+W	world_east_free	b:east|on	0.155481085019
+W	world_east_free	b:east|path	0.134068555936
+W	world_east_free	b:free|?	0.117835403657
+W	world_east_free	b:free|ground	0.136655282712
+W	world_east_free	b:free|path	0.11980376884
+W	world_east_free	b:from|@n	0.157204619629
+W	world_east_free	b:ground|$	0.114993183088
+W	world_east_free	b:happens|if	0.0991565629812
+W	world_east_free	b:if|the	0.0991565629812
+W	world_east_free	b:is|free	0.117835403657
+W	world_east_free	b:move|east	0.155481085019
+W	world_east_free	b:moving|east	0.136308085564
+W	world_east_free	b:on|free	0.136655282712
+W	world_east_free	b:path|$	0.100812910057
+W	world_east_free	b:path|is	0.0991565629812
+W	world_east_free	b:position|after	0.100812910057
+W	world_east_free	b:predict|position	0.100812910057
+W	world_east_free	b:the|east	0.134068555936
+W	world_east_free	b:what|happens	0.0991565629812
+W	world_east_free	b:with|free	0.11980376884
+W	world_east_free	u:$	0.100941043111
+W	world_east_free	u:,	0.207877133807
+W	world_east_free	u:?	0.0630888693754
+W	world_east_free	u:@n	0.24031109405
+W	world_east_free	u:^	0.100941043111
+W	world_east_free	u:after	0.100812910057
+W	world_east_free	u:at	0.0991565629812
+W	world_east_free	u:east	0.340330596666
+W	world_east_free	u:free	0.277844133242
+W	world_east_free	u:from	0.153987166131
+W	world_east_free	u:ground	0.114993183088
+W	world_east_free	u:happens	0.0991565629812
+W	world_east_free	u:if	0.0991565629812
+W	world_east_free	u:is	0.0693399813261
+W	world_east_free	u:move	0.114993183088
+W	world_east_free	u:moving	0.100812910057
+W	world_east_free	u:on	0.114993183088
+W	world_east_free	u:path	0.159210627811
+W	world_east_free	u:position	0.100812910057
+W	world_east_free	u:predict	0.100812910057
+W	world_east_free	u:the	0.072230906644
+W	world_east_free	u:what	0.0789459431182
+W	world_east_free	u:with	0.088932052958
+W	world_north_blocked	b:,|@n	0.207877133807
+W	world_north_blocked	b:?|$	0.0630888693754
+W	world_north_blocked	b:@n|,	0.207877133807
+W	world_north_blocked	b:@n|move	0.114993183088
+W	world_north_blocked	b:@n|what	0.0991565629812
+W	world_north_blocked	b:@n|with	0.0943294202689
+W	world_north_blocked	b:^|at	0.0991565629812
+W	world_north_blocked	b:^|from	0.114993183088
+W	world_north_blocked	b:^|predict	0.100812910057
+W	world_north_blocked	b:after|moving	0.100812910057
+W	world_north_blocked	b:at|@n	0.0991565629812
+W	world_north_blocked	b:blocked|?	0.117835403657
+W	world_north_blocked	b:blocked|ground	0.136655282712
+W	world_north_blocked	b:blocked|path	0.11980376884
+W	world_north_blocked	b:from|@n	0.157204619629
+W	world_north_blocked	b:ground|$	0.114993183088
+W	world_north_blocked	b:happens|if	0.0991565629812
+W	world_north_blocked	b:if|the	0.0991565629812
+W	world_north_blocked	b:is|blocked	0.117835403657
+W	world_north_blocked	b:move|north	0.155481085019
+W	world_north_blocked	b:moving|north	0.136308085564
+W	world_north_blocked	b:north|from	0.136308085564
+W	world_north_blocked	b:north|on	0.155481085019
+W	world_north_blocked	b:north|path	0.134068555936
+W	world_north_blocked	b:on|blocked	0.136655282712
+W	world_north_blocked	b:path|$	0.100812910057
+W	world_north_blocked	b:path|is	0.0991565629812
+W	world_north_blocked	b:position|after	0.100812910057
+W	world_north_blocked	b:predict|position	0.100812910057
+W	world_north_blocked	b:the|north	0.134068555936
+W	world_north_blocked	b:what|happens	0.0991565629812
+W	world_north_blocked	b:with|blocked	0.11980376884
+W	world_north_blocked	u:$	0.100941043111
+W	world_north_blocked	u:,	0.207877133807
+W	world_north_blocked	u:?	0.0630888693754
+W	world_north_blocked	u:@n	0.24031109405
+W	world_north_blocked	u:^	0.100941043111
+W	world_north_blocked	u:after	0.100812910057
+W	world_north_blocked	u:at	0.0991565629812
+W	world_north_blocked	u:blocked	0.277844133242
+W	world_north_blocked	u:from	0.153987166131
+W	world_north_blocked	u:ground	0.114993183088
+W	world_north_blocked	u:happens	0.0991565629812
+W	world_north_blocked	u:if	0.0991565629812
+W	world_north_blocked	u:is	0.0693399813261
+W	world_north_blocked	u:move	0.114993183088
+W	world_north_blocked	u:moving	0.100812910057
+W	world_north_blocked	u:north	0.340330596666
+W	world_north_blocked	u:on	0.114993183088
+W	world_north_blocked	u:path	0.159210627811
+W	world_north_blocked	u:position	0.100812910057
+W	world_north_blocked	u:predict	0.100812910057
+W	world_north_blocked	u:the	0.072230906644
+W	world_north_blocked	u:what	0.0789459431182
+W	world_north_blocked	u:with	0.088932052958
+W	world_north_free	b:,|@n	0.207877133807
+W	world_north_free	b:?|$	0.0630888693754
+W	world_north_free	b:@n|,	0.207877133807
+W	world_north_free	b:@n|move	0.114993183088
+W	world_north_free	b:@n|what	0.0991565629812
+W	world_north_free	b:@n|with	0.0943294202689
+W	world_north_free	b:^|at	0.0991565629812
+W	world_north_free	b:^|from	0.114993183088
+W	world_north_free	b:^|predict	0.100812910057
+W	world_north_free	b:after|moving	0.100812910057
+W	world_north_free	b:at|@n	0.0991565629812
+W	world_north_free	b:free|?	0.117835403657
+W	world_north_free	b:free|ground	0.136655282712
+W	world_north_free	b:free|path	0.11980376884
+W	world_north_free	b:from|@n	0.157204619629
+W	world_north_free	b:ground|$	0.114993183088
+W	world_north_free	b:happens|if	0.0991565629812
+W	world_north_free	b:if|the	0.0991565629812
+W	world_north_free	b:is|free	0.117835403657
+W	world_north_free	b:move|north	0.155481085019
+W	world_north_free	b:moving|north	0.136308085564
+W	world_north_free	b:north|from	0.136308085564
+W	world_north_free	b:north|on	0.155481085019
+W	world_north_free	b:north|path	0.134068555936
+W	world_north_free	b:on|free	0.136655282712
+W	world_north_free	b:path|$	0.100812910057
+W	world_north_free	b:path|is	0.0991565629812
+W	world_north_free	b:position|after	0.100812910057
+W	world_north_free	b:predict|position	0.100812910057
+W	world_north_free	b:the|north	0.134068555936
+W	world_north_free	b:what|happens	0.0991565629812
+W	world_north_free	b:with|free	0.11980376884
+W	world_north_free	u:$	0.100941043111
+W	world_north_free	u:,	0.207877133807
+W	world_north_free	u:?	0.0630888693754
+W	world_north_free	u:@n	0.24031109405
+W	world_north_free	u:^	0.100941043111
+W	world_north_free	u:after	0.100812910057
+W	world_north_free	u:at	0.0991565629812
+W	world_north_free	u:free	0.277844133242
+W	world_north_free	u:from	0.153987166131
+W	world_north_free	u:ground	0.114993183088
+W	world_north_free	u:happens	0.0991565629812
+W	world_north_free	u:if	0.0991565629812
+W	world_north_free	u:is	0.0693399813261
+W	world_north_free	u:move	0.114993183088
+W	world_north_free	u:moving	0.100812910057
+W	world_north_free	u:north	0.340330596666
+W	world_north_free	u:on	0.114993183088
+W	world_north_free	u:path	0.159210627811
+W	world_north_free	u:position	0.100812910057
+W	world_north_free	u:predict	0.100812910057
+W	world_north_free	u:the	0.072230906644
+W	world_north_free	u:what	0.0789459431182
+W	world_north_free	u:with	0.088932052958
+W	world_south_blocked	b:,|@n	0.207877133807
+W	world_south_blocked	b:?|$	0.0630888693754
+W	world_south_blocked	b:@n|,	0.207877133807
+W	world_south_blocked	b:@n|move	0.114993183088
+W	world_south_blocked	b:@n|what	0.0991565629812
+W	world_south_blocked	b:@n|with	0.0943294202689
+W	world_south_blocked	b:^|at	0.0991565629812
+W	world_south_blocked	b:^|from	0.114993183088
+W	world_south_blocked	b:^|predict	0.100812910057
+W	world_south_blocked	b:after|moving	0.100812910057
+W	world_south_blocked	b:at|@n	0.0991565629812
+W	world_south_blocked	b:blocked|?	0.117835403657
+W	world_south_blocked	b:blocked|ground	0.136655282712
+W	world_south_blocked	b:blocked|path	0.11980376884
+W	world_south_blocked	b:from|@n	0.157204619629
+W	world_south_blocked	b:ground|$	0.114993183088
+W	world_south_blocked	b:happens|if	0.0991565629812
+W	world_south_blocked	b:if|the	0.0991565629812
+W	world_south_blocked	b:is|blocked	0.117835403657
+W	world_south_blocked	b:move|south	0.155481085019
+W	world_south_blocked	b:moving|south	0.136308085564
+W	world_south_blocked	b:on|blocked	0.136655282712
+W	world_south_blocked	b:path|$	0.100812910057
+W	world_south_blocked	b:path|is	0.0991565629812
+W	world_south_blocked	b:position|after	0.100812910057
+W	world_south_blocked	b:predict|position	0.100812910057
+W	world_south_blocked	b:south|from	0.136308085564
+W	world_south_blocked	b:south|on	0.155481085019
+W	world_south_blocked	b:south|path	0.134068555936
+W	world_south_blocked	b:the|south	0.134068555936
+W	world_south_blocked	b:what|happens	0.0991565629812
+W	world_south_blocked	b:with|blocked	0.11980376884
+W	world_south_blocked	u:$	0.100941043111
+W	world_south_blocked	u:,	0.207877133807
+W	world_south_blocked	u:?	0.0630888693754
+W	world_south_blocked	u:@n	0.24031109405
+W	world_south_blocked	u:^	0.100941043111
+W	world_south_blocked	u:after	0.100812910057
+W	world_south_blocked	u:at	0.0991565629812
+W	world_south_blocked	u:blocked	0.277844133242
+W	world_south_blocked	u:from	0.153987166131
+W	world_south_blocked	u:ground	0.114993183088
+W	world_south_blocked	u:happens	0.0991565629812
+W	world_south_blocked	u:if	0.0991565629812
+W	world_south_blocked	u:is	0.0693399813261
+W	world_south_blocked	u:move	0.114993183088
+W	world_south_blocked	u:moving	0.100812910057
+W	world_south_blocked	u:on	0.114993183088
+W	world_south_blocked	u:path	0.159210627811
+W	world_south_blocked	u:position	0.100812910057
+W	world_south_blocked	u:predict	0.100812910057
+W	world_south_blocked	u:south	0.340330596666
+W	world_south_blocked	u:the	0.072230906644
+W	world_south_blocked	u:what	0.0789459431182
+W	world_south_blocked	u:with	0.088932052958
+W	world_south_free	b:,|@n	0.207877133807
+W	world_south_free	b:?|$	0.0630888693754
+W	world_south_free	b:@n|,	0.207877133807
+W	world_south_free	b:@n|move	0.114993183088
+W	world_south_free	b:@n|what	0.0991565629812
+W	world_south_free	b:@n|with	0.0943294202689
+W	world_south_free	b:^|at	0.0991565629812
+W	world_south_free	b:^|from	0.114993183088
+W	world_south_free	b:^|predict	0.100812910057
+W	world_south_free	b:after|moving	0.100812910057
+W	world_south_free	b:at|@n	0.0991565629812
+W	world_south_free	b:free|?	0.117835403657
+W	world_south_free	b:free|ground	0.136655282712
+W	world_south_free	b:free|path	0.11980376884
+W	world_south_free	b:from|@n	0.157204619629
+W	world_south_free	b:ground|$	0.114993183088
+W	world_south_free	b:happens|if	0.0991565629812
+W	world_south_free	b:if|the	0.0991565629812
+W	world_south_free	b:is|free	0.117835403657
+W	world_south_free	b:move|south	0.155481085019
+W	world_south_free	b:moving|south	0.136308085564
+W	world_south_free	b:on|free	0.136655282712
+W	world_south_free	b:path|$	0.100812910057
+W	world_south_free	b:path|is	0.0991565629812
+W	world_south_free	b:position|after	0.100812910057
+W	world_south_free	b:predict|position	0.100812910057
+W	world_south_free	b:south|from	0.136308085564
+W	world_south_free	b:south|on	0.155481085019
+W	world_south_free	b:south|path	0.134068555936
+W	world_south_free	b:the|south	0.134068555936
+W	world_south_free	b:what|happens	0.0991565629812
+W	world_south_free	b:with|free	0.11980376884
+W	world_south_free	u:$	0.100941043111
+W	world_south_free	u:,	0.207877133807
+W	world_south_free	u:?	0.0630888693754
+W	world_south_free	u:@n	0.24031109405
+W	world_south_free	u:^	0.100941043111
+W	world_south_free	u:after	0.100812910057
+W	world_south_free	u:at	0.0991565629812
+W	world_south_free	u:free	0.277844133242
+W	world_south_free	u:from	0.153987166131
+W	world_south_free	u:ground	0.114993183088
+W	world_south_free	u:happens	0.0991565629812
+W	world_south_free	u:if	0.0991565629812
+W	world_south_free	u:is	0.0693399813261
+W	world_south_free	u:move	0.114993183088
+W	world_south_free	u:moving	0.100812910057
+W	world_south_free	u:on	0.114993183088
+W	world_south_free	u:path	0.159210627811
+W	world_south_free	u:position	0.100812910057
+W	world_south_free	u:predict	0.100812910057
+W	world_south_free	u:south	0.340330596666
+W	world_south_free	u:the	0.072230906644
+W	world_south_free	u:what	0.0789459431182
+W	world_south_free	u:with	0.088932052958
+W	world_west_blocked	b:,|@n	0.207877133807
+W	world_west_blocked	b:?|$	0.0630888693754
+W	world_west_blocked	b:@n|,	0.207877133807
+W	world_west_blocked	b:@n|move	0.114993183088
+W	world_west_blocked	b:@n|what	0.0991565629812
+W	world_west_blocked	b:@n|with	0.0943294202689
+W	world_west_blocked	b:^|at	0.0991565629812
+W	world_west_blocked	b:^|from	0.114993183088
+W	world_west_blocked	b:^|predict	0.100812910057
+W	world_west_blocked	b:after|moving	0.100812910057
+W	world_west_blocked	b:at|@n	0.0991565629812
+W	world_west_blocked	b:blocked|?	0.117835403657
+W	world_west_blocked	b:blocked|ground	0.136655282712
+W	world_west_blocked	b:blocked|path	0.11980376884
+W	world_west_blocked	b:from|@n	0.157204619629
+W	world_west_blocked	b:ground|$	0.114993183088
+W	world_west_blocked	b:happens|if	0.0991565629812
+W	world_west_blocked	b:if|the	0.0991565629812
+W	world_west_blocked	b:is|blocked	0.117835403657
+W	world_west_blocked	b:move|west	0.155481085019
+W	world_west_blocked	b:moving|west	0.136308085564
+W	world_west_blocked	b:on|blocked	0.136655282712
+W	world_west_blocked	b:path|$	0.100812910057
+W	world_west_blocked	b:path|is	0.0991565629812
+W	world_west_blocked	b:position|after	0.100812910057
+W	world_west_blocked	b:predict|position	0.100812910057
+W	world_west_blocked	b:the|west	0.134068555936
+W	world_west_blocked	b:west|from	0.136308085564
+W	world_west_blocked	b:west|on	0.155481085019
+W	world_west_blocked	b:west|path	0.134068555936
+W	world_west_blocked	b:what|happens	0.0991565629812
+W	world_west_blocked	b:with|blocked	0.11980376884
+W	world_west_blocked	u:$	0.100941043111
+W	world_west_blocked	u:,	0.207877133807
+W	world_west_blocked	u:?	0.0630888693754
+W	world_west_blocked	u:@n	0.24031109405
+W	world_west_blocked	u:^	0.100941043111
+W	world_west_blocked	u:after	0.100812910057
+W	world_west_blocked	u:at	0.0991565629812
+W	world_west_blocked	u:blocked	0.277844133242
+W	world_west_blocked	u:from	0.153987166131
+W	world_west_blocked	u:ground	0.114993183088
+W	world_west_blocked	u:happens	0.0991565629812
+W	world_west_blocked	u:if	0.0991565629812
+W	world_west_blocked	u:is	0.0693399813261
+W	world_west_blocked	u:move	0.114993183088
+W	world_west_blocked	u:moving	0.100812910057
+W	world_west_blocked	u:on	0.114993183088
+W	world_west_blocked	u:path	0.159210627811
+W	world_west_blocked	u:position	0.100812910057
+W	world_west_blocked	u:predict	0.100812910057
+W	world_west_blocked	u:the	0.072230906644
+W	world_west_blocked	u:west	0.340330596666
+W	world_west_blocked	u:what	0.0789459431182
+W	world_west_blocked	u:with	0.088932052958
+W	world_west_free	b:,|@n	0.207877133807
+W	world_west_free	b:?|$	0.0630888693754
+W	world_west_free	b:@n|,	0.207877133807
+W	world_west_free	b:@n|move	0.114993183088
+W	world_west_free	b:@n|what	0.0991565629812
+W	world_west_free	b:@n|with	0.0943294202689
+W	world_west_free	b:^|at	0.0991565629812
+W	world_west_free	b:^|from	0.114993183088
+W	world_west_free	b:^|predict	0.100812910057
+W	world_west_free	b:after|moving	0.100812910057
+W	world_west_free	b:at|@n	0.0991565629812
+W	world_west_free	b:free|?	0.117835403657
+W	world_west_free	b:free|ground	0.136655282712
+W	world_west_free	b:free|path	0.11980376884
+W	world_west_free	b:from|@n	0.157204619629
+W	world_west_free	b:ground|$	0.114993183088
+W	world_west_free	b:happens|if	0.0991565629812
+W	world_west_free	b:if|the	0.0991565629812
+W	world_west_free	b:is|free	0.117835403657
+W	world_west_free	b:move|west	0.155481085019
+W	world_west_free	b:moving|west	0.136308085564
+W	world_west_free	b:on|free	0.136655282712
+W	world_west_free	b:path|$	0.100812910057
+W	world_west_free	b:path|is	0.0991565629812
+W	world_west_free	b:position|after	0.100812910057
+W	world_west_free	b:predict|position	0.100812910057
+W	world_west_free	b:the|west	0.134068555936
+W	world_west_free	b:west|from	0.136308085564
+W	world_west_free	b:west|on	0.155481085019
+W	world_west_free	b:west|path	0.134068555936
+W	world_west_free	b:what|happens	0.0991565629812
+W	world_west_free	b:with|free	0.11980376884
+W	world_west_free	u:$	0.100941043111
+W	world_west_free	u:,	0.207877133807
+W	world_west_free	u:?	0.0630888693754
+W	world_west_free	u:@n	0.24031109405
+W	world_west_free	u:^	0.100941043111
+W	world_west_free	u:after	0.100812910057
+W	world_west_free	u:at	0.0991565629812
+W	world_west_free	u:free	0.277844133242
+W	world_west_free	u:from	0.153987166131
+W	world_west_free	u:ground	0.114993183088
+W	world_west_free	u:happens	0.0991565629812
+W	world_west_free	u:if	0.0991565629812
+W	world_west_free	u:is	0.0693399813261
+W	world_west_free	u:move	0.114993183088
+W	world_west_free	u:moving	0.100812910057
+W	world_west_free	u:on	0.114993183088
+W	world_west_free	u:path	0.159210627811
+W	world_west_free	u:position	0.100812910057
+W	world_west_free	u:predict	0.100812910057
+W	world_west_free	u:the	0.072230906644
+W	world_west_free	u:west	0.340330596666
+W	world_west_free	u:what	0.0789459431182
+W	world_west_free	u:with	0.088932052958

@@ -45,9 +45,9 @@ Reuse R04 entities/events, R07 temporal evidence, R10 persistence, previous exac
 | V2-01 | Architecture decision, contracts, frozen evaluation protocol (this document) |
 | V2-02 | CPU A/B pilot partial; stronger full benchmark deferred until own prototype is ready |
 | V2-03 | Native loop and first learned Rust routing integrated; heuristic retained, stronger evaluation pending |
-| V2-04 | Own trainable semantic representation and calibrated grounding — next |
-| V2-05 | Controlled acquisition/reuse/revision of skills; compare retention and transfer |
-| V2-06 | Learned world-model hypothesis and prediction; test new environments |
+| V2-04 | First bounded learned grounding integrated; raw coverage gate failed, remains active |
+| V2-05 | Bounded induced RPN skills, validation/version/rollback integrated; broader acquisition open |
+| V2-06 | Learned grid transitions and bounded planning integrated; general world model open |
 | V2-07 | Independent end-to-end comparisons with A/B/C, ablations and external systems when authorized |
 | V2-08 | Controlled multi-source education only after measured gates |
 | V2-09 | Separate public read-only global service, isolated user context |
@@ -57,3 +57,5 @@ See [evaluation protocol](V2-EVALUATION.md) and [baseline pilot](../prototype/v2
 V2-03 first native cycle: [report](../prototype/v2/core/README.md), #72. C++20 shared task/budget and verification, direct retrieval, forward/backward graph inference, bounded arithmetic; no pretrained LLM/Python runtime. 1143/1143 regression statuses/values, 18 controls and UBSan PASS. Fixed/adaptive logical units 6244/5687 (-8.92%); variable batch timing, no robust speed claim. 136832 B binary, 39016 B snapshot, 4336 KiB native smoke RSS. Static degree heuristic, not learned; next learned routing and independent evaluation. V2-02 strong B deferred until own prototype comparison, not completed. Mass NO-GO.
 
 V2-03 learned routing: [report](../prototype/v2/routing/README.md), #72. Rust 1.100.1 optional native C ABI with C++20 shared solver; 4603 training traces, 4800 held-out synthetic graph queries (960 unseen family), 44 cells/885 B model. All full-budget statuses match; tight degree/learned 3658/3648 of 4800, full logical units 236812/236916, no learned advantage. Real projection CLI 841/841, original core 1143/1143, Rust 2 tests, C++ UBSan PASS. Hybrid unstripped binary 5494672 B, smoke RSS 4764 KiB vs standalone 4300 KiB. Retain simple default, hybrid optional; V2-04 own learned semantic representation next. Strong B and full independent evaluation open, mass NO-GO.
+
+V2-04–06 integrated pilot: [report](../prototype/v2/integrated/README.md), #72. Native C++20 text-to-task classifier (74 demos, 295 features), three synthesized/versioned skills, learned world transitions (128 observations) and bounded planning. Final regression 346/369 (23 refusals), fresh generated 268/286 (18 refusals), no wrong there; 120/120 held-out synthetic map statuses/plans, 18+9 controls, UBSan PASS. Binary 235320 B, native smoke RSS 5120 KiB, model+dictionary 51930 B incl inactive revision. Entire raw SVAMP 0/1000 and GSM8K-test 0/1319, all refused. V2-04–06 first bounded integration only; raw natural-language gate failed, V2-07 other-model comparison NOT RUN. Next executable semantic learning from suitable real supervision, broader composition and independent coverage. Mass NO-GO.

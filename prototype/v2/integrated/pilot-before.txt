@@ -1,0 +1,25 @@
+fact_derived {'all': 32, 'correct': 32}
+fact_direct {'all': 64, 'correct': 64}
+numeric {'all': 95, 'correct': 59, 'refused': 36}
+ood {'all': 10, 'correct': 9, 'wrong': 1}
+skill {'all': 72, 'correct': 72}
+world {'all': 96, 'correct': 96}
+total {'all': 369, 'correct': 332, 'refused': 36, 'wrong': 1} batch_wall_ms 16.392591
+error {"case": {"text": "please add -13 to -21", "goal": "add", "expected": "-34", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add -7 to -9", "goal": "add", "expected": "-16", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add 19 to -24", "goal": "add", "expected": "-5", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add -4 to -18", "goal": "add", "expected": "-22", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add 4 to -2", "goal": "add", "expected": "2", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add -5 to 18", "goal": "add", "expected": "13", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add -11 to -10", "goal": "add", "expected": "-21", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add 14 to -20", "goal": "add", "expected": "-6", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add -24 to 10", "goal": "add", "expected": "-14", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add -3 to -24", "goal": "add", "expected": "-27", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add -21 to 16", "goal": "add", "expected": "-5", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "please add 1 to -7", "goal": "add", "expected": "-6", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.23474", "margin": "0.10166"}
+error {"case": {"text": "calculate 8 minus 11", "goal": "sub", "expected": "-3", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.37208", "margin": "0.01038"}
+error {"case": {"text": "calculate 22 minus -21", "goal": "sub", "expected": "43", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.37208", "margin": "0.01038"}
+error {"case": {"text": "calculate -18 minus 6", "goal": "sub", "expected": "-24", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.37208", "margin": "0.01038"}
+error {"case": {"text": "calculate 17 minus -3", "goal": "sub", "expected": "20", "kind": "numeric"}, "status": "unsupported", "goal": "unsupported", "value": "-", "score": "0.37208", "margin": "0.01038"}
+error_count 37
+skill revision, unrelated retention, rollback PASS
