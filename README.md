@@ -41,3 +41,5 @@ SLOG-transfer: zero-shot external test/gen repair exact 2699/4046, 4677/17000; 1
 SLOG-relative: strict test/gen exact 2947/4046, 7436/17000; center embedding 2000/2000 gen; COGS gen unchanged. [Отчёт](experiments/SLOG-relative/README.md). Mass NO-GO.
 
 SLOG-questions: strict test/gen exact 3237/4046, 12187/17000; COGS gen unchanged. [Отчёт](experiments/SLOG-questions/README.md). Mass NO-GO.
+
+SLOG-relative-gaps (experimental): strict test/gen exact 3451/4046, 13642/17000; new semantic errors require boundary resolution. COGS gen unchanged. [Отчёт](experiments/SLOG-relative-gaps/README.md). Mass NO-GO.
