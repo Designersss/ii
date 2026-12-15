@@ -1,0 +1,26 @@
+scale.cpp: OK
+run.sh: OK
+../R10-4/retention.cpp: OK
+../R10-3/acquisition.cpp: OK
+../R07-1/evidence.cpp: OK
+scale=1000
+triples=1000 evidence=2000 build_ns=320435 write_ns=956218
+write_rss_kib=4276 exit=0
+triples=1000 evidence=2000 reload_ns=1184792 identity=PASS queries=20000 witnesses=4612 states=15958/1100/2372/570 p50_p95_p99_ns=190/249/280
+read_rss_kib=4524 exit=0
+snapshot_bytes=70852 gzip_bytes=9583
+scale=10000
+triples=10000 evidence=20000 build_ns=4293351 write_ns=9213994
+write_rss_kib=6348 exit=0
+triples=10000 evidence=20000 reload_ns=16563173 identity=PASS queries=20000 witnesses=4612 states=15958/1100/2372/570 p50_p95_p99_ns=410/700/1080
+read_rss_kib=6776 exit=0
+snapshot_bytes=727856 gzip_bytes=101043
+scale=100000
+triples=100000 evidence=200000 build_ns=54836429 write_ns=87942655
+write_rss_kib=28572 exit=0
+triples=100000 evidence=200000 reload_ns=147034644 identity=PASS queries=20000 witnesses=4612 states=15958/1100/2372/570 p50_p95_p99_ns=1470/2720/3540
+read_rss_kib=28940 exit=0
+snapshot_bytes=7477860 gzip_bytes=1010775
+ubsan_scale=1000
+triples=1000 evidence=2000 build_ns=782845 write_ns=1766054
+triples=1000 evidence=2000 reload_ns=1831754 identity=PASS queries=20000 witnesses=4612 states=15958/1100/2372/570 p50_p95_p99_ns=320/429/500
