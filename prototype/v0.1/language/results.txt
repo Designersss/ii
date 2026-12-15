@@ -1,0 +1,21 @@
+chat.py: OK
+evaluate.py: OK
+labels.py: OK
+labels.json: OK
+run.sh: OK
+requirements-lock.txt: OK
+../core.cpp: OK
+../build.sh: OK
+../../../experiments/R06-6d/projection.tsv: OK
+spacy 3.8.21 model 3.8.0
+imported 688 triples 688 evidence
+model_load_ns 349379129
+cases 654 counts [(('derived', 'exact'), 8), (('derived', 'refused'), 32), (('direct', 'exact'), 360), (('direct', 'refused'), 248), (('unsupported', 'exact'), 6)]
+warm_pipeline_p50_p95_p99_ns 2361855 3626488 4202870
+language_rss_kib=160688 elapsed_s=2.75 exit=0
+I cannot ground this question unambiguously in the supported knowledge schema.
+I cannot ground this question unambiguously in the supported knowledge schema.
+ 13451 labels.json
+ 39016 /tmp/tmp.g5m6OQvJUv/knowledge.snapshot
+126248 /tmp/tmp.g5m6OQvJUv/ii
+178715 total
