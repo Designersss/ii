@@ -1,0 +1,21 @@
+reason.cpp: OK
+ground.py: OK
+run.sh: OK
+../R04-1/entities.hpp: OK
+../R04-4/events.hpp: OK
+../R07-1/evidence.cpp: OK
+a4978af5bc0dc30191810e7c9949aaa6eae939ed0f6beb9fcb5f4330c2a27860  /tmp/tmp.KoLk8iIdCd/train.txt
+train_statements {'M': 2776, 'T': 878, 'D': 684} vocabulary_sizes [4, 6, 3]
+eff93fb9cd81ba02eb765772cf7cc269769ed44ec71cbbbc19cfb16ee5eba0f6  /tmp/tmp.KoLk8iIdCd/test.txt
+grounded {'T': 866, 'M': 2873, 'Q': 1000, 'D': 659}
+baseline_rss_kib=16408 elapsed_s=0.05 exit=0
+controls=12 PASS
+facts=4398 queries=1000 verified=1000 p50_p95_p99_ns=5410/11300/25061
+native_rss_kib=4172 elapsed_s=0.01 exit=0
+score {'paired': 1000, 'exact': 1000, 'support_exact': 1000}
+controls=12 PASS
+facts=4398 queries=1000 verified=1000 p50_p95_p99_ns=11920/26800/49030
+   136 /tmp/tmp.KoLk8iIdCd/vocab.json
+115960 /tmp/tmp.KoLk8iIdCd/reason
+116096 total
+UBSan PASS
