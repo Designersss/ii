@@ -35,3 +35,5 @@
 Последующий COGS-roles: dev/test/gen exact 2781/3000, 2789/3000, 17458/21000; 58 gen errors, independent validation and integration remain open; mass NO-GO. [Отчёт](experiments/COGS-roles/README.md).
 
 COGS-role-consistency (exploratory): repair gen 17505/21000 exact, 11 wrong, 3484 refused; independent validation pending. [Отчёт](experiments/COGS-role-consistency/README.md).
+
+SLOG-transfer: zero-shot external test/gen repair exact 2699/4046, 4677/17000; 11/17 structural categories unsupported. [Отчёт](experiments/SLOG-transfer/README.md). Mass NO-GO.
