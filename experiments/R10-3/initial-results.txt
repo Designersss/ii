@@ -1,0 +1,11 @@
+acquisition.cpp: OK
+run.sh: OK
+../R07-1/evidence.cpp: OK
+../R06-6d/projection.tsv: OK
+invalid_imports=9 atomic_validation_checks=9 manual_controls=11 PASS temporal_queries=144 states=86/16/34/8
+triples=688 evidence=688 sources=5 queries=4128 states=2752/1376/0/0 witnesses=1376 import_ns=521980 query_p50_p95_p99_ns=111/180/211
+rss_kib=4464 elapsed_s=0.00 exit=0
+invalid_imports=9 atomic_validation_checks=9 manual_controls=11 PASS temporal_queries=144 states=86/16/34/8
+triples=688 evidence=688 sources=5 queries=4128 states=2752/1376/0/0 witnesses=1376 import_ns=901027 query_p50_p95_p99_ns=260/370/489
+independent_projection_roundtrip=PASS triples=688 evidence=688
+export_bytes=15216 input_bytes=15216

@@ -137,3 +137,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-10.2
 [Исходник, отчёт, логи](../experiments/R10-2/README.md). VPS Python 3.14.4, seed 1106682856 after freeze; 960 train, dev/test 312 known +24 unknown each, factorized 312/312 both vs empty/memorize 0, 0 wrong, 24/24 unknown refused. 17 token bindings, 2 layouts, 421 vs 32646 state bytes; fit RSS 16892 KiB, test batch 735024 ns/336. R09.2 raw coverage 0/336, not equivalent trained baseline. Nine controls and py_compile PASS. Initial harness compile failure preserved, corrected before evaluation. External benchmarks/integration NOT RUN. R10.3 next.
+
+## R-10.3
+[Исходник, отчёт, логи](../experiments/R10-3/README.md). VPS C++20 GCC 15.2, reuse R07.1 evidence and R06.6d pinned 688 P31/P279; 4128 exact vs scan, 1376 witnesses, 144 synthetic temporal oracle, 9 invalid import unchanged state, 12 controls, UBSan PASS, projection export roundtrip exact. Import 526400 ns, p50/p95/p99 110/170/210 ns, RSS 4548 KiB. 15216 B export only, full snapshot NOT RUN, no new corpus or actual time/truth verification. R10.4 next.
