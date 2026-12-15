@@ -1,0 +1,55 @@
+# II v2 — Adaptive Cognitive Architecture
+
+Status: owner-approved research direction, 2026-12-15, [#72](https://github.com/Designersss/ii/issues/72). Supersedes v0.1 as the development priority, not a deletion of prior research. v0.1 at b3c4379fe53d1c62af67b0a2a3b9b538c0360c4a is a frozen comparison configuration. No claim of novelty or achieved general intelligence.
+
+## Scientific hypothesis and falsification
+A learned controller which selects and composes bounded solving methods, retrieves only relevant knowledge, verifies results, and acquires reusable skills may reach comparable quality at lower total compute/memory than a strong compact neural model with external memory/tools. No theoretical guarantee; improvements must survive independent tasks, strong baselines, equal coverage and full-system costs. If a simpler baseline matches/exceeds the design, simplify or replace it. Neural models including Transformers are valid replaceable components, not excluded by ideology. Do not equate exact formal operations with general intelligence.
+
+## Related research (design precedents, not reproduced)
+- Cognitive architectures: [A Standard Model of the Mind](https://doi.org/10.1609/aimag.v38i4.2744), [OpenCog Hyperon](https://arxiv.org/abs/2310.18318). Existing cognitive integration and shared knowledge representations; unresolved scalable acquisition/grounding/generalization.
+- [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html): prioritize scalable learning/search over manually enumerating domain skills.
+- [DreamCoder](https://arxiv.org/abs/2006.08381): reusable learned program abstractions; domain-constrained, not universal program synthesis.
+- [AlphaGeometry](https://doi.org/10.1038/s41586-023-06747-5): learned hypothesis generation + formal deduction in geometry.
+- [MuZero](https://doi.org/10.1038/s41586-020-03051-4), [DreamerV3](https://arxiv.org/abs/2301.04104): learned environment models/planning; no automatic transfer to general real-world prediction.
+- [RETRO](https://arxiv.org/abs/2112.04426), [RAG](https://arxiv.org/abs/2005.11401), [HippoRAG](https://arxiv.org/abs/2405.14831): external retrieval and associative memory; count index, corpus and retrieval cost, not just model weights.
+- [PRO-LONG](https://arxiv.org/abs/2607.20064), [OPINE-World](https://arxiv.org/abs/2607.01531), [Tiny Recursive Models](https://arxiv.org/abs/2510.04871): recent programmable memory, world-model hypothesis testing and repeated compact computation; check task/compute differences before extrapolating.
+- [Switch Transformer](https://arxiv.org/abs/2101.03961), [RouteLLM](https://arxiv.org/abs/2406.18665), [FlashAttention](https://arxiv.org/abs/2205.14135): selective computation, learned routing, memory traffic; do not assume speedups multiply.
+- [BEIR](https://arxiv.org/abs/2104.08663): strong lexical retrieval baseline and heterogeneous tasks. [Roaring](https://arxiv.org/abs/1402.6407) for suitable integer sets, [DiskANN](https://papers.nips.cc/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html) as disk-resident search direction. Evaluate concrete implementations before adoption.
+This is a selected bibliography from prior research discussion, not exhaustive systematic review or reproduced experiments; citations do not establish joint system superiority.
+
+## Single cognitive cycle
+1. Observe: normalize input into typed observations, context, uncertainty, candidate entity/goal bindings; preserve original input references. Learned semantic component is replaceable; no manual grammar treadmill.
+2. Retrieve: exact ID/index first when applicable, lexical/graph/semantic candidates as needed. Bounded budget and source references.
+3. Route: controller selects method(s), budget and stop condition using learned cost/success estimates; first simple deterministic baseline, then train/calibrate on development traces. Exact retrieval/computation, bounded logical inference, learned prediction, restricted program synthesis and combinations. No hidden oracle.
+4. Execute: shared task state, explicit dependencies and resource accounting; candidate result or failure, not unchecked text.
+5. Verify: independent calculation/proof where possible; source/time/contradiction checks for factual claims; probabilistic uncertainty for predictions. Return supported/refuted/conflict/unknown/budget-exhausted or calibrated candidate, not universal truth.
+6. Respond: preserve evidence and distinguish inference from direct observation. No global memory writes in public runtime.
+7. Laboratory learning: acquire candidate facts/skills/controller updates from permitted data and feedback, validate on separated tasks; promote versioned validated changes, retain prior version and invalidate dependent results. No public-dialogue training.
+
+## Contracts (design, not implemented)
+- Task: input reference, normalized goal, scope, valid time/as-of, constraints, deadline/operation/token/byte budget. Unknown semantics explicit.
+- Knowledge: canonical entity IDs, typed relations/events, versioned positive/negative evidence, sources, validity and acquisition/withdrawal times; compact physical representations chosen by workload, never discard semantics silently.
+- Method: capability signature, input/output type, estimated cost, bounded execution, result status, evidence/trace and measured cost; method-specific verifier. Dynamic learned policy cannot override scope or budget.
+- Skill: versioned bounded IR/program/model reference, preconditions, output contract, dependencies, verification record, estimated cost; laboratory validation and rollback. Restricted executable representation, not arbitrary self-modifying native code.
+- World model: state/action/observation hypothesis with predictive distribution, uncertainty and falsification; candidate updates in laboratory. No assumption one graph can represent every modality.
+- Memory: working state, semantic and episodic records, procedures, optional learned associative index, provenance. Logical shared IDs rather than mandatory universal physical format.
+- Verification: distinguish formal validity from source truth; signed evidence conflicts, unknown and abstention; measure answer coverage separately.
+- Language-agnostic boundary: Rust candidate controller, existing C++20 kernels retained, Python research; choose implementations by measured quality/resource/call overhead. Versioned C ABI/FFI and bulk buffers only when needed; avoid copying and per-token IPC. No microservice-per-cognitive-component, no speculative dependency stack. CPU-first; acceleration optional.
+
+## Reuse versus redesign
+Reuse R04 entities/events, R07 temporal evidence, R10 persistence, previous exact native methods where contracts match; old P01/P02 and COGS/SLOG/bAbI remain baseline/regression, not primary development. Redesign controller and semantic grounding, learned skill acquisition and model of the world. Rust is a candidate, not proven faster than C++. Implement only mechanisms justified by benchmark failures.
+
+## Stages
+| ID | Deliverable |
+|---|---|
+| V2-01 | Architecture decision, contracts, frozen evaluation protocol (this document) |
+| V2-02 | Reproducible A/B baseline on local CPU; pilot partial, stronger full benchmark pending |
+| V2-03 | Minimal adaptive loop, bounded methods and shared task state; measure ablations |
+| V2-04 | Learned semantic adapter and calibrated grounding |
+| V2-05 | Controlled acquisition/reuse/revision of skills; compare retention and transfer |
+| V2-06 | Learned world-model hypothesis and prediction; test new environments |
+| V2-07 | Independent end-to-end comparisons with A/B/C, ablations and external systems when authorized |
+| V2-08 | Controlled multi-source education only after measured gates |
+| V2-09 | Separate public read-only global service, isolated user context |
+
+See [evaluation protocol](V2-EVALUATION.md) and [baseline pilot](../prototype/v2/baseline/README.md). Mass education and public release NO-GO. Architecture is a falsifiable hypothesis; owner-approved target is not a measured result.
