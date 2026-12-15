@@ -51,3 +51,5 @@ BABI-event-memory: external QA5 test adapted/direct 820/1000 exact; frozen raw 0
 BABI-native-memory: bounded native integration with existing entity/event/evidence components; 1000/1000 paired parity, 820/1000 QA5 exact. [Отчёт](experiments/BABI-native-memory/README.md). Mass NO-GO.
 
 BABI-persistent-memory: bounded native event snapshot 200 scopes/850 events, 1000/1000 restart parity, revision controls PASS. [Отчёт](experiments/BABI-persistent-memory/README.md). Mass NO-GO.
+
+BABI-multifact: bAbI QA2 test 1000/1000 answer and support exact; train-informed bounded grounding, native temporal replay, Python baseline parity. [Отчёт](experiments/BABI-multifact/README.md). Mass NO-GO.
