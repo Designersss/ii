@@ -1,0 +1,80 @@
+compose.py: OK
+run.sh: OK
+../COGS-pilot/pilot.py: OK
+train=3 aligned=2 patterns=2 template_variants=2 lexical_bindings=4 ambiguous_lex=0
+primitive_rows=1 new_bindings=1 preps={'in': 1} determiner_rules={'a': False, 'the': True}
+controls=4 PASS
+train=24155 aligned=24012 patterns=1416 template_variants=1431 lexical_bindings=668 ambiguous_lex=0
+primitive_rows=143 new_bindings=63 preps={'beside': 1861, 'on': 1795, 'in': 1839} determiner_rules={'a': False, 'the': True}
+fit_ns=1000304801 state_bytes=456533
+fit_rss_kib=49676 exit=0
+split=dev mode=primitive
+queries=3000 batch_ns=46675173 reasons={'accepted': 2601, 'ambiguous': 314, 'uncovered': 85}
+predict_rss_kib=21852 exit=0
+{"coverage": 2601, "exact": 2599, "refused": 399, "total": 3000, "wrong": 2}
+in_distribution {"coverage": 2601, "exact": 2599, "refused": 399, "total": 3000, "wrong": 2}
+split=dev mode=compose
+queries=3000 batch_ns=56457209 reasons={'accepted': 2601, 'ambiguous': 314, 'composed': 55, 'no_composition': 19, 'reduced_uncovered': 11}
+predict_rss_kib=21968 exit=0
+{"coverage": 2656, "exact": 2654, "refused": 344, "total": 3000, "wrong": 2}
+in_distribution {"coverage": 2656, "exact": 2654, "refused": 344, "total": 3000, "wrong": 2}
+split=test mode=primitive
+queries=3000 batch_ns=49643019 reasons={'accepted': 2605, 'ambiguous': 309, 'uncovered': 86}
+predict_rss_kib=21808 exit=0
+{"coverage": 2605, "exact": 2603, "refused": 395, "total": 3000, "wrong": 2}
+in_distribution {"coverage": 2605, "exact": 2603, "refused": 395, "total": 3000, "wrong": 2}
+split=test mode=compose
+queries=3000 batch_ns=49523317 reasons={'accepted': 2605, 'ambiguous': 309, 'composed': 56, 'no_composition': 21, 'reduced_uncovered': 9}
+predict_rss_kib=21952 exit=0
+{"coverage": 2661, "exact": 2659, "refused": 339, "total": 3000, "wrong": 2}
+in_distribution {"coverage": 2661, "exact": 2659, "refused": 339, "total": 3000, "wrong": 2}
+split=gen mode=primitive
+queries=21000 batch_ns=325556871 reasons={'accepted': 13269, 'ambiguous': 3179, 'uncovered': 4552}
+predict_rss_kib=29360 exit=0
+{"coverage": 13269, "exact": 13211, "refused": 7731, "total": 21000, "wrong": 58}
+active_to_passive {"coverage": 999, "exact": 999, "refused": 1, "total": 1000, "wrong": 0}
+cp_recursion {"coverage": 0, "exact": 0, "refused": 1000, "total": 1000, "wrong": 0}
+do_dative_to_pp_dative {"coverage": 900, "exact": 900, "refused": 100, "total": 1000, "wrong": 0}
+obj_omitted_transitive_to_transitive {"coverage": 964, "exact": 964, "refused": 36, "total": 1000, "wrong": 0}
+obj_pp_to_subj_pp {"coverage": 0, "exact": 0, "refused": 1000, "total": 1000, "wrong": 0}
+obj_to_subj_common {"coverage": 861, "exact": 860, "refused": 139, "total": 1000, "wrong": 1}
+obj_to_subj_proper {"coverage": 894, "exact": 893, "refused": 106, "total": 1000, "wrong": 1}
+only_seen_as_transitive_subj_as_unacc_subj {"coverage": 37, "exact": 24, "refused": 963, "total": 1000, "wrong": 13}
+only_seen_as_unacc_subj_as_obj_omitted_transitive_subj {"coverage": 27, "exact": 6, "refused": 973, "total": 1000, "wrong": 21}
+only_seen_as_unacc_subj_as_unerg_subj {"coverage": 27, "exact": 6, "refused": 973, "total": 1000, "wrong": 21}
+passive_to_active {"coverage": 959, "exact": 959, "refused": 41, "total": 1000, "wrong": 0}
+pp_dative_to_do_dative {"coverage": 902, "exact": 902, "refused": 98, "total": 1000, "wrong": 0}
+pp_recursion {"coverage": 0, "exact": 0, "refused": 1000, "total": 1000, "wrong": 0}
+prim_to_inf_arg {"coverage": 999, "exact": 999, "refused": 1, "total": 1000, "wrong": 0}
+prim_to_obj_common {"coverage": 923, "exact": 923, "refused": 77, "total": 1000, "wrong": 0}
+prim_to_obj_proper {"coverage": 558, "exact": 558, "refused": 442, "total": 1000, "wrong": 0}
+prim_to_subj_common {"coverage": 866, "exact": 865, "refused": 134, "total": 1000, "wrong": 1}
+prim_to_subj_proper {"coverage": 908, "exact": 908, "refused": 92, "total": 1000, "wrong": 0}
+subj_to_obj_common {"coverage": 923, "exact": 923, "refused": 77, "total": 1000, "wrong": 0}
+subj_to_obj_proper {"coverage": 558, "exact": 558, "refused": 442, "total": 1000, "wrong": 0}
+unacc_to_transitive {"coverage": 964, "exact": 964, "refused": 36, "total": 1000, "wrong": 0}
+split=gen mode=compose
+queries=21000 batch_ns=498472404 reasons={'accepted': 13269, 'ambiguous': 3179, 'composed': 2172, 'no_composition': 1838, 'reduced_ambiguous': 238, 'reduced_uncovered': 304}
+predict_rss_kib=32144 exit=0
+{"coverage": 15441, "exact": 15383, "refused": 5559, "total": 21000, "wrong": 58}
+active_to_passive {"coverage": 999, "exact": 999, "refused": 1, "total": 1000, "wrong": 0}
+cp_recursion {"coverage": 0, "exact": 0, "refused": 1000, "total": 1000, "wrong": 0}
+do_dative_to_pp_dative {"coverage": 967, "exact": 967, "refused": 33, "total": 1000, "wrong": 0}
+obj_omitted_transitive_to_transitive {"coverage": 993, "exact": 993, "refused": 7, "total": 1000, "wrong": 0}
+obj_pp_to_subj_pp {"coverage": 756, "exact": 756, "refused": 244, "total": 1000, "wrong": 0}
+obj_to_subj_common {"coverage": 895, "exact": 894, "refused": 105, "total": 1000, "wrong": 1}
+obj_to_subj_proper {"coverage": 928, "exact": 927, "refused": 72, "total": 1000, "wrong": 1}
+only_seen_as_transitive_subj_as_unacc_subj {"coverage": 37, "exact": 24, "refused": 963, "total": 1000, "wrong": 13}
+only_seen_as_unacc_subj_as_obj_omitted_transitive_subj {"coverage": 27, "exact": 6, "refused": 973, "total": 1000, "wrong": 21}
+only_seen_as_unacc_subj_as_unerg_subj {"coverage": 27, "exact": 6, "refused": 973, "total": 1000, "wrong": 21}
+passive_to_active {"coverage": 994, "exact": 994, "refused": 6, "total": 1000, "wrong": 0}
+pp_dative_to_do_dative {"coverage": 970, "exact": 970, "refused": 30, "total": 1000, "wrong": 0}
+pp_recursion {"coverage": 968, "exact": 968, "refused": 32, "total": 1000, "wrong": 0}
+prim_to_inf_arg {"coverage": 999, "exact": 999, "refused": 1, "total": 1000, "wrong": 0}
+prim_to_obj_common {"coverage": 972, "exact": 972, "refused": 28, "total": 1000, "wrong": 0}
+prim_to_obj_proper {"coverage": 558, "exact": 558, "refused": 442, "total": 1000, "wrong": 0}
+prim_to_subj_common {"coverage": 898, "exact": 897, "refused": 102, "total": 1000, "wrong": 1}
+prim_to_subj_proper {"coverage": 930, "exact": 930, "refused": 70, "total": 1000, "wrong": 0}
+subj_to_obj_common {"coverage": 972, "exact": 972, "refused": 28, "total": 1000, "wrong": 0}
+subj_to_obj_proper {"coverage": 558, "exact": 558, "refused": 442, "total": 1000, "wrong": 0}
+unacc_to_transitive {"coverage": 993, "exact": 993, "refused": 7, "total": 1000, "wrong": 0}
