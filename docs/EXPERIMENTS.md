@@ -116,3 +116,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-08.3
 [Исходник, отчёт, журналы](../experiments/R08-3/README.md). C++20 standalone, seed 3191096492 после фиксации, 9000 задач x3, 11 ручных контролей, UBSan PASS. Exact 1883/2231/2298, decisive 1290/1427/1494, wrong 0. Calls 2944/3516/2997, assignments 28479/29891/21366, records 3244/3728/1848. План лучше пересмотра; RSS процесса 4224 КиБ, elapsed 0.02 с, wall-time advantage NOT PROVEN. Fetch локальный дополнительный набор, не интернет, полнота задана. Интеграция и внешний benchmark NOT RUN. R08.4 следующий.
+
+## R-08.4
+[Исходники, отчёт, логи](../experiments/R08-4/README.md). C++20 unchanged R08.3, seed 3479114521, 12000 новых задач x3, UBSan PASS. Tight exact 1818/3409/3831, generous 3643/6000/6000; generous batch 4.836/5.078/4.107 ms, RSS процесса 4080 KiB. ARC-AGI-2 24 заранее выбранных public tasks, 32 test outputs, 544 шаблона, 0 решений, 32 отказа, остальные 96 NOT RUN. V8 pilot, не leaderboard. R08 локально завершён; integration, ARC wider, LLM и R06/R07 ограничения открыты. Далее R09.
