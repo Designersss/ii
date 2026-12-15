@@ -86,3 +86,6 @@ COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориент
 
 ## COGS-composition: повторная сравнительная оценка
 [Отчёт](../experiments/COGS-composition/README.md). Same pinned COGS generated English, train-only fit and separate unchanged strict LF scorer. Primitive-only gen 62.91%, composition 73.25% (15383/21000), dev/test 88.47/88.63%; structural 1724/3000. Public dev/test/gen known from prior report; not untouched independent evaluation. [AM parser](https://aclanthology.org/2022.starsem-1.4/), [SLOG](https://aclanthology.org/2023.emnlp-main.194/), [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) research references only; no reproduced external parser scores or LLM comparisons. Need independent tests and integration.
+
+## COGS-clauses: вложенные конструкции
+[Отчёт](../experiments/COGS-clauses/README.md). Same pinned COGS, train-only fit and separate strict LF scorer. Clause gen 77.27% (16227/21000), CP recursion 629/1000; guard 71.51%, 22 errors vs 58, over-refusal. Public comparative evaluation; no official scorer, external parser reproduction, independent natural-language tests, SLOG/ReCOGS or LLM comparison. Mass NO-GO.
