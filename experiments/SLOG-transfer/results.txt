@@ -1,0 +1,117 @@
+transfer.py: OK
+run.sh: OK
+../COGS-role-consistency/consistency.py: OK
+../COGS-roles/roles.py: OK
+../COGS-clauses/clauses.py: OK
+../COGS-composition/compose.py: OK
+../COGS-pilot/pilot.py: OK
+controls=3 PASS
+train=24155 aligned=24012 patterns=1416 template_variants=1431 lexical_bindings=668 ambiguous_lex=0
+primitive_rows=143 new_bindings=63 preps={'beside': 1861, 'on': 1795, 'in': 1839} determiner_rules={'a': False, 'the': True}
+prefix_bindings=40 single_role_lemmas=84 ambiguous_single_roles=20
+state_bytes=468630 fit_ns=1420115855
+fit_rss_kib=49632 exit=0
+b880e0b534f0b050ec43a8d7ede3e3113311561451806f6b72063f4561d3872f  /tmp/tmp.iON7JUUQsJ/test.tsv
+a3d32108c01f6eeb0200f19e803a0bf5314dd5f7faca33c217c7fd51e38658f2  /tmp/tmp.iON7JUUQsJ/gen.tsv
+split=test
+queries=4046 base_ns=80022253
+guard_extra_ns=19249934
+repair_extra_ns=20483008
+predict_rss_kib=24400 exit=0
+rows 4046 unique_inputs 4046 train_overlap 0
+baseline all {'exact': 2697, 'refused': 1344, 'wrong': 5}
+baseline category:center_embed_2 {'refused': 22}
+baseline category:center_embed_4 {'refused': 21}
+baseline category:cp_4 {'exact': 10, 'refused': 10}
+baseline category:in_distribution {'exact': 2633, 'refused': 362, 'wrong': 5}
+baseline category:object_modifying_RC {'refused': 636}
+baseline category:pp_4 {'exact': 54, 'refused': 3}
+baseline category:wh_Q_simple_trans {'refused': 290}
+baseline novel {'exact': 2697, 'refused': 1344, 'wrong': 5}
+baseline paired []
+guard all {'exact': 2697, 'refused': 1346, 'wrong': 3}
+guard category:center_embed_2 {'refused': 22}
+guard category:center_embed_4 {'refused': 21}
+guard category:cp_4 {'exact': 10, 'refused': 10}
+guard category:in_distribution {'exact': 2633, 'refused': 364, 'wrong': 3}
+guard category:object_modifying_RC {'refused': 636}
+guard category:pp_4 {'exact': 54, 'refused': 3}
+guard category:wh_Q_simple_trans {'refused': 290}
+guard novel {'exact': 2697, 'refused': 1346, 'wrong': 3}
+guard paired [(('wrong', 'refused'), 2)]
+repair all {'exact': 2699, 'refused': 1344, 'wrong': 3}
+repair category:center_embed_2 {'refused': 22}
+repair category:center_embed_4 {'refused': 21}
+repair category:cp_4 {'exact': 10, 'refused': 10}
+repair category:in_distribution {'exact': 2635, 'refused': 362, 'wrong': 3}
+repair category:object_modifying_RC {'refused': 636}
+repair category:pp_4 {'exact': 54, 'refused': 3}
+repair category:wh_Q_simple_trans {'refused': 290}
+repair novel {'exact': 2699, 'refused': 1344, 'wrong': 3}
+repair paired [(('wrong', 'exact'), 2)]
+split=gen
+queries=17000 base_ns=493902957
+guard_extra_ns=62372131
+repair_extra_ns=62991241
+predict_rss_kib=38772 exit=0
+rows 17000 unique_inputs 17000 train_overlap 0
+baseline all {'exact': 4676, 'refused': 12243, 'wrong': 81}
+baseline category:CP_3 {'exact': 632, 'refused': 367, 'wrong': 1}
+baseline category:CP_5-12 {'exact': 593, 'refused': 407}
+baseline category:PP_3 {'exact': 933, 'refused': 52, 'wrong': 15}
+baseline category:PP_5-12 {'exact': 877, 'refused': 69, 'wrong': 54}
+baseline category:PP_modif_iobj {'exact': 857, 'refused': 139, 'wrong': 4}
+baseline category:PP_modif_subj {'exact': 784, 'refused': 209, 'wrong': 7}
+baseline category:Q_dobj_ditransV {'refused': 1000}
+baseline category:Q_iobj_ditransV {'refused': 1000}
+baseline category:Q_long_mv {'refused': 1000}
+baseline category:Q_modified_NPs {'refused': 1000}
+baseline category:Q_subj_active {'refused': 1000}
+baseline category:Q_subj_passive {'refused': 1000}
+baseline category:RC_iobj_extracted {'refused': 1000}
+baseline category:RC_modif_iobj {'refused': 1000}
+baseline category:RC_modif_subj {'refused': 1000}
+baseline category:center_embed_3 {'refused': 1000}
+baseline category:center_embed_5-12 {'refused': 1000}
+baseline novel {'exact': 4676, 'refused': 12243, 'wrong': 81}
+baseline paired []
+guard all {'exact': 4676, 'refused': 12244, 'wrong': 80}
+guard category:CP_3 {'exact': 632, 'refused': 367, 'wrong': 1}
+guard category:CP_5-12 {'exact': 593, 'refused': 407}
+guard category:PP_3 {'exact': 933, 'refused': 52, 'wrong': 15}
+guard category:PP_5-12 {'exact': 877, 'refused': 69, 'wrong': 54}
+guard category:PP_modif_iobj {'exact': 857, 'refused': 139, 'wrong': 4}
+guard category:PP_modif_subj {'exact': 784, 'refused': 210, 'wrong': 6}
+guard category:Q_dobj_ditransV {'refused': 1000}
+guard category:Q_iobj_ditransV {'refused': 1000}
+guard category:Q_long_mv {'refused': 1000}
+guard category:Q_modified_NPs {'refused': 1000}
+guard category:Q_subj_active {'refused': 1000}
+guard category:Q_subj_passive {'refused': 1000}
+guard category:RC_iobj_extracted {'refused': 1000}
+guard category:RC_modif_iobj {'refused': 1000}
+guard category:RC_modif_subj {'refused': 1000}
+guard category:center_embed_3 {'refused': 1000}
+guard category:center_embed_5-12 {'refused': 1000}
+guard novel {'exact': 4676, 'refused': 12244, 'wrong': 80}
+guard paired [(('wrong', 'refused'), 1)]
+repair all {'exact': 4677, 'refused': 12243, 'wrong': 80}
+repair category:CP_3 {'exact': 632, 'refused': 367, 'wrong': 1}
+repair category:CP_5-12 {'exact': 593, 'refused': 407}
+repair category:PP_3 {'exact': 933, 'refused': 52, 'wrong': 15}
+repair category:PP_5-12 {'exact': 877, 'refused': 69, 'wrong': 54}
+repair category:PP_modif_iobj {'exact': 857, 'refused': 139, 'wrong': 4}
+repair category:PP_modif_subj {'exact': 785, 'refused': 209, 'wrong': 6}
+repair category:Q_dobj_ditransV {'refused': 1000}
+repair category:Q_iobj_ditransV {'refused': 1000}
+repair category:Q_long_mv {'refused': 1000}
+repair category:Q_modified_NPs {'refused': 1000}
+repair category:Q_subj_active {'refused': 1000}
+repair category:Q_subj_passive {'refused': 1000}
+repair category:RC_iobj_extracted {'refused': 1000}
+repair category:RC_modif_iobj {'refused': 1000}
+repair category:RC_modif_subj {'refused': 1000}
+repair category:center_embed_3 {'refused': 1000}
+repair category:center_embed_5-12 {'refused': 1000}
+repair novel {'exact': 4677, 'refused': 12243, 'wrong': 80}
+repair paired [(('wrong', 'exact'), 1)]

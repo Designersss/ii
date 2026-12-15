@@ -89,3 +89,5 @@ COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориент
 
 ## COGS-clauses: вложенные конструкции
 [Отчёт](../experiments/COGS-clauses/README.md). Same pinned COGS, train-only fit and separate strict LF scorer. Clause gen 77.27% (16227/21000), CP recursion 629/1000; guard 71.51%, 22 errors vs 58, over-refusal. Public comparative evaluation; no official scorer, external parser reproduction, independent natural-language tests, SLOG/ReCOGS or LLM comparison. Mass NO-GO.
+
+SLOG-transfer (R09/R10): [отчёт](../experiments/SLOG-transfer/README.md), frozen COGS-trained zero-shot SLOG COGS-LF test/gen repair exact 2699/4046 (66.71%), 4677/17000 (27.51%), wrong 3/80, refused 1344/12243. Zero exact normalized sentence overlap with COGS train; related benchmark, not independent design. Three paired repairs, no previously exact changes; 11/17 structural categories 0 coverage. State 468630 B. Official scorer, role-shift challenge, strong external baseline and integration NOT RUN. Structural syntax next; mass NO-GO.

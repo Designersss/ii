@@ -1,0 +1,7 @@
+ab9f2f7ff574e5beef5471f2d5d891e4f6b9b63840f8ba8aff1363bc1bc37559  transfer.py
+db871e43c036d004897ce75184afaadcb7f06c69711bbf954266e19c1caa5831  run.sh
+f1832ae12bcf8eb2e83872a1c41dd65883d30a33ef75a4cc630c22a895de0210  ../COGS-role-consistency/consistency.py
+d71b7949ef6f7bcf6c2762693a02818f4983a962f501b90f637af782591c80eb  ../COGS-roles/roles.py
+4a1367886e055ab8fa01ca33f32264b294723afd1aac2e1c0788175c00c6774e  ../COGS-clauses/clauses.py
+abf8cfa335e9ef2c914f902a54377f3938f52f0753bb069476c9e3e2a29656cd  ../COGS-composition/compose.py
+fcc326f46ab8033c7bd377f39a9ed79707ac4cc5ed7a52c6adb902a1411e279d  ../COGS-pilot/pilot.py
