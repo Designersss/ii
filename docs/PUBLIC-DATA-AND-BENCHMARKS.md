@@ -71,3 +71,6 @@ COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориент
 
 ## R10.2: малый обучаемый пилот
 [R10.2](../experiments/R10-2/README.md), supervised fixed four-token grammar, new pairs held out. 312/312 known, 24/24 unknown refusal, 421 B serialized state. COGS/SCAN/SLOG/LLM NOT RUN; not raw language benchmark; raw R09.2 coverage comparison only. R10.3 structured knowledge next.
+
+## R10.3: структурированный импорт
+[R10.3](../experiments/R10-3/README.md) reuses the already pinned R06.6d projection (688 Wikidata-derived P31/P279, source commit 7d61c432ab14f78faad67be10ec2df175c2476f4). File-level provenance, unknown dump date, artificial time and conflict controls only. Exact import/roundtrip not a truth or natural-language benchmark. No new corpus, external benchmarks remain NOT RUN; mass NO-GO.
