@@ -143,3 +143,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-10.4
 [Исходник, отчёт, логи](../experiments/R10-4/README.md). VPS C++20/Python, 688 retained triples, 64 synthetic additions, 816 evidence records, 7 sources, 9216 queries/4224 witnesses each before/after reload; 43602 B logical snapshot, canonical compare and 5 malformed controls PASS, UBSan PASS. Seed 3146950168, 12 alias lessons, old/alias 312/312 each, cold 0/312, unknown 24/24 refused, 703 B dictionary. COGS dev raw 0/3000 accepted, official score NOT RUN. Separate prototypes, no crash durability or integrated natural-language grounding. R10.5 gate assessment only.
+
+## R-10.5
+[Исходник, отчёт, логи](../experiments/R10-5/README.md). VPS C++20, seed 606454110 after freeze; 1k/10k/100k synthetic triples, 2 signed records each, complete logical reload and identity PASS, 60000 query checks +20000 UBSan at 1k. At 100k build/reload 54836429/147034644 ns, p50/p95/p99 1470/2720/3540 ns, RSS 28940 KiB, snapshot/gzip 7477860/1010775 B. One run, not full architecture, no learning or token scaling. Gate assessment: language FAIL (prior raw FOLIO/COGS 0%), integration/independent scores NOT RUN. Mass NO-GO, bounded R09/R10 language remediation next.

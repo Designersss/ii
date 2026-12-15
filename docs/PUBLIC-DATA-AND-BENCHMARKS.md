@@ -77,3 +77,6 @@ COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориент
 
 ## R10.4: удержание и внешний языковой gate
 [R10.4](../experiments/R10-4/README.md): reuse pinned R06.6d projection, synthetic revision only. COGS commit 165a7b669eade971fa47bf568a2e51925360fed8, data/dev.tsv blob a1b43fa194defad85fe8e3bbcfbae2f6d10e56ee, raw 3000 sentences, 0 accepted. No COGS training, gold conversion, official score, test/gen evaluation or LLM comparison. Not an accuracy benchmark; mass education NO-GO.
+
+## R10.5: решение о масштабировании
+[R10.5](../experiments/R10-5/README.md) synthetic capacity only, not new external dataset. Prior FOLIO 0/1292 and COGS dev 0/3000 raw coverage, official score NOT RUN. Mass education NO-GO. Proposed next bounded study: pinned COGS train only for acquisition, dev/test/gen separated, coverage/exact/refusal reported; no external model comparison or training run yet.
