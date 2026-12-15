@@ -131,3 +131,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-09.4
 [Исходник, отчёт, логи](../experiments/R09-4/README.md). C++20 VPS, seed 1772107344, 512 synthetic worlds, 8192/8192 exact vs direct 8128, 4140 proofs, 8192 rendered checks, 12 controls, UBSan PASS. p50/p95/p99 2620/3980/8700 ns, RSS процесса 4464 KiB. FOLIO v0.0 raw language: 0/1088 premises, 0/204 conclusions parsed, 0/204 grounded tasks, end-to-end NOT RUN. R09 веха оценена; R10 протокол и пилот, NO-GO масштабного обучения без ворот качества.
+
+## R-10.1
+[Протокол, генератор и логи](../experiments/R10-1/README.md). VPS Python 3.14.4, seed 818616932, 960 train/336 dev/336 test, 40/13/13 disjoint pairs, five deterministic dataset hashes, 7 scorer controls PASS, py_compile PASS. COGS source pinned and train line count verified; learner and external benchmark NOT RUN. R10.2 next.

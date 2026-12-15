@@ -65,3 +65,6 @@ COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориент
 
 ## R09.4: исходный язык FOLIO
 [FOLIO validation v0.0](https://github.com/Yale-LILY/FOLIO/blob/5d7bb84c7edab3fb358e057d2807f19cf5cf5e2d/data/v0.0/folio-validation.jsonl), Git blob 06244bd10b37eac73cba7aca6c336e96011ace58, 204 задачи. Реальный VPS запуск [R09.4](../experiments/R09-4/README.md), исходные 1088 посылок и 204 заключения без формальных аннотаций/меток; 0 разобрано, 0/204 прошли grounding. End-to-end NOT RUN, не официальный score. COGS/SLOG/ProofWriter/FEVER/внешние LLM NOT RUN. R10: сначала малый пилот приобретения знаний и языка, тесты удержания и обобщения; масштабирование только после измеримых ворот.
+
+## R10.1: образовательный протокол
+[Протокол](../experiments/R10-1/README.md). COGS pinned commit 165a7b669eade971fa47bf568a2e51925360fed8, MIT, train 24155 lines, dev/test/gen metadata only; learner/benchmark NOT RUN. Wikidata structured CC0, SCAN and UD English EWT candidates (conditions of underlying text separately). Holdout pairs and labels separated, final seed after freeze. Не смешивать учебные и оценочные данные; контроль ресурсов и качества перед ростом корпуса.
