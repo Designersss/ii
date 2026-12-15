@@ -1,0 +1,17 @@
+bde5de0109ab30019d74270568061a1a3fdc4397c7a74ddd4e1b4870a4b11b3a  native.cpp
+5e1ec6070cd51ed2a1fe03eb253add6dc9f46efd09e1174984edc6cba9eaf8c0  adapter.py
+4fddc6690576890d837c2daf0a920f03597473780a3a41c0eb712504216be4b8  run.sh
+28458ea499b398d14085cb930d09d101f264686e0fb0d29b036658c32c78dc39  ../R04-1/entities.hpp
+f6fb92da91d4112a8dd7cbc75b0b0834b187daa2034cf54c47ac11dd25c908ec  ../R04-4/events.hpp
+d89d9fa9904c938bf3d91b59a908050d7b0bfa927e279f026a922492f81e379b  ../R07-1/evidence.cpp
+7f333b9b0f8bc18f9e8a1371e7ca3cb9c781acbf76f02ffa893d194805733d19  ../BABI-event-memory/bridge.py
+8155aee91198294a5f305e2314aea3868aca2b10c63aa73fb1344124332ee8e8  ../SLOG-boundaries/boundaries.py
+871b744f0a4be2fcc1f2d1d963b09e2cd9c2a9198de26d88767b7071782aa7a7  ../SLOG-relative-gaps/gaps.py
+1908ff935de3c566842a585fade44311fab5960a06e1ff367b0494e41d6760fa  ../SLOG-questions/questions.py
+1763f3f895fb189f9a5b3e146b6d3e1c5a448f5150c46d16fe726ef39ab981a1  ../SLOG-relative/relative.py
+ab9f2f7ff574e5beef5471f2d5d891e4f6b9b63840f8ba8aff1363bc1bc37559  ../SLOG-transfer/transfer.py
+f1832ae12bcf8eb2e83872a1c41dd65883d30a33ef75a4cc630c22a895de0210  ../COGS-role-consistency/consistency.py
+d71b7949ef6f7bcf6c2762693a02818f4983a962f501b90f637af782591c80eb  ../COGS-roles/roles.py
+4a1367886e055ab8fa01ca33f32264b294723afd1aac2e1c0788175c00c6774e  ../COGS-clauses/clauses.py
+abf8cfa335e9ef2c914f902a54377f3938f52f0753bb069476c9e3e2a29656cd  ../COGS-composition/compose.py
+fcc326f46ab8033c7bd377f39a9ed79707ac4cc5ed7a52c6adb902a1411e279d  ../COGS-pilot/pilot.py

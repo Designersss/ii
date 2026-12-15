@@ -47,3 +47,5 @@ SLOG-relative-gaps (experimental): strict test/gen exact 3451/4046, 13642/17000;
 SLOG-boundaries (experimental): strict test/gen exact 3547/4046, 13890/17000; gen 90 wrong (85 case-only). COGS gen unchanged. [Отчёт](experiments/SLOG-boundaries/README.md). Mass NO-GO.
 
 BABI-event-memory: external QA5 test adapted/direct 820/1000 exact; frozen raw 0/1000. Standalone event memory, native integration pending. [Отчёт](experiments/BABI-event-memory/README.md). Mass NO-GO.
+
+BABI-native-memory: bounded native integration with existing entity/event/evidence components; 1000/1000 paired parity, 820/1000 QA5 exact. [Отчёт](experiments/BABI-native-memory/README.md). Mass NO-GO.
