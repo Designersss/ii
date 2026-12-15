@@ -37,3 +37,5 @@
 COGS-role-consistency (exploratory): repair gen 17505/21000 exact, 11 wrong, 3484 refused; independent validation pending. [Отчёт](experiments/COGS-role-consistency/README.md).
 
 SLOG-transfer: zero-shot external test/gen repair exact 2699/4046, 4677/17000; 11/17 structural categories unsupported. [Отчёт](experiments/SLOG-transfer/README.md). Mass NO-GO.
+
+SLOG-relative: strict test/gen exact 2947/4046, 7436/17000; center embedding 2000/2000 gen; COGS gen unchanged. [Отчёт](experiments/SLOG-relative/README.md). Mass NO-GO.
