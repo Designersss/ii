@@ -1,0 +1,84 @@
+extract.py: OK
+prepare.py: OK
+mathqa.py: OK
+decoder.cpp: OK
+retrieval.cpp: OK
+portfolio.py: OK
+assess.py: OK
+runtime.cpp: OK
+build.sh: OK
+gate.tsv: OK
+verify.py: OK
+run.sh: OK
+models.sha256: OK
+selection.sha256: OK
+../integrated/integrated.cpp: OK
+../core/core.cpp: OK
+../../../experiments/R10-3/acquisition.cpp: OK
+../../../experiments/R10-4/retention.cpp: OK
+../../../experiments/R07-1/evidence.cpp: OK
+split {'fit': 6031, 'dev': 1442} extraction {'quantity count': 943, 'accepted_fit': 2961, 'accepted_dev': 692, 'unbound constant': 1095, 'program bound': 288, 'duplicate number': 1094, 'syntax': 9, 'final mismatch': 209, 'nontrivial': 88, 'trace count': 77, 'ambiguous dependency': 17}
+programs 2632 multiop 3591
+most_common [((3, ('n0', 'n1', 'n2', '+', '-')), 38), ((3, ('n0', 'n1', '*', 'n2', '*')), 35), ((4, ('n0', 'n2', '*', 'n1', 'n3', '*', '+')), 29), ((3, ('n0', 'n1', '*', 'n2', '/')), 28), ((4, ('n0', 'n1', '*', 'n2', 'n3', '*', '+')), 22), ((3, ('n0', 'n1', 'n2', '*', '-')), 20), ((3, ('n0', 'n1', '*', 'n2', '-')), 19), ((3, ('n0', 'n1', '+', 'n2', '-')), 18), ((3, ('n0', 'n1', '-', 'n2', '/')), 18), ((3, ('n0', 'n1', '+', 'n2', '*')), 17), ((3, ('n0', 'n1', 'n2', '*', '*')), 16), ((3, ('n0', 'n1', '+', 'n2', '+')), 16)]
+fit 2961 dev all 1442
+MathQA train {'option': 10727, 'bound': 1769, 'accepted': 6653, 'constant': 617, 'answer': 3966, 'number count': 3048, 'operation': 3008, "Invalid literal for Fraction: 'pi'": 41, 'Fraction(1, 0)': 8}
+train_examples=2956
+epoch=1 tokens=26350 loss=1.60194 teacher_accuracy=0.487362
+epoch=2 tokens=26350 loss=1.41021 teacher_accuracy=0.543681
+epoch=3 tokens=26350 loss=1.33315 teacher_accuracy=0.567059
+epoch=4 tokens=26350 loss=1.27929 teacher_accuracy=0.580721
+epoch=5 tokens=26350 loss=1.23702 teacher_accuracy=0.592144
+epoch=6 tokens=26350 loss=1.20229 teacher_accuracy=0.601518
+epoch=7 tokens=26350 loss=1.1721 teacher_accuracy=0.608994
+epoch=8 tokens=26350 loss=1.1463 teacher_accuracy=0.616471
+gsm_train_rss_kib=8924 wall_s=1.42
+retrieval_examples=2956
+train_examples=9574
+epoch=1 tokens=88266 loss=1.57849 teacher_accuracy=0.484207
+epoch=2 tokens=88266 loss=1.38588 teacher_accuracy=0.545646
+epoch=3 tokens=88266 loss=1.31099 teacher_accuracy=0.571296
+epoch=4 tokens=88266 loss=1.26272 teacher_accuracy=0.587497
+epoch=5 tokens=88266 loss=1.22735 teacher_accuracy=0.599393
+epoch=6 tokens=88266 loss=1.19964 teacher_accuracy=0.608751
+epoch=7 tokens=88266 loss=1.1771 teacher_accuracy=0.616319
+epoch=8 tokens=88266 loss=1.15799 teacher_accuracy=0.622255
+mixed_train_rss_kib=14420 wall_s=4.61
+retrieval_examples=9574
+weights.bin: OK
+retrieval.bin: OK
+gsm-only-weights.bin: OK
+gsm-only-retrieval.bin: OK
+gsm-decoder all 1442 candidate 1262 exact 52 wrong 1210 refused 180 wall_ms 655.839
+gate gsm-decoder None
+gsm-retrieval all 1442 candidate 1262 exact 67 wrong 1195 refused 180 wall_ms 288.131
+gate gsm-retrieval None
+mixed-decoder all 1442 candidate 1262 exact 36 wrong 1226 refused 180 wall_ms 685.156
+gate mixed-decoder None
+mixed-retrieval all 1442 candidate 1262 exact 73 wrong 1189 refused 180 wall_ms 641.201
+gate mixed-retrieval None
+agreement gsm accepted 64 correct 16
+agreement mixed accepted 47 correct 12
+policy {'diagnostic': 'mixed-retrieval', 'promoted': None, 'gate': None}
+gsm mixed-retrieval all 1319 candidate 1169 exact 48 wrong 1121 refused 150 wall_ms 564.272
+promoted 0 correct 0 wrong 0
+svamp mixed-retrieval all 1000 candidate 1000 exact 31 wrong 969 refused 0 wall_ms 539.976
+promoted 0 correct 0 wrong 0
+portfolio.json: OK
+integrated parity gsm 1319 c14bb4de0be3c23364b9f643469a047e10dc5e3cb897c7b2835c370a73edcdb2 gated all
+integrated parity svamp 1000 dd4b767e95af60c08c5a9fe64d64ec23594a04a66c89715b9f5b1548c9dd9cc5 gated all
+integration controls PASS
+candidate	15/1	0.296946228	0.21764787	n0 n1 *
+research_native_rss_kib=10932 wall_s=0.04
+ 503936 /srv/devtools/workspace/ii-v2-programs-build-20261215/repro/ii
+ 905224 /srv/devtools/workspace/ii-v2-programs-build-20261215/repro/weights.bin
+1929742 /srv/devtools/workspace/ii-v2-programs-build-20261215/repro/retrieval.bin
+ 905224 /srv/devtools/workspace/ii-v2-programs-build-20261215/repro/gsm-only-weights.bin
+ 656882 /srv/devtools/workspace/ii-v2-programs-build-20261215/repro/gsm-only-retrieval.bin
+4901008 total
+Additional integrated UBSan run (-O1 -fsanitize=undefined -fno-sanitize-recover=all):
+program controls=5 PASS
+controls=18 PASS
+candidate 15/1 0.296946228 0.21764787 n0 n1 *
+exit=0; full sanitized external benchmark NOT RUN.
+Exact normalized question overlap of combined-fit with dev 0/1442, GSM8K-test 0/1319, SVAMP 0/1000; no semantic near-duplicate analysis.
+Reproduction run.sh reached all four model hash checks before 45 s executor limit; resumed portfolio/verification/resource stage on same rebuilt artifacts. All hash and parity checks PASS.
