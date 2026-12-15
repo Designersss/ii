@@ -1,0 +1,9 @@
+1908ff935de3c566842a585fade44311fab5960a06e1ff367b0494e41d6760fa  questions.py
+d2f9642ef2c9925a48e24696e9c10af662f6110d3b9afad70d685f8b55cfd37e  run.sh
+1763f3f895fb189f9a5b3e146b6d3e1c5a448f5150c46d16fe726ef39ab981a1  ../SLOG-relative/relative.py
+ab9f2f7ff574e5beef5471f2d5d891e4f6b9b63840f8ba8aff1363bc1bc37559  ../SLOG-transfer/transfer.py
+f1832ae12bcf8eb2e83872a1c41dd65883d30a33ef75a4cc630c22a895de0210  ../COGS-role-consistency/consistency.py
+d71b7949ef6f7bcf6c2762693a02818f4983a962f501b90f637af782591c80eb  ../COGS-roles/roles.py
+4a1367886e055ab8fa01ca33f32264b294723afd1aac2e1c0788175c00c6774e  ../COGS-clauses/clauses.py
+abf8cfa335e9ef2c914f902a54377f3938f52f0753bb069476c9e3e2a29656cd  ../COGS-composition/compose.py
+fcc326f46ab8033c7bd377f39a9ed79707ac4cc5ed7a52c6adb902a1411e279d  ../COGS-pilot/pilot.py
