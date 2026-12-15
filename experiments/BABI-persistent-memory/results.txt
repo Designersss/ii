@@ -1,0 +1,40 @@
+snapshot.cpp: OK
+run.sh: OK
+../BABI-native-memory/native.cpp: OK
+../BABI-native-memory/adapter.py: OK
+../R04-1/entities.hpp: OK
+../R04-4/events.hpp: OK
+../R07-1/evidence.cpp: OK
+../BABI-event-memory/bridge.py: OK
+../SLOG-boundaries/boundaries.py: OK
+../SLOG-relative-gaps/gaps.py: OK
+../SLOG-questions/questions.py: OK
+../SLOG-relative/relative.py: OK
+../SLOG-transfer/transfer.py: OK
+../COGS-role-consistency/consistency.py: OK
+../COGS-roles/roles.py: OK
+../COGS-clauses/clauses.py: OK
+../COGS-composition/compose.py: OK
+../COGS-pilot/pilot.py: OK
+snapshot_controls=14 PASS malformed=7
+086cd59c3ca9677bfac3d6a22ca5853c76a5c1fbae3159c7c4a6aef759a74ec0  /tmp/tmp.abC0ZWT4Wz/train.txt
+ec825c1c8a76e63a31f0d7a7763cd63740e98332fa9bdf246a19068949bd5f97  /tmp/tmp.abC0ZWT4Wz/test.txt
+train=24155 aligned=24012 patterns=1416 template_variants=1431 lexical_bindings=668 ambiguous_lex=0
+primitive_rows=143 new_bindings=63 preps={'beside': 1861, 'on': 1795, 'in': 1839} determiner_rules={'a': False, 'the': True}
+prefix_bindings=40 single_role_lemmas=84 ambiguous_single_roles=20
+train_transfers 870 aliases {'Bill': 'Abigail', 'Fred': 'Addison', 'Jeff': 'Aiden', 'Mary': 'Alexander', 'apple': 'baby', 'football': 'backpack', 'milk': 'backyard'} state_bytes 468823
+scopes=200 facts=850 queries=1000 verified=822
+write rss_kib=4952 elapsed_s=0.00 exit=0
+scopes=200 facts=850 queries=1000 verified=822
+read rss_kib=4964 elapsed_s=0.00 exit=0
+{'exact': 820, 'wrong': 2, 'refused': 178, 'support_match': 820, 'paired_identical': 1000}
+ 29091 /tmp/tmp.abC0ZWT4Wz/events.snapshot
+468823 /tmp/tmp.abC0ZWT4Wz/model.json
+137680 /tmp/tmp.abC0ZWT4Wz/snapshot
+635594 total
+2e4f6128623a0d98091bf0e3d103132f191704be9b136d192fdefcf74ca9d7ca  /tmp/tmp.abC0ZWT4Wz/events.snapshot
+restart_revision_controls=6 PASS
+snapshot_controls=14 PASS malformed=7
+scopes=200 facts=850 queries=1000 verified=822
+restart_revision_controls=6 PASS
+canonical roundtrip, restart parity, revision, UBSan PASS
