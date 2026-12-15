@@ -1,0 +1,28 @@
+train vocabulary {'people': ['Daniel', 'John', 'Mary', 'Sandra'], 'places': ['bathroom', 'bedroom', 'garden', 'hallway', 'kitchen', 'office'], 'moves': ['go', 'journey', 'move', 'travel'], 'roles': {'go': [['ARG0'], ['ARG4']], 'journey': [['ARG0'], ['ARG2']], 'move': [['ARG1'], ['ARG2']], 'travel': [['ARG0'], []]}}
+grounding {'11_facts': 2000, '11_syntax': 1741, '11_learned': 1021, '13_facts': 2000, '13_syntax': 1735, '13_learned': 1028} unique cached sentences 840
+grounding_rss_kib=204028 wall_s=5.46
+grounding artifact parity PASS
+controls=9 PASS
+task 11
+no-link {'events': 1000, 'linked': 0, 'unresolved': 1000, 'refused': 1000, 'questions': 1000} native_batch_s 0.007665
+syntax {'events': 1741, 'linked': 741, 'unresolved': 259, 'correct': 670, 'correct_with_support': 670, 'refused': 330, 'questions': 1000} native_batch_s 0.008698
+learned {'events': 838, 'linked': 260, 'unresolved': 1162, 'correct': 203, 'correct_with_support': 203, 'refused': 797, 'questions': 1000} native_batch_s 0.007812
+task 13
+no-link {'events': 1000, 'linked': 0, 'unresolved': 1000, 'refused': 1000, 'questions': 1000} native_batch_s 0.006753
+syntax {'events': 1735, 'linked': 735, 'unresolved': 265, 'correct': 722, 'correct_with_support': 722, 'refused': 278, 'questions': 1000} native_batch_s 0.008612
+learned {'unresolved': 1169, 'events': 831, 'linked': 255, 'refused': 757, 'correct': 243, 'correct_with_support': 243, 'questions': 1000} native_batch_s 0.007554
+controls=9 PASS
+task 11
+no-link {'events': 1000, 'linked': 0, 'unresolved': 1000, 'refused': 1000, 'questions': 1000} native_batch_s 0.009914
+syntax {'events': 1741, 'linked': 741, 'unresolved': 259, 'correct': 670, 'correct_with_support': 670, 'refused': 330, 'questions': 1000} native_batch_s 0.010406
+learned {'events': 838, 'linked': 260, 'unresolved': 1162, 'correct': 203, 'correct_with_support': 203, 'refused': 797, 'questions': 1000} native_batch_s 0.008217
+task 13
+no-link {'events': 1000, 'linked': 0, 'unresolved': 1000, 'refused': 1000, 'questions': 1000} native_batch_s 0.009487
+syntax {'events': 1735, 'linked': 735, 'unresolved': 265, 'correct': 722, 'correct_with_support': 722, 'refused': 278, 'questions': 1000} native_batch_s 0.015414
+learned {'unresolved': 1169, 'events': 831, 'linked': 255, 'refused': 757, 'correct': 243, 'correct_with_support': 243, 'questions': 1000} native_batch_s 0.011891
+UBSan and full replay parity PASS
+hypothesis	hallway	1,2
+native_smoke_rss_kib=4120 wall_s=0.00
+73720 /srv/devtools/workspace/ii-v2-discourse-20261216/memory
+  300 /srv/devtools/workspace/ii-v2-discourse-20261216/vocab.json
+74020 total

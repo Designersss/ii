@@ -1,0 +1,1 @@
+{"moves": ["go", "journey", "move", "travel"], "people": ["Daniel", "John", "Mary", "Sandra"], "places": ["bathroom", "bedroom", "garden", "hallway", "kitchen", "office"], "roles": {"go": [["ARG0"], ["ARG4"]], "journey": [["ARG0"], ["ARG2"]], "move": [["ARG1"], ["ARG2"]], "travel": [["ARG0"], []]}}
