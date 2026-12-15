@@ -1,0 +1,23 @@
+bridge.py: OK
+run.sh: OK
+../SLOG-boundaries/boundaries.py: OK
+../SLOG-relative-gaps/gaps.py: OK
+../SLOG-questions/questions.py: OK
+../SLOG-relative/relative.py: OK
+../SLOG-transfer/transfer.py: OK
+../COGS-role-consistency/consistency.py: OK
+../COGS-roles/roles.py: OK
+../COGS-clauses/clauses.py: OK
+../COGS-composition/compose.py: OK
+../COGS-pilot/pilot.py: OK
+bridge_controls=10 PASS
+086cd59c3ca9677bfac3d6a22ca5853c76a5c1fbae3159c7c4a6aef759a74ec0  /tmp/tmp.eeDtgVh3FB/train.txt
+train=24155 aligned=24012 patterns=1416 template_variants=1431 lexical_bindings=668 ambiguous_lex=0
+primitive_rows=143 new_bindings=63 preps={'beside': 1861, 'on': 1795, 'in': 1839} determiner_rules={'a': False, 'the': True}
+prefix_bindings=40 single_role_lemmas=84 ambiguous_single_roles=20
+train_transfers 870 aliases {'Bill': 'Abigail', 'Fred': 'Addison', 'Jeff': 'Aiden', 'Mary': 'Alexander', 'apple': 'baby', 'football': 'backpack', 'milk': 'backyard'} state_bytes 468823
+fit_rss_kib=50068 exit=0
+ec825c1c8a76e63a31f0d7a7763cd63740e98332fa9bdf246a19068949bd5f97  /tmp/tmp.eeDtgVh3FB/test.txt
+pipeline_ns 648022721 counts [(('adapted', 'fact', 'parsed'), 850), (('adapted', 'fact', 'refused'), 4440), (('adapted', 'query', 'parsed'), 822), (('adapted', 'query', 'refused'), 178), (('direct', 'fact', 'parsed'), 850), (('direct', 'fact', 'refused'), 4440), (('direct', 'query', 'parsed'), 822), (('direct', 'query', 'refused'), 178), (('frozen', 'fact', 'refused'), 5290), (('frozen', 'query', 'refused'), 1000)]
+predict_rss_kib=37332 exit=0
+questions 1000 results [(('adapted', 'exact'), 820), (('adapted', 'refused'), 178), (('adapted', 'support_match'), 820), (('adapted', 'support_mismatch'), 2), (('adapted', 'wrong'), 2), (('direct', 'exact'), 820), (('direct', 'refused'), 178), (('direct', 'support_match'), 820), (('direct', 'support_mismatch'), 2), (('direct', 'wrong'), 2), (('frozen', 'refused'), 1000)]
