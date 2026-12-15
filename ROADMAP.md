@@ -9,7 +9,7 @@
 | Этап | Результат |
 |---|---|
 | P01 | Первый запускаемый нативный CLI: импорт, snapshot, прямой поиск, классификационный вывод и проверяемые основания — ограниченная сборка PASS |
-| P02 | Подключить готовый языковой компонент и grounding к CLI; измерить качество и полные ресурсы — следующий |
+| P02 | Первый языковой адаптер подключён; покрытие ограничено, независимая оценка открыта |
 | P03 | Контролируемый импорт нескольких лицензированных открытых источников; компактность, provenance, обновление |
 | P04 | Целостный пользовательский цикл и независимые реальные задачи, в том числе многофактные; отказы/ошибки/покрытие |
 | P05 | Сопоставимое сравнение с ChatGPT, Claude, DeepSeek и сильными специализированными эталонами, при наличии разрешённого доступа |
@@ -188,3 +188,5 @@ BABI-native-memory (R09/R10): [отчёт](experiments/BABI-native-memory/README
 BABI-persistent-memory (R09/R10): [отчёт](experiments/BABI-persistent-memory/README.md), canonical native event snapshot 29091 B, 200 scopes/850 events; independent processes write/read 1000/1000 paired parity to Python, 820 exact/2 wrong/178 refused, 822 internal checks, 820 gold support matches. Snapshot 14/14 (7 malformed rejected), restart revision 6/6, canonical cmp and UBSan PASS. Read RSS 4964 KiB. Bounded logical persistence, no fsync/crash/concurrency guarantees; full core and fresh independent validation NOT RUN. Multi-fact reasoning next; mass NO-GO.
 
 BABI-multifact (R09/R10): [отчёт](experiments/BABI-multifact/README.md), new bAbI QA2 test, train-informed manual grounding and native two-fact temporal replay with independent backward evidence verification. 4398 facts, 1000/1000 answers and gold support sets exact, Python baseline paired parity, 12 controls and UBSan PASS. Native query+verification p50/p95/p99 5410/11300/25061 ns, RSS 4172 KiB. No general learned reasoning, conflict test, transfer snapshot or COGS integration; longer chains and independent validation next. Mass NO-GO.
+
+P02 (first integration): [report](prototype/v0.1/language/README.md), ready spaCy 3.8.21/en_core_web_sm 3.8.0, 421/452 Wikidata labels, native IPC. Known-projection generated 368/648 exact, 280 refused, 0 wrong; 6 unsupported controls correct; 92 of 740 underlying relations excluded for missing/nonunique labels. Warm pipeline p50/p95/p99 2.36/3.63/4.20 ms including refusals; Python RSS 160688 KiB, venv 242 MiB, total RSS not measured. Partial P02, no independent natural QA or baseline comparison; P03 bounded knowledge expansion and representative end-to-end evaluation next. Mass NO-GO.
