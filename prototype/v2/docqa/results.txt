@@ -1,0 +1,55 @@
+=== fit ===
+rank fit 2026121601 1 pairs 2381 loss 0.28138
+rank fit 2026121601 2 pairs 2381 loss 0.17462
+rank fit 2026121601 3 pairs 2381 loss 0.1542
+rank fit 2026121601 4 pairs 2381 loss 0.13952
+rank fit 2026121601 5 pairs 2381 loss 0.13701
+rank fit 2026121601 6 pairs 2381 loss 0.13222
+rank fit 2026121601 7 pairs 2381 loss 0.12441
+rank fit 2026121601 8 pairs 2381 loss 0.12316
+rank fit 2026121602 1 pairs 5900 loss 0.38257
+rank fit 2026121602 2 pairs 5900 loss 0.29591
+rank fit 2026121602 3 pairs 5900 loss 0.26628
+rank fit 2026121602 4 pairs 5900 loss 0.25766
+rank fit 2026121602 5 pairs 5900 loss 0.24217
+rank fit 2026121602 6 pairs 5900 loss 0.23763
+rank fit 2026121602 7 pairs 5900 loss 0.23173
+rank fit 2026121602 8 pairs 5900 loss 0.22374
+rank fit 2026121603 1 pairs 2400 loss 0.37836
+rank fit 2026121603 2 pairs 2400 loss 0.23292
+rank fit 2026121603 3 pairs 2400 loss 0.18617
+rank fit 2026121603 4 pairs 2400 loss 0.17485
+rank fit 2026121603 5 pairs 2400 loss 0.15884
+rank fit 2026121603 6 pairs 2400 loss 0.14593
+rank fit 2026121603 7 pairs 2400 loss 0.13693
+rank fit 2026121603 8 pairs 2400 loss 0.13228
+=== evaluation ===
+evaluated 25
+evaluated 50
+evaluated 75
+evaluated 100
+lexical {'n': 100, 'sp_row_f1': 48.4880952380952, 'docs': 135, 'doc_gold': 200, 'both': 36, 'sp_tp': 133, 'sp_pred': 300, 'sp_gold': 245, 'sp_em': 2, 'em': 9, 'f1': 11.3, 'answered': 100, 'joint': 1, 'answer_source_valid': 100, 'answer_gold_source': 66, 'answer_candidate_any': 76, 'answer_candidate_selected': 33, 'sp_f1': 0.48807339449541287, 'answer_f1': 0.113, 'sp_macro_f1': 0.48488095238095197}
+lexical bridge {'n': 78, 'sp_row_f1': 34.154761904761884, 'docs': 99, 'doc_gold': 156, 'both': 22, 'sp_tp': 96, 'sp_pred': 234, 'sp_gold': 198, 'sp_em': 0, 'em': 8, 'f1': 9.633333333333333, 'answered': 78, 'joint': 0, 'answer_source_valid': 78, 'answer_gold_source': 47, 'answer_candidate_any': 64, 'answer_candidate_selected': 22, 'sp_f1': 0.4444444444444444, 'answer_f1': 0.1235042735042735, 'sp_macro_f1': 0.4378815628815626}
+lexical comparison {'n': 22, 'sp_row_f1': 14.333333333333337, 'docs': 36, 'doc_gold': 44, 'both': 14, 'sp_tp': 37, 'sp_pred': 66, 'sp_gold': 47, 'sp_em': 2, 'em': 1, 'f1': 1.6666666666666665, 'answered': 22, 'joint': 1, 'answer_source_valid': 22, 'answer_gold_source': 19, 'answer_candidate_any': 12, 'answer_candidate_selected': 11, 'sp_f1': 0.6548672566371682, 'answer_f1': 0.07575757575757575, 'sp_macro_f1': 0.6515151515151517}
+learned {'n': 100, 'sp_row_f1': 54.84523809523802, 'docs': 148, 'doc_gold': 200, 'both': 52, 'sp_tp': 152, 'sp_pred': 300, 'sp_gold': 245, 'sp_em': 5, 'em': 13, 'f1': 17.9, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 61, 'answer_candidate_any': 76, 'answer_candidate_selected': 49, 'sp_f1': 0.5577981651376147, 'answer_f1': 0.179, 'sp_macro_f1': 0.5484523809523801}
+learned bridge {'n': 78, 'sp_row_f1': 45.17857142857139, 'docs': 125, 'doc_gold': 156, 'both': 50, 'sp_tp': 127, 'sp_pred': 234, 'sp_gold': 198, 'sp_em': 5, 'em': 12, 'f1': 16.233333333333334, 'answered': 78, 'joint': 2, 'answer_source_valid': 78, 'answer_gold_source': 48, 'answer_candidate_any': 64, 'answer_candidate_selected': 41, 'sp_f1': 0.5879629629629629, 'answer_f1': 0.20811965811965813, 'sp_macro_f1': 0.5792124542124537}
+learned comparison {'n': 22, 'sp_row_f1': 9.666666666666668, 'docs': 23, 'doc_gold': 44, 'both': 2, 'sp_tp': 25, 'sp_pred': 66, 'sp_gold': 47, 'sp_em': 0, 'em': 1, 'f1': 1.6666666666666665, 'answered': 22, 'joint': 0, 'answer_source_valid': 22, 'answer_gold_source': 13, 'answer_candidate_any': 12, 'answer_candidate_selected': 8, 'sp_f1': 0.4424778761061947, 'answer_f1': 0.07575757575757575, 'sp_macro_f1': 0.43939393939393945}
+gold_support_oracle {'n': 100, 'sp_row_f1': 100.0, 'docs': 200, 'doc_gold': 200, 'both': 100, 'sp_tp': 245, 'sp_pred': 245, 'sp_gold': 245, 'sp_em': 100, 'em': 18, 'f1': 23.549999999999997, 'answered': 100, 'joint': 18, 'answer_source_valid': 100, 'answer_gold_source': 100, 'answer_candidate_any': 76, 'answer_candidate_selected': 76, 'sp_f1': 1.0, 'answer_f1': 0.23549999999999996, 'sp_macro_f1': 1.0}
+gold_support_oracle bridge {'n': 78, 'sp_row_f1': 78.0, 'docs': 156, 'doc_gold': 156, 'both': 78, 'sp_tp': 198, 'sp_pred': 198, 'sp_gold': 198, 'sp_em': 78, 'em': 17, 'f1': 21.383333333333333, 'answered': 78, 'joint': 17, 'answer_source_valid': 78, 'answer_gold_source': 78, 'answer_candidate_any': 64, 'answer_candidate_selected': 64, 'sp_f1': 1.0, 'answer_f1': 0.2741452991452991, 'sp_macro_f1': 1.0}
+gold_support_oracle comparison {'n': 22, 'sp_row_f1': 22.0, 'docs': 44, 'doc_gold': 44, 'both': 22, 'sp_tp': 47, 'sp_pred': 47, 'sp_gold': 47, 'sp_em': 22, 'em': 1, 'f1': 2.1666666666666665, 'answered': 22, 'joint': 1, 'answer_source_valid': 22, 'answer_gold_source': 22, 'answer_candidate_any': 12, 'answer_candidate_selected': 12, 'sp_f1': 1.0, 'answer_f1': 0.09848484848484848, 'sp_macro_f1': 1.0}
+eval_wall_s 12.159
+eval_rss_kib=181324 process_wall_s=13.25
+=== fit reproduction ===
+rank fit 2026121603 6 pairs 2400 loss 0.14593
+rank fit 2026121603 7 pairs 2400 loss 0.13693
+rank fit 2026121603 8 pairs 2400 loss 0.13228
+fit_rss_kib=444448 wall_s=2.29
+Weight file and evaluation records/predictions independently reproduced byte-identically from same prepared feature blocks. Full feature preparation not repeated.
+independent source/score checks 200 train/validation ID overlap 0, normalized question overlap 0
+prediction digest 2eca372353980e887932d3c721b12dee23d07ed0ee22fb5e752779885ed133dc
+rank.npz 13012 bytes; initial single-call feature preparation timed out, split into two blocks.
+3f70df008956816a8cecf3523f1126a009cdfc267ca7aface58070350f0a7d32  rank.npz
+4827c8da406847eca14a48e30adbf167bb4fcf34d596d5517256f9fb33000cd3  records.json
+2eca372353980e887932d3c721b12dee23d07ed0ee22fb5e752779885ed133dc  predictions-private.json
+01627d19d4ab8278383deac48a31015fdf1e09dacbd55da26fb6eab4361b6eef  features-1000.npz
+4e835d81540073ccacaff7baf32553f18321a59eab0bff186940af05b323e50b  features-1100.npz
