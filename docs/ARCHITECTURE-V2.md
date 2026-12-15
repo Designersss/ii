@@ -43,8 +43,8 @@ Reuse R04 entities/events, R07 temporal evidence, R10 persistence, previous exac
 | ID | Deliverable |
 |---|---|
 | V2-01 | Architecture decision, contracts, frozen evaluation protocol (this document) |
-| V2-02 | Reproducible A/B baseline on local CPU; pilot partial, stronger full benchmark pending |
-| V2-03 | Minimal adaptive loop, bounded methods and shared task state; measure ablations |
+| V2-02 | CPU A/B pilot partial; stronger full benchmark deferred until own prototype is ready |
+| V2-03 | First native loop PASS; learned routing and stronger evaluation pending |
 | V2-04 | Learned semantic adapter and calibrated grounding |
 | V2-05 | Controlled acquisition/reuse/revision of skills; compare retention and transfer |
 | V2-06 | Learned world-model hypothesis and prediction; test new environments |
@@ -53,3 +53,5 @@ Reuse R04 entities/events, R07 temporal evidence, R10 persistence, previous exac
 | V2-09 | Separate public read-only global service, isolated user context |
 
 See [evaluation protocol](V2-EVALUATION.md) and [baseline pilot](../prototype/v2/baseline/README.md). Mass education and public release NO-GO. Architecture is a falsifiable hypothesis; owner-approved target is not a measured result.
+
+V2-03 first native cycle: [report](../prototype/v2/core/README.md), #72. C++20 shared task/budget and verification, direct retrieval, forward/backward graph inference, bounded arithmetic; no pretrained LLM/Python runtime. 1143/1143 regression statuses/values, 18 controls and UBSan PASS. Fixed/adaptive logical units 6244/5687 (-8.92%); variable batch timing, no robust speed claim. 136832 B binary, 39016 B snapshot, 4336 KiB native smoke RSS. Static degree heuristic, not learned; next learned routing and independent evaluation. V2-02 strong B deferred until own prototype comparison, not completed. Mass NO-GO.

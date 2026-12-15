@@ -3,13 +3,13 @@
 Актуализация: 2026-12-15. Статусы относятся к исследовательским этапам, а не готовности универсального ИИ.
 
 ## Основной приоритет — II v2 (решение владельца 2026-12-15)
-[Архитектура II v2](docs/ARCHITECTURE-V2.md) · [Протокол оценки](docs/V2-EVALUATION.md) · [Задача #72](https://github.com/Designersss/ii/issues/72). v0.1 сохраняется как эталон C, не ограничивает новую архитектуру. Единый обучаемый цикл, выборочное вычисление, компактная память, проверяемые навыки, модель мира. Предварительные цели CPU 4 GiB, >=3x скорость и >=2x меньше RAM против сильного B при сопоставимом качестве/покрытии. V2-01 согласовано; V2-02 частично: [первый локальный пилот](prototype/v2/baseline/README.md), Qwen3-1.7B Q4_K_M, 4 paired HotpotQA validation questions, A 0/4, B BM25 1/4, median cold-process 3.025/11.346 s, native RSS 2214092/2261884 KiB. НЕ полноценный сильный эталон, сравнение II NOT RUN. V2-02 продолжить до валидного сильного эталона; mass education NO-GO.
+[Архитектура II v2](docs/ARCHITECTURE-V2.md) · [Протокол оценки](docs/V2-EVALUATION.md) · [Задача #72](https://github.com/Designersss/ii/issues/72). v0.1 сохраняется как эталон C, не ограничивает новую архитектуру. Единый обучаемый цикл, выборочное вычисление, компактная память, проверяемые навыки, модель мира. Предварительные цели CPU 4 GiB, >=3x скорость и >=2x меньше RAM против сильного B при сопоставимом качестве/покрытии. V2-01 согласовано; V2-02 частично: [первый локальный пилот](prototype/v2/baseline/README.md), Qwen3-1.7B Q4_K_M, 4 paired HotpotQA validation questions, A 0/4, B BM25 1/4, median cold-process 3.025/11.346 s, native RSS 2214092/2261884 KiB. НЕ полноценный сильный эталон, сравнение II NOT RUN. По решению владельца V2-02 полноценное сравнение отложено до готовности собственного прототипа; V2-03 в работе; mass education NO-GO.
 
 | Этап II v2 | Статус |
 |---|---|
 | V2-01 Архитектура | Согласована и зафиксирована |
-| V2-02 Сильные эталоны | Первый CPU A/B пилот; сильный эталон не завершён |
-| V2-03 Адаптивное ядро | Запланировано |
+| V2-02 Сильные эталоны | CPU A/B пилот; сильный эталон отложен до сравнения |
+| V2-03 Адаптивное ядро | Первый нативный цикл PASS; обучаемая маршрутизация открыта |
 | V2-04 Обучаемый смысл | Запланировано |
 | V2-05 Приобретение навыков | Запланировано |
 | V2-06 Модель мира | Запланировано |
@@ -207,3 +207,5 @@ BABI-persistent-memory (R09/R10): [отчёт](experiments/BABI-persistent-memor
 BABI-multifact (R09/R10): [отчёт](experiments/BABI-multifact/README.md), new bAbI QA2 test, train-informed manual grounding and native two-fact temporal replay with independent backward evidence verification. 4398 facts, 1000/1000 answers and gold support sets exact, Python baseline paired parity, 12 controls and UBSan PASS. Native query+verification p50/p95/p99 5410/11300/25061 ns, RSS 4172 KiB. No general learned reasoning, conflict test, transfer snapshot or COGS integration; longer chains and independent validation next. Mass NO-GO.
 
 P02 (first integration): [report](prototype/v0.1/language/README.md), ready spaCy 3.8.21/en_core_web_sm 3.8.0, 421/452 Wikidata labels, native IPC. Known-projection generated 368/648 exact, 280 refused, 0 wrong; 6 unsupported controls correct; 92 of 740 underlying relations excluded for missing/nonunique labels. Warm pipeline p50/p95/p99 2.36/3.63/4.20 ms including refusals; Python RSS 160688 KiB, venv 242 MiB, total RSS not measured. Partial P02, no independent natural QA or baseline comparison; P03 bounded knowledge expansion and representative end-to-end evaluation next. Mass NO-GO.
+
+V2-03 first native cycle: [report](prototype/v2/core/README.md), #72. C++20 shared task/budget and verification, direct retrieval, forward/backward graph inference, bounded arithmetic; no pretrained LLM/Python runtime. 1143/1143 regression statuses/values, 18 controls and UBSan PASS. Fixed/adaptive logical units 6244/5687 (-8.92%); variable batch timing, no robust speed claim. 136832 B binary, 39016 B snapshot, 4336 KiB native smoke RSS. Static degree heuristic, not learned; next learned routing and independent evaluation. V2-02 strong B deferred until own prototype comparison, not completed. Mass NO-GO.

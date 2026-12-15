@@ -1,0 +1,23 @@
+core.cpp: OK
+build.sh: OK
+evaluate.py: OK
+run.sh: OK
+../../../experiments/R10-3/acquisition.cpp: OK
+../../../experiments/R10-4/retention.cpp: OK
+../../../experiments/R07-1/evidence.cpp: OK
+../../../experiments/R06-6d/projection.tsv: OK
+controls=18 PASS
+direct 688 derived 52 cases 1143
+{"mode": "fixed", "cases": 1143, "counts": [["budget", "arithmetic", 1], ["budget", "none", 1], ["supported", "arithmetic", 300], ["supported", "direct", 688], ["supported", "forward", 52], ["unknown", "forward", 100], ["unsupported", "arithmetic", 1]], "units_by_method": {"forward": 2202, "direct": 3440, "arithmetic": 602, "none": 0}, "total_units": 6244, "wall_ns_median": 10542309, "wall_ns_all": [11887054, 10590521, 9617443, 10542309, 6887370]}
+{"mode": "adaptive", "cases": 1143, "counts": [["budget", "arithmetic", 1], ["budget", "none", 1], ["supported", "arithmetic", 300], ["supported", "direct", 688], ["supported", "forward", 52], ["unknown", "backward", 100], ["unsupported", "arithmetic", 1]], "units_by_method": {"forward": 1145, "direct": 3440, "backward": 500, "arithmetic": 602, "none": 0}, "total_units": 5687, "wall_ns_median": 7108094, "wall_ns_all": [6249169, 6658786, 7225906, 7108094, 7973591]}
+evaluation_rss_kib=16436 elapsed_s=0.15 exit=0
+supported	arithmetic	2	32768
+native_rss_kib=4336 elapsed_s=0.00 exit=0
+136832 /tmp/tmp.dY7tEry30w/ii-v2
+ 39016 /tmp/tmp.dY7tEry30w/knowledge.snapshot
+175848 total
+controls=18 PASS
+direct 688 derived 52 cases 1143
+{"mode": "fixed", "cases": 1143, "counts": [["budget", "arithmetic", 1], ["budget", "none", 1], ["supported", "arithmetic", 300], ["supported", "direct", 688], ["supported", "forward", 52], ["unknown", "forward", 100], ["unsupported", "arithmetic", 1]], "units_by_method": {"forward": 2202, "direct": 3440, "arithmetic": 602, "none": 0}, "total_units": 6244, "wall_ns_median": 10850265, "wall_ns_all": [11925566, 10850265, 10449127, 10693751, 12095949]}
+{"mode": "adaptive", "cases": 1143, "counts": [["budget", "arithmetic", 1], ["budget", "none", 1], ["supported", "arithmetic", 300], ["supported", "direct", 688], ["supported", "forward", 52], ["unknown", "backward", 100], ["unsupported", "arithmetic", 1]], "units_by_method": {"forward": 1145, "direct": 3440, "backward": 500, "arithmetic": 602, "none": 0}, "total_units": 5687, "wall_ns_median": 11980117, "wall_ns_all": [12354633, 9978279, 11176392, 11980117, 12142660]}
+UBSan PASS
