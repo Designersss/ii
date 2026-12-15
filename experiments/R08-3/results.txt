@@ -1,0 +1,10 @@
+number mode=0 n=3000 exact=1127 decisive=1127 wrong=0 statuses=1127,0,0,0,0,691,924,258,0, calls=1385 assignments=0 records=0 attempts=2076 p50_p95_p99_ns=30/40/40
+number mode=1 n=3000 exact=1187 decisive=1187 wrong=0 statuses=1187,0,0,0,0,758,924,131,0, calls=1445 assignments=0 records=0 attempts=2203 p50_p95_p99_ns=30/40/41
+number mode=2 n=3000 exact=1254 decisive=1254 wrong=0 statuses=1254,0,0,0,0,691,924,131,0, calls=1385 assignments=0 records=0 attempts=2076 p50_p95_p99_ns=30/40/40
+logic mode=0 n=3000 exact=444 decisive=144 wrong=0 statuses=0,97,70,74,203,1800,756,0,0, calls=680 assignments=28479 records=0 attempts=2244 p50_p95_p99_ns=30/601/3555
+logic mode=1 n=3000 exact=624 decisive=201 wrong=0 statuses=0,109,94,107,314,1620,756,0,0, calls=1084 assignments=29891 records=0 attempts=2648 p50_p95_p99_ns=30/581/2994
+logic mode=2 n=3000 exact=624 decisive=201 wrong=0 statuses=0,109,94,107,314,1620,756,0,0, calls=1084 assignments=21366 records=0 attempts=2244 p50_p95_p99_ns=30/511/2644
+evidence mode=0 n=3000 exact=312 decisive=19 wrong=0 statuses=0,293,7,12,0,631,1490,0,567, calls=879 assignments=0 records=3244 attempts=1285 p50_p95_p99_ns=30/90/110
+evidence mode=1 n=3000 exact=420 decisive=39 wrong=0 statuses=0,378,14,25,3,808,1490,0,282, calls=987 assignments=0 records=3728 attempts=1501 p50_p95_p99_ns=30/90/140
+evidence mode=2 n=3000 exact=420 decisive=39 wrong=0 statuses=0,378,14,25,3,597,1490,0,493, calls=528 assignments=0 records=1848 attempts=660 p50_p95_p99_ns=30/71/120
+controls=11 comparisons=27000 PASS
