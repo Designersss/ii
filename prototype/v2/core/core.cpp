@@ -108,7 +108,8 @@ struct Engine {
   }
   return cur==y&&(z.method!="direct"||z.path.size()==1);
  }
- Result solve(const Goal& g,bool adaptive)const{
+ using Router=bool(*)(const void*,U,size_t,size_t);
+ Result solve(const Goal& g,bool adaptive,Router router=nullptr,const void* policy=nullptr)const{
   Meter m{g.budget};
   auto [p,x,y]=g.t;Result z{Status::unsupported,"none",{},{},0};
   if((p!=31&&p!=279)||!x||!y||!g.sc||g.v==inf||g.a==inf)return z;
@@ -116,7 +117,9 @@ struct Engine {
    auto d=lookup(g,g.t,m);
    if(!d.pos.empty())z={d.neg.empty()?Status::supported:Status::conflict,"direct",{{g.t,d.pos.front()}},d.neg,0};
    else {
-    m.take();bool rev=adaptive&&edges(in,279,y).size()<edges(out,p,x).size();
+    m.take();bool rev=false;
+    if(router||adaptive){auto f=edges(out,p,x).size(),b=edges(in,279,y).size();
+     rev=router?router(policy,p,f,b):b<f;}
     auto r=rev?backward(g,m):forward(g,m);
     if(r)z={d.neg.empty()?Status::supported:Status::conflict,rev?"backward":"forward",std::move(*r),d.neg,0};
     else z={d.neg.empty()?Status::unknown:Status::refuted,rev?"backward":"forward",{},d.neg,0};
