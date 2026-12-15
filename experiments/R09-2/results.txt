@@ -1,0 +1,3 @@
+mode=0 exact=1500 wrong=0 refused=4500 manual=9/22 p50_p95_p99_ns=1880/3410/4100
+mode=1 exact=3000 wrong=0 refused=3000 manual=11/22 p50_p95_p99_ns=1440/4870/5751
+mode=2 exact=6000 wrong=0 refused=0 manual=22/22 p50_p95_p99_ns=2930/5180/6220
