@@ -1,0 +1,3 @@
+spacy==3.8.21
+numpy==2.5.5
+# en_core_web_sm 3.8.0 official wheel
