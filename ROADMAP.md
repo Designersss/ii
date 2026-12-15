@@ -10,7 +10,7 @@
 | V2-01 Архитектура | Согласована и зафиксирована |
 | V2-02 Сильные эталоны | CPU A/B пилот; сильный эталон отложен до сравнения |
 | V2-03 Адаптивное ядро | Нативный цикл и первый обучаемый маршрутизатор PASS; выигрыша над эвристикой нет |
-| V2-04 Обучаемый смысл | Общие роли F1 joint 59,96%; ограниченное межфразовое связывание 1392/2000 bAbI, общее понимание открыто |
+| V2-04 Обучаемый смысл | Роли и межфразовое связывание; HotpotQA пилот 13/100 EM, 2/100 joint; смысловое извлечение и сравнение открыты |
 | V2-05 Приобретение навыков | Первый ограниченный синтез, проверка, версия и откат PASS |
 | V2-06 Модель мира | Первые приобретённые переходы и планирование 120/120 synthetic PASS |
 | V2-07 Независимая оценка | Сравнение моделей отложено, raw coverage gate не пройден |
@@ -223,3 +223,5 @@ V2-04 quantity graph/inventory: [report](prototype/v2/quantities/README.md), #72
 V2-04 learned semantic roles + local evidence: [report](prototype/v2/semantics/README.md), #72. UP English-EWT raw syntax via existing spaCy, own native-trained heads, 176815 predicate/407343 role examples. Held-out 2058 valid sentences: head-role F1 .486433→.682391, joint sense-role .434620→.599626; sense-frame F1 .754777→.742410. High precision .929041 at recall .075381. Local C++ hypothesis bridge 2058/2058 parity, 7198 edges, 780 joins, 15956 evidence checks, 12+5 controls, UBSan PASS. Both weight files retrained byte-identical; no full source reprepare. Native bridge isolated, no global promotion/default runtime change; actual semantic correctness limited, cross-sentence binding open. Other-model comparisons NOT RUN, mass NO-GO.
 
 V2-04 cross-sentence binding: [report](prototype/v2/discourse/README.md), #72. bAbI QA11/QA13 official test, train-informed bounded movement adapter, #80 frozen parser/roles. No-link 0/2000, syntax+native memory 1392/2000, role-gated 446/2000; exact supports for every correct answer, zero wrong, rest refused. Native verifies antecedent group/source IDs and current state, 6000 native/Python parity, 9 controls, UBSan and full run.sh reproduction PASS. No learned gate advantage; synthetic domain only, no default runtime/global promotion. Next independent non-templated document-level QA/grounding; V2-07 NOT RUN, mass NO-GO.
+
+V2-04 real document QA diagnostic: [report](prototype/v2/docqa/README.md), #72. HotpotQA distractor 200 train/100 validation fixed rows, simple vs learned retrieval with same answer head: both docs 36→52, support macro F1 48.49→54.85%, answer EM 9→13, joint EM 1→2. Learned comparison subset retrieval regresses (14→2/22 both docs); gold-support oracle only 18/100 exact. 200 source/score checks, weights/predictions reproduced byte-identically from fixed features; full feature regeneration not repeated. No promotion or native port, V2-07 external comparison NOT RUN, mass NO-GO. Next question-conditioned semantic relation/answer grounding and comparison reasoning.
