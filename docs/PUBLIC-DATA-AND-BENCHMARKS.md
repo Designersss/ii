@@ -80,3 +80,6 @@ COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориент
 
 ## R10.5: решение о масштабировании
 [R10.5](../experiments/R10-5/README.md) synthetic capacity only, not new external dataset. Prior FOLIO 0/1292 and COGS dev 0/3000 raw coverage, official score NOT RUN. Mass education NO-GO. Proposed next bounded study: pinned COGS train only for acquisition, dev/test/gen separated, coverage/exact/refusal reported; no external model comparison or training run yet.
+
+## COGS-pilot: первая обучаемая оценка
+[Отчёт](../experiments/COGS-pilot/README.md), [COGS](https://aclanthology.org/2020.emnlp-main.731/) pinned 165a7b669eade971fa47bf568a2e51925360fed8. Generated English; fit train only, raw sentences to predictor, labels to separate scorer. Strict string LF exact dev/test/gen 86.63/86.77/42.66%, full denominators incl refusals, 21 category breakdown in log. Original OpenNMT scorer/models and semantic equivalence, stronger parser/LLM comparisons NOT RUN. Gen now exposed, do not claim independent untouched evaluation on repeated runs. ReCOGS and other external evaluations remain open.

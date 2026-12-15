@@ -146,3 +146,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-10.5
 [Исходник, отчёт, логи](../experiments/R10-5/README.md). VPS C++20, seed 606454110 after freeze; 1k/10k/100k synthetic triples, 2 signed records each, complete logical reload and identity PASS, 60000 query checks +20000 UBSan at 1k. At 100k build/reload 54836429/147034644 ns, p50/p95/p99 1470/2720/3540 ns, RSS 28940 KiB, snapshot/gzip 7477860/1010775 B. One run, not full architecture, no learning or token scaling. Gate assessment: language FAIL (prior raw FOLIO/COGS 0%), integration/independent scores NOT RUN. Mass NO-GO, bounded R09/R10 language remediation next.
+
+## COGS-pilot (R09/R10)
+[Исходник, отчёт, логи](../experiments/COGS-pilot/README.md). VPS Python 3.14.4, pinned COGS train 24155/24012 aligned, 668 bindings, 1416 patterns, 1431 variants. Dev/test/gen exact 2599/3000, 2603/3000, 8958/21000, wrong 2/2/57, refusal 399/395/11985. Memorize 0 all splits. Model 437917 B vs memo 3905735 B, fit 774231721 ns includes both models, test batch 58438526 ns/3000, RSS 20544 KiB. 4 controls/py_compile PASS. Generated English, own strict LF scorer, official OpenNMT/stronger models NOT RUN. Structural categories 0/3000, no grounding or integration. Public evaluation exposed; next bounded primitives/roles/composition, mass NO-GO.
