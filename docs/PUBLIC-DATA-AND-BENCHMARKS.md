@@ -53,3 +53,6 @@ R07.1: сначала формальная модель свидетельств
 
 ## R08.4: ARC-AGI-2
 [Ограниченный внешний пилот](../experiments/R08-4/README.md). Pinned public evaluation, 24/120 задач выбраны до чтения, 544 ручных преобразования, 0/24 exact tasks и 0/32 test grids, 96 задач NOT RUN. Не официальный full score; отсутствие предсказаний означает нулевое покрытие. Дальнейшее развитие на training split, независимый фиксированный тест после заморозки. LLM/FEVER/ProofWriter/FOLIO wider NOT RUN.
+
+## R09.1: семантический разбор
+[Attempto Controlled English](https://attempto.ifi.uzh.ch/), [COGS](https://aclanthology.org/2020.emnlp-main.731/), [SLOG](https://aclanthology.org/2023.emnlp-main.194/) — научные ориентиры. [Контролируемый пилот](../experiments/R09-1/README.md) выполнен на синтетической грамматике, внешние наборы NOT RUN. Exact-match и coverage на новых конструкциях, отдельная оценка языка и ответа в R09.2/4.

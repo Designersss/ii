@@ -119,3 +119,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-08.4
 [Исходники, отчёт, логи](../experiments/R08-4/README.md). C++20 unchanged R08.3, seed 3479114521, 12000 новых задач x3, UBSan PASS. Tight exact 1818/3409/3831, generous 3643/6000/6000; generous batch 4.836/5.078/4.107 ms, RSS процесса 4080 KiB. ARC-AGI-2 24 заранее выбранных public tasks, 32 test outputs, 544 шаблона, 0 решений, 32 отказа, остальные 96 NOT RUN. V8 pilot, не leaderboard. R08 локально завершён; integration, ARC wider, LLM и R06/R07 ограничения открыты. Далее R09.
+
+## R-09.1
+[Исходник, отчёт, логи](../experiments/R09-1/README.md). C++20, seed 234984168 после локальной заморозки, 6000 синтетических Frame round-trips x2, basic 2018 correct, extended 6000, 0 wrong frame, 17 negative controls x2 и 4 manual PASS, UBSan PASS. Extended p50/p99 530/771 ns, RSS процесса 2436 KiB. Не внешний языковой benchmark, не общий parser. R09.2 следующий.

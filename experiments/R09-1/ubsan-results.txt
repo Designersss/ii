@@ -1,0 +1,3 @@
+mode=0 valid=6000 correct=2018 wrong=0 refused=3982 controls=17/17 p50_p95_p99_ns=661/902/1022
+mode=1 valid=6000 correct=6000 wrong=0 refused=0 controls=17/17 p50_p95_p99_ns=701/971/1071
+manual=4 PASS
