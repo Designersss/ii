@@ -31,3 +31,5 @@
 - [#44 — R-09: естественный язык](https://github.com/Designersss/ii/issues/44).
 
 - [#49 — R-10: первичное образование интеллекта](https://github.com/Designersss/ii/issues/49).
+
+Последующий COGS-roles: dev/test/gen exact 2781/3000, 2789/3000, 17458/21000; 58 gen errors, independent validation and integration remain open; mass NO-GO. [Отчёт](experiments/COGS-roles/README.md).
