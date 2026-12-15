@@ -1,0 +1,37 @@
+examples 9608 vocab 4096 parameters 397473 resume 0
+epoch 1 tokens 79212 loss 2.01587 teacher_acc 0.32748 wall_s 21.898 state_sha256 7e8a0e1bc339e4d2d7cf5de12bcbb0ad6a955b7d98b45f56ec9a24ee0837d3f5
+examples 9608 vocab 4096 parameters 397473 resume 1
+epoch 2 tokens 79212 loss 1.70951 teacher_acc 0.42738 wall_s 20.542 state_sha256 9fcd96c850a0b365582b517f563d836ff65010bc7e15a4cef65535954b9282e1
+examples 9608 vocab 4096 parameters 397473 resume 2
+epoch 3 tokens 79212 loss 1.52344 teacher_acc 0.49448 wall_s 21.834 state_sha256 f218424fcc932018e237137cf5f473f451610c0974081439d8edf58e5b007258
+examples 9608 vocab 4096 parameters 397473 resume 3
+epoch 4 tokens 79212 loss 1.36862 teacher_acc 0.55283 wall_s 22.078 state_sha256 004f85aaa7996d7e2837cf2434745d934a1163fa8fa241fbeb9975bcb1ea4fef
+examples 9608 vocab 4096 parameters 397473 resume 4
+epoch 5 tokens 79212 loss 1.24549 teacher_acc 0.59759 wall_s 22.394 state_sha256 6ad68b53164d501750e69722a3b08ec2182d5959becdb008708a4cd3765e37be
+examples 9608 vocab 4096 parameters 397473 resume 5
+epoch 6 tokens 79212 loss 1.14626 teacher_acc 0.63073 wall_s 22.006 state_sha256 a01ed4bc9352f0454e280041fc955eafcf0e131672b8403ad5e0a1ff36fbab8c
+examples 9608 vocab 4096 parameters 397473 resume 6
+epoch 7 tokens 79212 loss 1.0726 teacher_acc 0.65774 wall_s 21.062 state_sha256 e062627d8d685acf627757efc213e9567037e0da2e2ade8350d37f70fdff9ed4
+examples 9608 vocab 4096 parameters 397473 resume 7
+epoch 8 tokens 79212 loss 1.01269 teacher_acc 0.67891 wall_s 20.799 state_sha256 7d628f1e331721f1389e611b1034372a68a8755ead10dc91750210b76a0fa8c1
+dev all=1442 candidates=1253 exact=28 wrong=1225 refused=189
+gate=None
+rank all=1442 oracle=289 scored_oracle=289 scored=1253
+rank exact={'0.0': 70, '0.25': 79, '0.5': 71, '1.0': 60, '2.0': 56, '4.0': 50}
+MathQA test size=2985 sample=512 numeric_scoreable=313 exact_fit_overlap=0
+all 512 oracle=131
+lexical candidates=458 exact=113
+context candidates=458 exact=82
+hybrid candidates=458 exact=115
+numeric_nonoverlap 313 oracle=131
+lexical candidates=280 exact=113
+context candidates=280 exact=82
+hybrid candidates=280 exact=115
+parser/execution controls PASS, independent replayed candidates 8771
+model epoch 8 tensor digest 7d628f1e331721f1389e611b1034372a68a8755ead10dc91750210b76a0fa8c1
+context.pt 4906253 4f9f3f2cfef14748bc1319c5790d4601bfecfa784dfe9d92814d9313bfc57485
+inference.pt 1675705 7340e95b8cd73a3ada17e4c29564e4b336c074f25acea11e0a85ce4c1dde06a0
+16-case lab smoke candidate=15 exact=0 refused=1 wall_s=0.607 (batch decode), process wall_s=2.60 peak RSS=352976 KiB
+lab venv disk du=954M; torch 2.15.0+cpu, NumPy absent warning (not used)
+MathQA native baseline batch wall 0.280 s; context+hybrid batch wall 8.186 s (different work, no quality-matched speed claim)
+All training epochs completed across separate invocations; transient DevTools timeout before epoch 4, resumed existing epoch 3 checkpoint. Full retraining reproduction NOT RUN.
