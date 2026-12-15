@@ -155,3 +155,5 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## COGS-clauses (R09/R10)
 [Исходник, отчёт, логи](../experiments/COGS-clauses/README.md). VPS Python 3.14.4, pinned COGS train-only 24155 rows, 40 prefix bindings, 84 single-role lemmas (20 ambiguous). Clause fallback with shifted LF indices; optional role evidence guard. Dev/test/gen exact 2683/3000, 2687/3000, 16227/21000, wrong 2/2/58. Guard gen 15018 exact/22 wrong/5960 refused, not default. CP recursion 629/1000. State 459354 B, fit 1121472733 ns /49752 KiB peak RSS, test clause batch 58500243 ns /3000, RSS 22076 KiB. 6 controls and py_compile PASS. Reused baseline, repeated public comparative benchmark, no independent natural-language validation or grounding/integration. Mass NO-GO.
+
+COGS-roles (R09/R10): [отчёт](../experiments/COGS-roles/README.md), train-only lexical role candidate resolution; dev/test/gen exact 2781/3000, 2789/3000, 17458/21000, wrong 2/2/58, refused 217/209/3484. Gen +1231 exact, state 468630 B, six controls and py_compile PASS. Comparative public regression, independent evaluation and grounding/integration NOT RUN. Mass NO-GO.
