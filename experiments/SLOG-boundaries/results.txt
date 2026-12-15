@@ -1,0 +1,185 @@
+boundaries.py: OK
+run.sh: OK
+../SLOG-relative-gaps/gaps.py: OK
+../SLOG-questions/questions.py: OK
+../SLOG-relative/relative.py: OK
+../SLOG-transfer/transfer.py: OK
+../COGS-role-consistency/consistency.py: OK
+../COGS-roles/roles.py: OK
+../COGS-clauses/clauses.py: OK
+../COGS-composition/compose.py: OK
+../COGS-pilot/pilot.py: OK
+train=5 aligned=5 patterns=4 template_variants=4 lexical_bindings=6 ambiguous_lex=0
+primitive_rows=0 new_bindings=0 preps={} determiner_rules={'a': False}
+prefix_bindings=0 single_role_lemmas=1 ambiguous_single_roles=0
+boundary_controls=6 PASS
+train=24155 aligned=24012 patterns=1416 template_variants=1431 lexical_bindings=668 ambiguous_lex=0
+primitive_rows=143 new_bindings=63 preps={'beside': 1861, 'on': 1795, 'in': 1839} determiner_rules={'a': False, 'the': True}
+prefix_bindings=40 single_role_lemmas=84 ambiguous_single_roles=20
+state_bytes=468630 fit_ns=1332543047
+fit_rss_kib=49492 exit=0
+split=cogs_gen
+queries=21000 combined_batch_ns=1000977213
+predict_rss_kib=58532 exit=0
+rows 21000 train_overlap 0
+baseline active_to_passive {'exact': 1000}
+baseline all {'exact': 17505, 'refused': 3484, 'wrong': 11}
+baseline cp_recursion {'exact': 659, 'refused': 341}
+baseline do_dative_to_pp_dative {'exact': 999, 'refused': 1}
+baseline obj_omitted_transitive_to_transitive {'exact': 1000}
+baseline obj_pp_to_subj_pp {'exact': 831, 'refused': 169}
+baseline obj_to_subj_common {'exact': 955, 'refused': 45}
+baseline obj_to_subj_proper {'exact': 967, 'refused': 32, 'wrong': 1}
+baseline only_seen_as_transitive_subj_as_unacc_subj {'exact': 37, 'refused': 963}
+baseline only_seen_as_unacc_subj_as_obj_omitted_transitive_subj {'exact': 17, 'refused': 973, 'wrong': 10}
+baseline only_seen_as_unacc_subj_as_unerg_subj {'exact': 1000}
+baseline passive_to_active {'exact': 1000}
+baseline pp_dative_to_do_dative {'exact': 999, 'refused': 1}
+baseline pp_recursion {'exact': 985, 'refused': 15}
+baseline prim_to_inf_arg {'exact': 1000}
+baseline prim_to_obj_common {'exact': 998, 'refused': 2}
+baseline prim_to_obj_proper {'exact': 566, 'refused': 434}
+baseline prim_to_subj_common {'exact': 957, 'refused': 43}
+baseline prim_to_subj_proper {'exact': 971, 'refused': 29}
+baseline subj_to_obj_common {'exact': 998, 'refused': 2}
+baseline subj_to_obj_proper {'exact': 566, 'refused': 434}
+baseline unacc_to_transitive {'exact': 1000}
+baseline paired [] case_only 0
+expand active_to_passive {'exact': 1000}
+expand all {'exact': 17505, 'refused': 3484, 'wrong': 11}
+expand cp_recursion {'exact': 659, 'refused': 341}
+expand do_dative_to_pp_dative {'exact': 999, 'refused': 1}
+expand obj_omitted_transitive_to_transitive {'exact': 1000}
+expand obj_pp_to_subj_pp {'exact': 831, 'refused': 169}
+expand obj_to_subj_common {'exact': 955, 'refused': 45}
+expand obj_to_subj_proper {'exact': 967, 'refused': 32, 'wrong': 1}
+expand only_seen_as_transitive_subj_as_unacc_subj {'exact': 37, 'refused': 963}
+expand only_seen_as_unacc_subj_as_obj_omitted_transitive_subj {'exact': 17, 'refused': 973, 'wrong': 10}
+expand only_seen_as_unacc_subj_as_unerg_subj {'exact': 1000}
+expand passive_to_active {'exact': 1000}
+expand pp_dative_to_do_dative {'exact': 999, 'refused': 1}
+expand pp_recursion {'exact': 985, 'refused': 15}
+expand prim_to_inf_arg {'exact': 1000}
+expand prim_to_obj_common {'exact': 998, 'refused': 2}
+expand prim_to_obj_proper {'exact': 566, 'refused': 434}
+expand prim_to_subj_common {'exact': 957, 'refused': 43}
+expand prim_to_subj_proper {'exact': 971, 'refused': 29}
+expand subj_to_obj_common {'exact': 998, 'refused': 2}
+expand subj_to_obj_proper {'exact': 566, 'refused': 434}
+expand unacc_to_transitive {'exact': 1000}
+expand paired [] case_only 0
+frames active_to_passive {'exact': 1000}
+frames all {'exact': 17505, 'refused': 3484, 'wrong': 11}
+frames cp_recursion {'exact': 659, 'refused': 341}
+frames do_dative_to_pp_dative {'exact': 999, 'refused': 1}
+frames obj_omitted_transitive_to_transitive {'exact': 1000}
+frames obj_pp_to_subj_pp {'exact': 831, 'refused': 169}
+frames obj_to_subj_common {'exact': 955, 'refused': 45}
+frames obj_to_subj_proper {'exact': 967, 'refused': 32, 'wrong': 1}
+frames only_seen_as_transitive_subj_as_unacc_subj {'exact': 37, 'refused': 963}
+frames only_seen_as_unacc_subj_as_obj_omitted_transitive_subj {'exact': 17, 'refused': 973, 'wrong': 10}
+frames only_seen_as_unacc_subj_as_unerg_subj {'exact': 1000}
+frames passive_to_active {'exact': 1000}
+frames pp_dative_to_do_dative {'exact': 999, 'refused': 1}
+frames pp_recursion {'exact': 985, 'refused': 15}
+frames prim_to_inf_arg {'exact': 1000}
+frames prim_to_obj_common {'exact': 998, 'refused': 2}
+frames prim_to_obj_proper {'exact': 566, 'refused': 434}
+frames prim_to_subj_common {'exact': 957, 'refused': 43}
+frames prim_to_subj_proper {'exact': 971, 'refused': 29}
+frames subj_to_obj_common {'exact': 998, 'refused': 2}
+frames subj_to_obj_proper {'exact': 566, 'refused': 434}
+frames unacc_to_transitive {'exact': 1000}
+frames paired [] case_only 0
+split=slog_test
+queries=4046 combined_batch_ns=433925062
+predict_rss_kib=37372 exit=0
+rows 4046 train_overlap 0
+baseline all {'exact': 3451, 'refused': 591, 'wrong': 4}
+baseline center_embed_2 {'exact': 22}
+baseline center_embed_4 {'exact': 21}
+baseline cp_4 {'exact': 10, 'refused': 10}
+baseline in_distribution {'exact': 2635, 'refused': 362, 'wrong': 3}
+baseline object_modifying_RC {'exact': 419, 'refused': 216, 'wrong': 1}
+baseline pp_4 {'exact': 54, 'refused': 3}
+baseline wh_Q_simple_trans {'exact': 290}
+baseline paired [] case_only 3
+expand all {'exact': 3484, 'refused': 558, 'wrong': 4}
+expand center_embed_2 {'exact': 22}
+expand center_embed_4 {'exact': 21}
+expand cp_4 {'exact': 10, 'refused': 10}
+expand in_distribution {'exact': 2635, 'refused': 362, 'wrong': 3}
+expand object_modifying_RC {'exact': 452, 'refused': 183, 'wrong': 1}
+expand pp_4 {'exact': 54, 'refused': 3}
+expand wh_Q_simple_trans {'exact': 290}
+expand paired [(('exact', 'refused'), 13), (('refused', 'exact'), 46)] case_only 3
+frames all {'exact': 3547, 'refused': 495, 'wrong': 4}
+frames center_embed_2 {'exact': 22}
+frames center_embed_4 {'exact': 21}
+frames cp_4 {'exact': 10, 'refused': 10}
+frames in_distribution {'exact': 2635, 'refused': 362, 'wrong': 3}
+frames object_modifying_RC {'exact': 515, 'refused': 120, 'wrong': 1}
+frames pp_4 {'exact': 54, 'refused': 3}
+frames wh_Q_simple_trans {'exact': 290}
+frames paired [(('refused', 'exact'), 96)] case_only 3
+split=slog_gen
+queries=17000 combined_batch_ns=4295921909
+predict_rss_kib=78236 exit=0
+rows 17000 train_overlap 0
+baseline CP_3 {'exact': 632, 'refused': 367, 'wrong': 1}
+baseline CP_5-12 {'exact': 593, 'refused': 407}
+baseline PP_3 {'exact': 933, 'refused': 52, 'wrong': 15}
+baseline PP_5-12 {'exact': 877, 'refused': 69, 'wrong': 54}
+baseline PP_modif_iobj {'exact': 857, 'refused': 139, 'wrong': 4}
+baseline PP_modif_subj {'exact': 785, 'refused': 209, 'wrong': 6}
+baseline Q_dobj_ditransV {'exact': 1000}
+baseline Q_iobj_ditransV {'exact': 1000}
+baseline Q_long_mv {'exact': 426, 'refused': 574}
+baseline Q_modified_NPs {'exact': 568, 'refused': 427, 'wrong': 5}
+baseline Q_subj_active {'exact': 828, 'refused': 172}
+baseline Q_subj_passive {'exact': 929, 'refused': 71}
+baseline RC_iobj_extracted {'exact': 862, 'refused': 138}
+baseline RC_modif_iobj {'exact': 681, 'refused': 295, 'wrong': 24}
+baseline RC_modif_subj {'exact': 671, 'refused': 329}
+baseline all {'exact': 13642, 'refused': 3249, 'wrong': 109}
+baseline center_embed_3 {'exact': 1000}
+baseline center_embed_5-12 {'exact': 1000}
+baseline paired [] case_only 85
+expand CP_3 {'exact': 632, 'refused': 367, 'wrong': 1}
+expand CP_5-12 {'exact': 593, 'refused': 407}
+expand PP_3 {'exact': 933, 'refused': 52, 'wrong': 15}
+expand PP_5-12 {'exact': 877, 'refused': 69, 'wrong': 54}
+expand PP_modif_iobj {'exact': 857, 'refused': 139, 'wrong': 4}
+expand PP_modif_subj {'exact': 785, 'refused': 209, 'wrong': 6}
+expand Q_dobj_ditransV {'exact': 1000}
+expand Q_iobj_ditransV {'exact': 1000}
+expand Q_long_mv {'exact': 426, 'refused': 574}
+expand Q_modified_NPs {'exact': 568, 'refused': 427, 'wrong': 5}
+expand Q_subj_active {'exact': 828, 'refused': 172}
+expand Q_subj_passive {'exact': 929, 'refused': 71}
+expand RC_iobj_extracted {'exact': 862, 'refused': 138}
+expand RC_modif_iobj {'exact': 721, 'refused': 268, 'wrong': 11}
+expand RC_modif_subj {'exact': 783, 'refused': 216, 'wrong': 1}
+expand all {'exact': 13794, 'refused': 3109, 'wrong': 97}
+expand center_embed_3 {'exact': 1000}
+expand center_embed_5-12 {'exact': 1000}
+expand paired [(('refused', 'exact'), 152), (('refused', 'wrong'), 4), (('wrong', 'refused'), 16)] case_only 85
+frames CP_3 {'exact': 632, 'refused': 367, 'wrong': 1}
+frames CP_5-12 {'exact': 593, 'refused': 407}
+frames PP_3 {'exact': 933, 'refused': 52, 'wrong': 15}
+frames PP_5-12 {'exact': 877, 'refused': 69, 'wrong': 54}
+frames PP_modif_iobj {'exact': 857, 'refused': 139, 'wrong': 4}
+frames PP_modif_subj {'exact': 785, 'refused': 209, 'wrong': 6}
+frames Q_dobj_ditransV {'exact': 1000}
+frames Q_iobj_ditransV {'exact': 1000}
+frames Q_long_mv {'exact': 426, 'refused': 574}
+frames Q_modified_NPs {'exact': 568, 'refused': 427, 'wrong': 5}
+frames Q_subj_active {'exact': 828, 'refused': 172}
+frames Q_subj_passive {'exact': 929, 'refused': 71}
+frames RC_iobj_extracted {'exact': 862, 'refused': 138}
+frames RC_modif_iobj {'exact': 817, 'refused': 179, 'wrong': 4}
+frames RC_modif_subj {'exact': 783, 'refused': 216, 'wrong': 1}
+frames all {'exact': 13890, 'refused': 3020, 'wrong': 90}
+frames center_embed_3 {'exact': 1000}
+frames center_embed_5-12 {'exact': 1000}
+frames paired [(('refused', 'exact'), 233), (('refused', 'wrong'), 4), (('wrong', 'exact'), 15), (('wrong', 'refused'), 8), (('wrong', 'wrong'), 1)] case_only 85
