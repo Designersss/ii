@@ -125,3 +125,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-09.2
 [Исходник, отчёт, логи](../experiments/R09-2/README.md). C++20, seed 1737079818 после заморозки, 6000 синтетических документов x3, exact 1500/3000/6000, 0 wrong, 22 ручных контроля PASS, UBSan PASS. Mode 2 p50/p95/p99 2930/5180/6220 ns, RSS процесса 5584 KiB. VPS standalone, bounded conjunction, unique antecedent or refusal, не общий parser. Внешние COGS/SLOG и интеграция NOT RUN. Далее R09.3.
+
+## R-09.3
+[Исходник, отчёт, логи](../experiments/R09-3/README.md). C++20 VPS, seed 2356138059, 100 synthetic worlds, 6000 questions, exact 6000 vs direct 5950, 2054 verified proofs, 37 inferred without direct, 16 controls and UBSan PASS. Full p50/p95/p99 2470/4231/5900 ns, RSS процесса 4336 KiB. Ручной grounding четырёх атомов, два фиксированных правила, шаблонный ответ, no ingest. Независимые языковые бенчмарки и широкая интеграция NOT RUN. Далее R09.4.
