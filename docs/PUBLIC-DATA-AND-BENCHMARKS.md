@@ -83,3 +83,6 @@ COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориент
 
 ## COGS-pilot: первая обучаемая оценка
 [Отчёт](../experiments/COGS-pilot/README.md), [COGS](https://aclanthology.org/2020.emnlp-main.731/) pinned 165a7b669eade971fa47bf568a2e51925360fed8. Generated English; fit train only, raw sentences to predictor, labels to separate scorer. Strict string LF exact dev/test/gen 86.63/86.77/42.66%, full denominators incl refusals, 21 category breakdown in log. Original OpenNMT scorer/models and semantic equivalence, stronger parser/LLM comparisons NOT RUN. Gen now exposed, do not claim independent untouched evaluation on repeated runs. ReCOGS and other external evaluations remain open.
+
+## COGS-composition: повторная сравнительная оценка
+[Отчёт](../experiments/COGS-composition/README.md). Same pinned COGS generated English, train-only fit and separate unchanged strict LF scorer. Primitive-only gen 62.91%, composition 73.25% (15383/21000), dev/test 88.47/88.63%; structural 1724/3000. Public dev/test/gen known from prior report; not untouched independent evaluation. [AM parser](https://aclanthology.org/2022.starsem-1.4/), [SLOG](https://aclanthology.org/2023.emnlp-main.194/), [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) research references only; no reproduced external parser scores or LLM comparisons. Need independent tests and integration.
