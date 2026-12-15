@@ -20,3 +20,6 @@ ask PROPERTY SUBJECT OBJECT SCOPE VALID ASOF BUDGET, or calc A OP B BUDGET. Snap
 
 ## Decision
 V2-03 first integration PASS, learned routing remains open. Next implement bounded candidate representation and learning/calibration of method selection on separate development tasks, compare with fixed/heuristic policies on distinct evaluation distributions; do not train on regression gold. Then connect learned semantic representation without importing external pretrained LLM as core; external models remain optional comparison baselines only per current owner direction. Mass education NO-GO. Strong B and full II comparison deferred, NOT RUN.
+
+## Later compatible routing extension
+At V2-03 Rust integration, optional scalar router callback added; original C++ modes unchanged. Current frozen.txt pins updated source; prior results.txt is historical and exact original source/log can be reproduced at commit 63db5eb8b92e0a693ae64912811a104128ffa7a1. New regression-routing.txt confirms 1143/1143, 18 controls, UBSan PASS. [Rust routing report](../routing/README.md). Default remains degree heuristic.

@@ -44,8 +44,8 @@ Reuse R04 entities/events, R07 temporal evidence, R10 persistence, previous exac
 |---|---|
 | V2-01 | Architecture decision, contracts, frozen evaluation protocol (this document) |
 | V2-02 | CPU A/B pilot partial; stronger full benchmark deferred until own prototype is ready |
-| V2-03 | First native loop PASS; learned routing and stronger evaluation pending |
-| V2-04 | Learned semantic adapter and calibrated grounding |
+| V2-03 | Native loop and first learned Rust routing integrated; heuristic retained, stronger evaluation pending |
+| V2-04 | Own trainable semantic representation and calibrated grounding — next |
 | V2-05 | Controlled acquisition/reuse/revision of skills; compare retention and transfer |
 | V2-06 | Learned world-model hypothesis and prediction; test new environments |
 | V2-07 | Independent end-to-end comparisons with A/B/C, ablations and external systems when authorized |
@@ -55,3 +55,5 @@ Reuse R04 entities/events, R07 temporal evidence, R10 persistence, previous exac
 See [evaluation protocol](V2-EVALUATION.md) and [baseline pilot](../prototype/v2/baseline/README.md). Mass education and public release NO-GO. Architecture is a falsifiable hypothesis; owner-approved target is not a measured result.
 
 V2-03 first native cycle: [report](../prototype/v2/core/README.md), #72. C++20 shared task/budget and verification, direct retrieval, forward/backward graph inference, bounded arithmetic; no pretrained LLM/Python runtime. 1143/1143 regression statuses/values, 18 controls and UBSan PASS. Fixed/adaptive logical units 6244/5687 (-8.92%); variable batch timing, no robust speed claim. 136832 B binary, 39016 B snapshot, 4336 KiB native smoke RSS. Static degree heuristic, not learned; next learned routing and independent evaluation. V2-02 strong B deferred until own prototype comparison, not completed. Mass NO-GO.
+
+V2-03 learned routing: [report](../prototype/v2/routing/README.md), #72. Rust 1.100.1 optional native C ABI with C++20 shared solver; 4603 training traces, 4800 held-out synthetic graph queries (960 unseen family), 44 cells/885 B model. All full-budget statuses match; tight degree/learned 3658/3648 of 4800, full logical units 236812/236916, no learned advantage. Real projection CLI 841/841, original core 1143/1143, Rust 2 tests, C++ UBSan PASS. Hybrid unstripped binary 5494672 B, smoke RSS 4764 KiB vs standalone 4300 KiB. Retain simple default, hybrid optional; V2-04 own learned semantic representation next. Strong B and full independent evaluation open, mass NO-GO.

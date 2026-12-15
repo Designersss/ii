@@ -1,0 +1,77 @@
+policy.rs: OK
+train.rs: OK
+runtime.hpp: OK
+main.cpp: OK
+sample.cpp: OK
+real.py: OK
+build.sh: OK
+run.sh: OK
+policy.tsv: OK
+../core/core.cpp: OK
+../../../experiments/R10-3/acquisition.cpp: OK
+../../../experiments/R10-4/retention.cpp: OK
+../../../experiments/R07-1/evidence.cpp: OK
+../../../experiments/R06-6d/projection.tsv: OK
+rustc 1.100.1 (20ddd0171 2026-11-25)
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+
+running 2 tests
+test tests::reject_bad ... ok
+test tests::learns_and_roundtrips ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+controls=18 PASS
+training_queries=4800 direct_skipped=197 paired_traces=4603
+trace_rss_kib=4452 wall_s=0.05
+/tmp/tmp.u0k836x7Ww/traces.tsv: OK
+train_rss_kib=2340 wall_s=0.00
+test budget=1000000 method=forward cases=4800 correct=4800 supported=1466 unknown=3334 budget_refusals=0 units=486883 backward_completed=0 p50_p95_p99_ns=2920/21210/30441
+test budget=1000000 method=backward cases=4800 correct=4800 supported=1466 unknown=3334 budget_refusals=0 units=323811 backward_completed=4631 p50_p95_p99_ns=1669/22480/37371
+test budget=1000000 method=degree cases=4800 correct=4800 supported=1466 unknown=3334 budget_refusals=0 units=236812 backward_completed=2598 p50_p95_p99_ns=760/12580/23669
+test budget=1000000 method=learned cases=4800 correct=4800 supported=1466 unknown=3334 budget_refusals=0 units=236916 backward_completed=3091 p50_p95_p99_ns=840/13311/25570
+test budget=64 method=forward cases=4800 correct=2345 supported=498 unknown=1847 budget_refusals=2455 units=205695 backward_completed=0 p50_p95_p99_ns=5730/8840/14030
+test budget=64 method=backward cases=4800 correct=3255 supported=592 unknown=2663 budget_refusals=1545 units=157611 backward_completed=3086 p50_p95_p99_ns=1532/8980/16500
+test budget=64 method=degree cases=4800 correct=3658 supported=646 unknown=3012 budget_refusals=1142 units=128071 backward_completed=2098 p50_p95_p99_ns=710/7150/10331
+test budget=64 method=learned cases=4800 correct=3648 supported=643 unknown=3005 budget_refusals=1152 units=129164 backward_completed=2324 p50_p95_p99_ns=790/7260/10300
+unseen_family budget=1000000 method=forward cases=960 correct=960 supported=153 unknown=807 budget_refusals=0 units=58186 backward_completed=0 p50_p95_p99_ns=1780/9260/14290
+unseen_family budget=1000000 method=backward cases=960 correct=960 supported=153 unknown=807 budget_refusals=0 units=35048 backward_completed=930 p50_p95_p99_ns=1020/9300/15841
+unseen_family budget=1000000 method=degree cases=960 correct=960 supported=153 unknown=807 budget_refusals=0 units=24686 backward_completed=527 p50_p95_p99_ns=590/5390/10300
+unseen_family budget=1000000 method=learned cases=960 correct=960 supported=153 unknown=807 budget_refusals=0 units=25346 backward_completed=615 p50_p95_p99_ns=660/5680/10131
+unseen_family budget=64 method=forward cases=960 correct=585 supported=83 unknown=502 budget_refusals=375 units=35278 backward_completed=0 p50_p95_p99_ns=1571/8030/10280
+unseen_family budget=64 method=backward cases=960 correct=770 supported=97 unknown=673 budget_refusals=190 units=25444 backward_completed=740 p50_p95_p99_ns=960/7590/10960
+unseen_family budget=64 method=degree cases=960 correct=831 supported=98 unknown=733 budget_refusals=129 units=19269 backward_completed=470 p50_p95_p99_ns=560/6880/9340
+unseen_family budget=64 method=learned cases=960 correct=831 supported=98 unknown=733 budget_refusals=129 units=19634 backward_completed=525 p50_p95_p99_ns=590/6940/9670
+eval_rss_kib=5384 wall_s=0.23
+real fixed cases 841 units 5642 counts [(('supported', 'direct'), 688), (('supported', 'forward'), 52), (('unknown', 'forward'), 100)]
+real adaptive cases 841 units 5085 counts [(('supported', 'direct'), 688), (('supported', 'forward'), 52), (('unknown', 'backward'), 100)]
+real learned cases 841 units 5085 counts [(('supported', 'direct'), 688), (('supported', 'forward'), 52), (('unknown', 'backward'), 100)]
+supported	arithmetic	2	32768
+hybrid_smoke_rss_kib=4764 wall_s=0.00
+policy invalid
+invalid policy rejected PASS
+5494672 /tmp/tmp.u0k836x7Ww/opt/main
+  39016 /tmp/tmp.u0k836x7Ww/snapshot
+    885 /tmp/tmp.u0k836x7Ww/policy.tsv
+5534573 total
+controls=18 PASS
+test budget=1000000 method=forward cases=4800 correct=4800 supported=1466 unknown=3334 budget_refusals=0 units=486883 backward_completed=0 p50_p95_p99_ns=7051/41092/55151
+test budget=1000000 method=backward cases=4800 correct=4800 supported=1466 unknown=3334 budget_refusals=0 units=323811 backward_completed=4631 p50_p95_p99_ns=3660/42591/65721
+test budget=1000000 method=degree cases=4800 correct=4800 supported=1466 unknown=3334 budget_refusals=0 units=236812 backward_completed=2598 p50_p95_p99_ns=1680/27590/48211
+test budget=1000000 method=learned cases=4800 correct=4800 supported=1466 unknown=3334 budget_refusals=0 units=236916 backward_completed=3091 p50_p95_p99_ns=1790/27671/50561
+test budget=64 method=forward cases=4800 correct=2345 supported=498 unknown=1847 budget_refusals=2455 units=205695 backward_completed=0 p50_p95_p99_ns=8960/13100/20521
+test budget=64 method=backward cases=4800 correct=3255 supported=592 unknown=2663 budget_refusals=1545 units=157611 backward_completed=3086 p50_p95_p99_ns=3561/14000/21160
+test budget=64 method=degree cases=4800 correct=3658 supported=646 unknown=3012 budget_refusals=1142 units=128071 backward_completed=2098 p50_p95_p99_ns=1640/11861/18120
+test budget=64 method=learned cases=4800 correct=3648 supported=643 unknown=3005 budget_refusals=1152 units=129164 backward_completed=2324 p50_p95_p99_ns=1720/11920/15890
+unseen_family budget=1000000 method=forward cases=960 correct=960 supported=153 unknown=807 budget_refusals=0 units=58186 backward_completed=0 p50_p95_p99_ns=4160/19740/28180
+unseen_family budget=1000000 method=backward cases=960 correct=960 supported=153 unknown=807 budget_refusals=0 units=35048 backward_completed=930 p50_p95_p99_ns=2220/18520/27021
+unseen_family budget=1000000 method=degree cases=960 correct=960 supported=153 unknown=807 budget_refusals=0 units=24686 backward_completed=527 p50_p95_p99_ns=1260/13060/22100
+unseen_family budget=1000000 method=learned cases=960 correct=960 supported=153 unknown=807 budget_refusals=0 units=25346 backward_completed=615 p50_p95_p99_ns=1330/13241/22690
+unseen_family budget=64 method=forward cases=960 correct=585 supported=83 unknown=502 budget_refusals=375 units=35278 backward_completed=0 p50_p95_p99_ns=4040/10811/14692
+unseen_family budget=64 method=backward cases=960 correct=770 supported=97 unknown=673 budget_refusals=190 units=25444 backward_completed=740 p50_p95_p99_ns=2180/12550/19520
+unseen_family budget=64 method=degree cases=960 correct=831 supported=98 unknown=733 budget_refusals=129 units=19269 backward_completed=470 p50_p95_p99_ns=1230/11220/13971
+unseen_family budget=64 method=learned cases=960 correct=831 supported=98 unknown=733 budget_refusals=129 units=19634 backward_completed=525 p50_p95_p99_ns=1300/11520/15140
+real fixed cases 841 units 5642 counts [(('supported', 'direct'), 688), (('supported', 'forward'), 52), (('unknown', 'forward'), 100)]
+real adaptive cases 841 units 5085 counts [(('supported', 'direct'), 688), (('supported', 'forward'), 52), (('unknown', 'backward'), 100)]
+real learned cases 841 units 5085 counts [(('supported', 'direct'), 688), (('supported', 'forward'), 52), (('unknown', 'backward'), 100)]
+C++ UBSan PASS (Rust library not UBSan-instrumented)
