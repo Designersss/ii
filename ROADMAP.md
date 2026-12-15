@@ -10,7 +10,7 @@
 | V2-01 Архитектура | Согласована и зафиксирована |
 | V2-02 Сильные эталоны | CPU A/B пилот; сильный эталон отложен до сравнения |
 | V2-03 Адаптивное ядро | Нативный цикл и первый обучаемый маршрутизатор PASS; выигрыша над эвристикой нет |
-| V2-04 Обучаемый смысл | Контекстная модель/ранжирование: слабый прирост; качество и покрытие блокируют сравнение |
+| V2-04 Обучаемый смысл | Граф величин и операндов: диагноз неоднозначности; независимое преимущество не подтверждено, нужен общий смысловой слой |
 | V2-05 Приобретение навыков | Первый ограниченный синтез, проверка, версия и откат PASS |
 | V2-06 Модель мира | Первые приобретённые переходы и планирование 120/120 synthetic PASS |
 | V2-07 Независимая оценка | Сравнение моделей отложено, raw coverage gate не пройден |
@@ -217,3 +217,5 @@ V2-04–06 integrated pilot: [report](prototype/v2/integrated/README.md), #72. N
 V2-04 executable-program pilot: [report](prototype/v2/programs/README.md), #72. 9574 native train examples from GSM8K/MathQA, dev 73/1442 best unfiltered; gate failed. Raw research candidates GSM8K 48/1319 and SVAMP 31/1000, 2090 wrong and 150 refusals; zero promoted. All model digests reproduced, 2319 integrated parity, 18+5 controls, integrated UBSan smoke PASS. Contextual semantic learning remains blocker; other-model comparison NOT RUN, mass NO-GO.
 
 V2-04 contextual program research: [report](prototype/v2/contextual/README.md), #72. Own 397473-param contextual tree model trained on 9608 examples, 8 CPU epochs. Dev 28/1442 vs prior lexical 73; hybrid .25 79/1442, oracle top32 289/1442. New MathQA test hash sample 512, 313 numeric scoreable: lexical/context/hybrid 113/82/115, oracle 131; not official MC metric. 8771 independent RPN replays, controls PASS; gate failed, no promotion or native port, no external-model comparison. Lab smoke RSS 352976 KiB. Next improve quantity/event/goal grounding and candidate coverage; mass NO-GO.
+
+V2-04 quantity graph/inventory: [report](prototype/v2/quantities/README.md), #72. 9608 train programs, 33206 quantity/48790 pair supervision; graph top128 oracle 578/1442, 52 exact; lexical+graph 88/1442 vs 73 baseline. Inventory + lexical+graph 91/1442; two fresh disjoint MathQA-dev samples, numeric scoreable 291 and 324: baseline vs graph rerank 101/102, baseline vs enriched 111/108. Gold pair signature ambiguous in 508/570 covered cases. 27778 independent RPN replay entries, 6 controls, both model files retrained byte-identical. Gate FAIL, no promotion or native port, no other-model comparison. Move to explicitly supervised cross-domain semantic grounding rather than further tuning reused math dev. Mass NO-GO.

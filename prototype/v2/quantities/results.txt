@@ -1,0 +1,97 @@
+=== train.log ===
+accepted 9608 supervised 33206 48790
+fit 3 epoch 1 rows 33206 loss 0.83962 accuracy 0.6769
+fit 3 epoch 2 rows 33206 loss 0.7963 accuracy 0.67912
+fit 3 epoch 3 rows 33206 loss 0.7763 accuracy 0.68045
+fit 3 epoch 4 rows 33206 loss 0.7616 accuracy 0.68358
+fit 8 epoch 1 rows 48790 loss 1.83489 accuracy 0.33115
+fit 8 epoch 2 rows 48790 loss 1.70317 accuracy 0.37704
+fit 8 epoch 3 rows 48790 loss 1.62929 accuracy 0.41634
+fit 8 epoch 4 rows 48790 loss 1.57504 accuracy 0.44278
+bank 2 1009 observed 1007
+bank 3 1494 observed 1379
+bank 4 1738 observed 983
+bank 5 2483 observed 522
+bank 6 343 observed 228
+bank 7 274 observed 112
+bank 8 283 observed 60
+=== dev.log ===
+native baseline wall 0.611
+structured batch wall 11.744
+scored rows 1442 baseline 73 baseline candidates 1262
+weight 0.0 candidates 1253 exact 28 wrong 1225 oracle32 251 oracle128 516
+weight 0.25 candidates 1253 exact 52 wrong 1201 oracle32 335 oracle128 578
+weight 0.5 candidates 1253 exact 41 wrong 1212 oracle32 324 oracle128 583
+weight 1.0 candidates 1253 exact 30 wrong 1223 oracle32 305 oracle128 566
+selection 0.25 gate None
+=== portfolio-dev.log ===
+native baseline+enumeration wall_s 1.334
+rerank wall_s 3.49
+scored 1442 baseline 73 lexical oracle 289
+weight 0.0 candidate 1253 exact 72 wrong 1181
+weight 0.1 candidate 1253 exact 72 wrong 1181
+weight 0.25 candidate 1253 exact 74 wrong 1179
+weight 0.5 candidate 1253 exact 76 wrong 1177
+weight 1.0 candidate 1253 exact 82 wrong 1171
+weight 2.0 candidate 1253 exact 88 wrong 1165
+selected {'weight': 2.0, 'gate': None}
+=== heldout.log ===
+MathQA dev size 4475 sample 512 scoreable 291 overlap 0
+native baseline wall 0.238
+structured batch wall 1.219
+scored rows 291 baseline 101 baseline candidates 263
+weight 0.25 candidates 263 exact 14 wrong 249 oracle32 77 oracle128 129
+=== portfolio-heldout.log ===
+MathQA dev size 4475 sample 512 numeric 291 exact overlap 0
+native baseline+enumeration wall_s 0.496
+rerank wall_s 0.816
+scored 291 baseline 101 lexical oracle 132
+weight 2.0 candidate 263 exact 102 wrong 161
+=== diagnose.log ===
+gold-assisted diagnosis (not deployable) {'extracted': 692, 'usable': 692, 'rel_correct': 1588, 'rel_total': 2186, 'pair_correct': 817, 'pair_total': 2758, 'pair_nonzero_correct': 510, 'pair_nonzero_total': 2297, 'signature_covered': 570, 'gold_signature_executable': 570, 'gold_signature_has_answer': 323, 'gold_signature_unique_value': 62, 'gold_signature_prior_top_correct': 153, 'gold_signature_multiple_values': 508, 'exact_program_covered': 257}
+candidate counts per covered signature p50/p95/max [14.0, 112.0] 112
+pair confusion [(0, 0, 307), (0, 1, 72), (0, 2, 23), (0, 3, 3), (0, 6, 1), (0, 7, 55), (1, 0, 342), (1, 1, 261), (1, 2, 7), (1, 3, 2), (1, 7, 85), (2, 0, 212), (2, 1, 63), (2, 2, 108), (2, 3, 2), (2, 6, 1), (2, 7, 80), (3, 0, 145), (3, 1, 72), (3, 2, 24), (3, 3, 29), (3, 7, 89), (4, 0, 81), (4, 1, 37), (4, 2, 8), (4, 3, 1), (4, 6, 2), (4, 7, 25), (5, 0, 71), (5, 1, 14), (5, 2, 15), (5, 3, 1), (5, 7, 35), (6, 0, 44), (6, 1, 7), (6, 2, 18), (6, 6, 4), (6, 7, 18), (7, 0, 175), (7, 1, 61), (7, 2, 40), (7, 3, 9), (7, 6, 1), (7, 7, 108)]
+=== inventory-train.log ===
+inventory train 9608
+inventory epoch 1 loss 0.346882
+inventory epoch 2 loss 0.224956
+inventory epoch 3 loss 0.205072
+inventory epoch 4 loss 0.195497
+inventory epoch 5 loss 0.18927
+fit 7 epoch 1 rows 9608 loss 1.837 accuracy 0.26322
+fit 7 epoch 2 rows 9608 loss 1.7585 accuracy 0.28497
+fit 7 epoch 3 rows 9608 loss 1.72278 accuracy 0.30891
+fit 7 epoch 4 rows 9608 loss 1.6937 accuracy 0.34232
+=== enriched-dev.log ===
+native baseline+enumeration wall_s 1.43
+enriched batch wall_s 14.829
+scored 1442 baseline 73
+graph weight 0.0 candidate 1253 exact 52 wrong 1201 oracle128 578
+graph weight 0.25 candidate 1253 exact 53 wrong 1200 oracle128 593
+graph weight 0.5 candidate 1253 exact 53 wrong 1200 oracle128 602
+graph weight 1.0 candidate 1253 exact 53 wrong 1200 oracle128 614
+graph weight 2.0 candidate 1253 exact 43 wrong 1210 oracle128 614
+lexical weight 0.0 candidate 1253 exact 88 wrong 1165 oracle128 0
+lexical weight 0.25 candidate 1253 exact 90 wrong 1163 oracle128 0
+lexical weight 0.5 candidate 1253 exact 91 wrong 1162 oracle128 0
+lexical weight 1.0 candidate 1253 exact 89 wrong 1164 oracle128 0
+lexical weight 2.0 candidate 1253 exact 91 wrong 1162 oracle128 0
+selected {'lexical_weight': 0.5, 'graph_weight': 0.25, 'lexical_gate': None}
+=== enriched-heldout.log ===
+fresh disjoint MathQA-dev sample 512 numeric 324 exact overlap 0
+native baseline+enumeration wall_s 0.504
+enriched batch wall_s 2.742
+scored 324 baseline 111
+graph weight 0.0 candidate 293 exact 11 wrong 282 oracle128 130
+graph weight 0.25 candidate 293 exact 9 wrong 284 oracle128 134
+lexical weight 0.0 candidate 293 exact 107 wrong 186 oracle128 0
+lexical weight 0.5 candidate 293 exact 108 wrong 185 oracle128 0
+=== verification ===
+5 signature controls PASS; independent RPN replay 13432; inventory target control PASS; independent enriched replay 14346
+Graph model 604215 B; inventory model 1049092 B; both independently retrained byte-identical
+graph_train_rss_kib=259432 wall_s=16.82; inventory_train_rss_kib=109104 wall_s=10.50
+structured_research_rss_kib=35784 wall_s=0.14; one-question graph-only Python+NumPy smoke, not whole native II
+Transient VPS timeout before enriched.py write, recovered and completed both dev and heldout
+Full independent evaluation rerun NOT RUN; model hashes reproduced
+e586ee2347296a15499d3f70775a716ac5427ec8df4816108b0973aea09d9626  graph.npz
+8bbd76ee52970974bb8834b1842d8a40bb0cf485512bfffcdeb41729614937b1  inventory.npz
