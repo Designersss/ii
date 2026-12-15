@@ -1,0 +1,1 @@
+{"counts": {"aligned_sent": 1834, "edges": 7198, "frames": 4548, "gold_join": 1357, "join_tp": 426, "joins": 780, "joint_sense_tp": 355, "pred_join": 686, "sentences": 2058, "witness_checks": 15956}, "native_sha256": "11da5d5c6216dbb96b26054d6f9a15f5ffec20990472f873986ea5ba60a82ee4"}
