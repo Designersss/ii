@@ -1,0 +1,8 @@
+train rows=960 known=960 unknown=0 pairs=40
+dev rows=336 known=312 unknown=24 pairs=13
+test rows=336 known=312 unknown=24 pairs=13
+train rows=960 known=960 unknown=0 pairs=40
+dev rows=336 known=312 unknown=24 pairs=13
+test rows=336 known=312 unknown=24 pairs=13
+deterministic=PASS split_isolation=PASS scorer_controls=7 PASS
+learner=NOT_RUN

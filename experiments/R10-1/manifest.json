@@ -1,0 +1,10 @@
+{
+  "seed": 818616932,
+  "sha256": {
+    "dev-gold.jsonl": "601446654bd52a7e3d61913774866d98de9b6de979b60caabd7d357119dc2a29",
+    "dev-inputs.jsonl": "2da587c1465fac6484f01c16610844287f0ff1a531d2d98292d3c34f32320198",
+    "test-gold.jsonl": "e32aca1c029f4984b8eee7a1783ce48f05e70d01ed46e196d37eed37102b8101",
+    "test-inputs.jsonl": "acaf255e0c0d9c5c54c1fc05144f9680743e40f3fe1197d2531eac76df62e2ed",
+    "train.jsonl": "26b0e25d262355cd88389c46effbef488dee878bc0621b68bf5b1b6532f1b359"
+  }
+}
