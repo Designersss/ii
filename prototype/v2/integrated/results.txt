@@ -1,0 +1,74 @@
+learn.py: OK
+integrated.cpp: OK
+build.sh: OK
+evaluate.py: OK
+world_check.py: OK
+external.py: OK
+controls.py: OK
+run.sh: OK
+models/labels.tsv: OK
+models/semantic.tsv: OK
+models/skills-revised.tsv: OK
+models/skills.tsv: OK
+models/world.tsv: OK
+../core/core.cpp: OK
+../../../experiments/R10-3/acquisition.cpp: OK
+../../../experiments/R10-4/retention.cpp: OK
+../../../experiments/R07-1/evidence.cpp: OK
+../../../experiments/R06-6d/projection.tsv: OK
+../../v0.1/language/labels.json: OK
+skill skill_quote candidates 344 program 2 a b * + validation 5
+skill skill_square candidates 2605 program a b - a b - * validation 5
+skill skill_double candidates 344 program 2 a b + * validation 5
+underdetermined skill rejected on validation
+skill revision validated 3 a b * +
+fresh synthetic Counter({'fact_direct': 99, 'numeric': 64, 'world': 64, 'skill': 48, 'ood': 10, 'fact_derived': 1})
+semantic demonstrations 74 feature_count 295 labels 408 world observations 128 test Counter({'world': 96, 'numeric': 95, 'skill': 72, 'fact_direct': 64, 'fact_derived': 32, 'ood': 10})
+lab_train_rss_kib=15576 wall_s=0.10
+controls=18 PASS
+additional input/model controls=9 PASS
+regression_wrapper_rss_kib=15172 wall_s=0.09
+fact_derived {'all': 32, 'correct': 25, 'refused': 7}
+fact_direct {'all': 64, 'correct': 60, 'refused': 4}
+numeric {'all': 95, 'correct': 83, 'refused': 12}
+ood {'all': 10, 'correct': 10}
+skill {'all': 72, 'correct': 72}
+world {'all': 96, 'correct': 96}
+total {'all': 369, 'correct': 346, 'refused': 23} batch_wall_ms 21.136002
+error_count 23
+skill revision, unrelated retention, rollback PASS
+fresh_wrapper_rss_kib=15028 wall_s=0.06
+fact_derived {'all': 1, 'correct': 1}
+fact_direct {'all': 99, 'correct': 97, 'refused': 2}
+numeric {'all': 64, 'refused': 16, 'correct': 48}
+ood {'all': 10, 'correct': 10}
+skill {'all': 48, 'correct': 48}
+world {'all': 64, 'correct': 64}
+total {'all': 286, 'refused': 18, 'correct': 268} batch_wall_ms 16.229669
+error_count 18
+world plans 10000 {'no_path': 55, 'planned': 65}
+world plans 32 {'budget': 97, 'no_path': 23}
+conflicting learned transition abstention PASS
+SVAMP raw_all 1000 {'refused': 1000} wall_ms 15.508085
+GSM8K-test raw_all 1319 {'refused': 1319} wall_ms 16.447314
+supported	add	384	0.54401	0.26963	inverse-check
+supported	ask31:148970:3397572	supported	0.70874	0.18928	direct;31:148970:3397572@4@wikidatatools@7d61c432ab14f78faad67be10ec2df175c2476f4/examples/example_subsets/bridges.tsv
+supported	skill_double	10	0.58274	0.23911	skill-version=1,validation=5
+predicted	world_east_free	13,14	0.58052	0.11666	observations=16/16
+native_smoke_rss_kib=5120 wall_s=0.00
+235320 /tmp/tmp.Cynb3r6kLq/ii
+ 39016 /tmp/tmp.Cynb3r6kLq/snapshot
+  9840 /tmp/tmp.Cynb3r6kLq/models/labels.tsv
+ 41735 /tmp/tmp.Cynb3r6kLq/models/semantic.tsv
+   101 /tmp/tmp.Cynb3r6kLq/models/skills-revised.tsv
+   101 /tmp/tmp.Cynb3r6kLq/models/skills.tsv
+   153 /tmp/tmp.Cynb3r6kLq/models/world.tsv
+326266 total
+189952e6358e5aad9d63bfd1d9148a0eb4aa386b721c09b3ed4a58a8e6ec2580  /tmp/tmp.Cynb3r6kLq/regression-raw.jsonl
+f932fd42e5a3f1a68b499cc5c655934ef9f17dcf68b6751f4733034db48f2ebe  /tmp/tmp.Cynb3r6kLq/fresh-raw.jsonl
+controls=18 PASS
+additional input/model controls=9 PASS
+world plans 10000 {'no_path': 55, 'planned': 65}
+world plans 32 {'budget': 97, 'no_path': 23}
+conflicting learned transition abstention PASS
+UBSan PASS, optimized/sanitized raw classifications match

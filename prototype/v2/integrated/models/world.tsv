@@ -1,0 +1,9 @@
+II-WORLD-1
+east	0	1	0	16	16
+east	1	0	0	16	16
+north	0	0	1	16	16
+north	1	0	0	16	16
+south	0	0	-1	16	16
+south	1	0	0	16	16
+west	0	-1	0	16	16
+west	1	0	0	16	16

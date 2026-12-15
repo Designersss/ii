@@ -10,10 +10,10 @@
 | V2-01 Архитектура | Согласована и зафиксирована |
 | V2-02 Сильные эталоны | CPU A/B пилот; сильный эталон отложен до сравнения |
 | V2-03 Адаптивное ядро | Нативный цикл и первый обучаемый маршрутизатор PASS; выигрыша над эвристикой нет |
-| V2-04 Обучаемый смысл | Следующий этап |
-| V2-05 Приобретение навыков | Запланировано |
-| V2-06 Модель мира | Запланировано |
-| V2-07 Независимая оценка | Запланировано |
+| V2-04 Обучаемый смысл | Первый нативный классификатор; независимый raw 0/2319 — блокер |
+| V2-05 Приобретение навыков | Первый ограниченный синтез, проверка, версия и откат PASS |
+| V2-06 Модель мира | Первые приобретённые переходы и планирование 120/120 synthetic PASS |
+| V2-07 Независимая оценка | Сравнение моделей отложено, raw coverage gate не пройден |
 | V2-08 Образование | NO-GO до ворот |
 | V2-09 Публичная среда | NO-GO до ворот |
 
@@ -211,3 +211,5 @@ P02 (first integration): [report](prototype/v0.1/language/README.md), ready spaC
 V2-03 first native cycle: [report](prototype/v2/core/README.md), #72. C++20 shared task/budget and verification, direct retrieval, forward/backward graph inference, bounded arithmetic; no pretrained LLM/Python runtime. 1143/1143 regression statuses/values, 18 controls and UBSan PASS. Fixed/adaptive logical units 6244/5687 (-8.92%); variable batch timing, no robust speed claim. 136832 B binary, 39016 B snapshot, 4336 KiB native smoke RSS. Static degree heuristic, not learned; next learned routing and independent evaluation. V2-02 strong B deferred until own prototype comparison, not completed. Mass NO-GO.
 
 V2-03 learned routing: [report](prototype/v2/routing/README.md), #72. Rust 1.100.1 optional native C ABI with C++20 shared solver; 4603 training traces, 4800 held-out synthetic graph queries (960 unseen family), 44 cells/885 B model. All full-budget statuses match; tight degree/learned 3658/3648 of 4800, full logical units 236812/236916, no learned advantage. Real projection CLI 841/841, original core 1143/1143, Rust 2 tests, C++ UBSan PASS. Hybrid unstripped binary 5494672 B, smoke RSS 4764 KiB vs standalone 4300 KiB. Retain simple default, hybrid optional; V2-04 own learned semantic representation next. Strong B and full independent evaluation open, mass NO-GO.
+
+V2-04–06 integrated pilot: [report](prototype/v2/integrated/README.md), #72. Native C++20 text-to-task classifier (74 demos, 295 features), three synthesized/versioned skills, learned world transitions (128 observations) and bounded planning. Final regression 346/369 (23 refusals), fresh generated 268/286 (18 refusals), no wrong there; 120/120 held-out synthetic map statuses/plans, 18+9 controls, UBSan PASS. Binary 235320 B, native smoke RSS 5120 KiB, model+dictionary 51930 B incl inactive revision. Entire raw SVAMP 0/1000 and GSM8K-test 0/1319, all refused. V2-04–06 first bounded integration only; raw natural-language gate failed, V2-07 other-model comparison NOT RUN. Next executable semantic learning from suitable real supervision, broader composition and independent coverage. Mass NO-GO.
