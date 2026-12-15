@@ -1,0 +1,36 @@
+retention.cpp: OK
+retain.py: OK
+run.sh: OK
+../R10-3/acquisition.cpp: OK
+../R07-1/evidence.cpp: OK
+../R06-6d/projection.tsv: OK
+../R10-1/curriculum.py: OK
+../R10-2/learner.py: OK
+new_queries=9216 witnesses=4224 states=5504/1024/2176/512
+write_ns=540330
+rss_kib=4456 exit=0
+read_ns=716493
+new_queries=9216 witnesses=4224 states=5504/1024/2176/512
+retained_real=688 full_state_equal=PASS corrupt_controls=5 PASS
+rss_kib=5236 exit=0
+new_queries=9216 witnesses=4224 states=5504/1024/2176/512
+write_ns=619511
+rss_kib=4908 exit=0
+read_ns=1141783
+new_queries=9216 witnesses=4224 states=5504/1024/2176/512
+retained_real=688 full_state_equal=PASS corrupt_controls=5 PASS
+rss_kib=5584 exit=0
+snapshot_bytes=43602 canonical_cmp=PASS
+train rows=960 known=960 unknown=0 pairs=40
+dev rows=336 known=312 unknown=24 pairs=13
+test rows=336 known=312 unknown=24 pairs=13
+fit_ns=4407443 state_bytes=421
+alias_lessons=12 old_bindings=17 new_bindings=29 extend_ns=156974 state_bytes=703 conflict_rejected=PASS
+reloaded_state_bytes=703
+label=old
+{"exact": 312, "known": 312, "refused": 0, "unknown": 24, "unknown_refused": 24, "unknown_wrong": 0, "wrong": 0}
+label=alias
+{"exact": 312, "known": 312, "refused": 0, "unknown": 24, "unknown_refused": 24, "unknown_wrong": 0, "wrong": 0}
+label=cold
+{"exact": 0, "known": 312, "refused": 312, "unknown": 24, "unknown_refused": 24, "unknown_wrong": 0, "wrong": 0}
+COGS_dev_raw_rows=3000 accepted=0 official_score=NOT_RUN

@@ -74,3 +74,6 @@ COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориент
 
 ## R10.3: структурированный импорт
 [R10.3](../experiments/R10-3/README.md) reuses the already pinned R06.6d projection (688 Wikidata-derived P31/P279, source commit 7d61c432ab14f78faad67be10ec2df175c2476f4). File-level provenance, unknown dump date, artificial time and conflict controls only. Exact import/roundtrip not a truth or natural-language benchmark. No new corpus, external benchmarks remain NOT RUN; mass NO-GO.
+
+## R10.4: удержание и внешний языковой gate
+[R10.4](../experiments/R10-4/README.md): reuse pinned R06.6d projection, synthetic revision only. COGS commit 165a7b669eade971fa47bf568a2e51925360fed8, data/dev.tsv blob a1b43fa194defad85fe8e3bbcfbae2f6d10e56ee, raw 3000 sentences, 0 accepted. No COGS training, gold conversion, official score, test/gen evaluation or LLM comparison. Not an accuracy benchmark; mass education NO-GO.

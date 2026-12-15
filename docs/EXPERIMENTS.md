@@ -140,3 +140,6 @@ ID, гипотеза, точный commit, исходники/команда, о
 
 ## R-10.3
 [Исходник, отчёт, логи](../experiments/R10-3/README.md). VPS C++20 GCC 15.2, reuse R07.1 evidence and R06.6d pinned 688 P31/P279; 4128 exact vs scan, 1376 witnesses, 144 synthetic temporal oracle, 9 invalid import unchanged state, 12 controls, UBSan PASS, projection export roundtrip exact. Import 526400 ns, p50/p95/p99 110/170/210 ns, RSS 4548 KiB. 15216 B export only, full snapshot NOT RUN, no new corpus or actual time/truth verification. R10.4 next.
+
+## R-10.4
+[Исходник, отчёт, логи](../experiments/R10-4/README.md). VPS C++20/Python, 688 retained triples, 64 synthetic additions, 816 evidence records, 7 sources, 9216 queries/4224 witnesses each before/after reload; 43602 B logical snapshot, canonical compare and 5 malformed controls PASS, UBSan PASS. Seed 3146950168, 12 alias lessons, old/alias 312/312 each, cold 0/312, unknown 24/24 refused, 703 B dictionary. COGS dev raw 0/3000 accepted, official score NOT RUN. Separate prototypes, no crash durability or integrated natural-language grounding. R10.5 gate assessment only.
