@@ -56,3 +56,6 @@ R07.1: сначала формальная модель свидетельств
 
 ## R09.1: семантический разбор
 [Attempto Controlled English](https://attempto.ifi.uzh.ch/), [COGS](https://aclanthology.org/2020.emnlp-main.731/), [SLOG](https://aclanthology.org/2023.emnlp-main.194/) — научные ориентиры. [Контролируемый пилот](../experiments/R09-1/README.md) выполнен на синтетической грамматике, внешние наборы NOT RUN. Exact-match и coverage на новых конструкциях, отдельная оценка языка и ответа в R09.2/4.
+
+## R09.2: композиция и контекст
+COGS/SLOG и [ReCOGS](https://aclanthology.org/2023.tacl-1.96/) — ориентиры для независимого теста структуры и семантики; [R09.2](../experiments/R09-2/README.md) выполнен на авторской синтетической грамматике. Внешние наборы NOT RUN; не выдавать 100% за benchmark.
