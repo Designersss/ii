@@ -1,0 +1,103 @@
+{
+  "selection": {
+    "balanced": true,
+    "alpha": 0.0,
+    "gate": null,
+    "fit_questions": 388,
+    "cal_questions": 193,
+    "step_examples": 3193,
+    "positive": 255,
+    "step_cal_examples": 1757,
+    "step_cal_positive": 166,
+    "step_cal_accuracy": 940,
+    "step_cal_tp": 114,
+    "step_cal_fp": 765,
+    "step_cal_auc": 0.6783715629330648,
+    "fit_checks": {
+      "executions": 2480,
+      "sources": 4932,
+      "steps": 3204,
+      "trace": "d1ccb98833ac050e4456b0994731fbe2997953e6aa75d6745b99d7b065a55854"
+    },
+    "cal_checks": {
+      "executions": 1376,
+      "sources": 2747,
+      "steps": 1757,
+      "trace": "5fb1661d044e475a0c2008340571a919de95378ffa2d4bfda9936e203428fed8"
+    },
+    "validation": {
+      "baseline": {
+        "n": 193,
+        "accepted": 172,
+        "correct": 67,
+        "wrong_or_unscored": 105,
+        "refused": 21,
+        "numeric": 0,
+        "numeric_accepted": 0,
+        "numeric_correct": 0,
+        "unscored_accepted": 0
+      },
+      "rerank": {
+        "n": 193,
+        "accepted": 172,
+        "correct": 67,
+        "wrong_or_unscored": 105,
+        "refused": 21,
+        "numeric": 0,
+        "numeric_accepted": 0,
+        "numeric_correct": 0,
+        "unscored_accepted": 0
+      }
+    },
+    "controls": 10,
+    "diagnostic": {
+      "candidate_questions": 172,
+      "oracle_correct": 106,
+      "first_correct": 67,
+      "first_unit_warning": 0,
+      "first_correct_unit_warning": 0,
+      "candidate_unit_warnings": 0
+    }
+  },
+  "external_checks": {
+    "executions": 2328,
+    "sources": 4667,
+    "steps": 2723,
+    "trace": "0e76798dc4df27f9bb23c41d465ee2793a1b637a74129876b5e3726fd7df7b63"
+  },
+  "external_uid_digest": "526d8dff319de8a0ac555b829f1cfd3b1494d0bab419f9dfc5238f2631503da8",
+  "external": {
+    "baseline": {
+      "n": 400,
+      "accepted": 291,
+      "correct": 24,
+      "wrong_or_unscored": 267,
+      "refused": 109,
+      "numeric": 173,
+      "numeric_accepted": 136,
+      "numeric_correct": 24,
+      "unscored_accepted": 155
+    },
+    "rerank": {
+      "n": 400,
+      "accepted": 291,
+      "correct": 24,
+      "wrong_or_unscored": 267,
+      "refused": 109,
+      "numeric": 173,
+      "numeric_accepted": 136,
+      "numeric_correct": 24,
+      "unscored_accepted": 155
+    }
+  },
+  "external_diagnostic": {
+    "candidate_questions": 291,
+    "oracle_correct": 58,
+    "first_correct": 24,
+    "first_unit_warning": 0,
+    "first_correct_unit_warning": 0,
+    "candidate_unit_warnings": 6
+  },
+  "external_gate": null,
+  "weight_sha256": "65e15ade7df9ec188c56c418e7d9259d9afd5ed4715432e51984700d4d46812d"
+}
