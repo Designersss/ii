@@ -1,0 +1,28 @@
+{
+  "full_replay": true,
+  "adapter_parity": 1800,
+  "input_controls": 4,
+  "paired": {
+    "pair_vs_majority": {
+      "gains": 88,
+      "losses": 76,
+      "exact_two_sided_p": 0.39043016796270574
+    },
+    "pair_vs_question": {
+      "gains": 72,
+      "losses": 55,
+      "exact_two_sided_p": 0.155400100083905
+    },
+    "transfer_vs_pair": {
+      "gains": 8,
+      "losses": 11,
+      "exact_two_sided_p": 0.6476058959960938
+    }
+  },
+  "resident_boolean_latency_ms": {
+    "n": 100,
+    "p50": 0.224064,
+    "p95": 0.296505,
+    "max": 0.337706
+  }
+}

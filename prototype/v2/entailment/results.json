@@ -1,0 +1,351 @@
+{
+  "nli": {
+    "nli-question": {
+      "n": 1200,
+      "correct": 688,
+      "confusion": [
+        [
+          227,
+          78,
+          99
+        ],
+        [
+          83,
+          234,
+          62
+        ],
+        [
+          94,
+          96,
+          227
+        ]
+      ]
+    },
+    "nli-pair": {
+      "n": 1200,
+      "correct": 811,
+      "confusion": [
+        [
+          278,
+          72,
+          54
+        ],
+        [
+          51,
+          249,
+          79
+        ],
+        [
+          49,
+          84,
+          284
+        ]
+      ]
+    }
+  },
+  "selection": {
+    "question": {
+      "cal": {
+        "n": 1193,
+        "accepted": 1193,
+        "correct": 758,
+        "wrong": 435,
+        "refused": 0
+      },
+      "gate": {
+        "threshold": 1.5,
+        "accepted": 112,
+        "correct": 84
+      },
+      "grid": [
+        {
+          "threshold": 0.0,
+          "accepted": 1193,
+          "correct": 758
+        },
+        {
+          "threshold": 0.25,
+          "accepted": 947,
+          "correct": 629
+        },
+        {
+          "threshold": 0.5,
+          "accepted": 716,
+          "correct": 496
+        },
+        {
+          "threshold": 0.75,
+          "accepted": 500,
+          "correct": 358
+        },
+        {
+          "threshold": 1.0,
+          "accepted": 312,
+          "correct": 229
+        },
+        {
+          "threshold": 1.5,
+          "accepted": 112,
+          "correct": 84
+        },
+        {
+          "threshold": 2.0,
+          "accepted": 38,
+          "correct": 29
+        },
+        {
+          "threshold": 2.5,
+          "accepted": 18,
+          "correct": 14
+        },
+        {
+          "threshold": 3.0,
+          "accepted": 3,
+          "correct": 3
+        },
+        {
+          "threshold": 4.0,
+          "accepted": 0,
+          "correct": 0
+        }
+      ]
+    },
+    "pair": {
+      "cal": {
+        "n": 1193,
+        "accepted": 1193,
+        "correct": 796,
+        "wrong": 397,
+        "refused": 0
+      },
+      "gate": {
+        "threshold": 0.75,
+        "accepted": 589,
+        "correct": 444
+      },
+      "grid": [
+        {
+          "threshold": 0.0,
+          "accepted": 1193,
+          "correct": 796
+        },
+        {
+          "threshold": 0.25,
+          "accepted": 991,
+          "correct": 687
+        },
+        {
+          "threshold": 0.5,
+          "accepted": 786,
+          "correct": 565
+        },
+        {
+          "threshold": 0.75,
+          "accepted": 589,
+          "correct": 444
+        },
+        {
+          "threshold": 1.0,
+          "accepted": 437,
+          "correct": 340
+        },
+        {
+          "threshold": 1.5,
+          "accepted": 178,
+          "correct": 145
+        },
+        {
+          "threshold": 2.0,
+          "accepted": 62,
+          "correct": 50
+        },
+        {
+          "threshold": 2.5,
+          "accepted": 14,
+          "correct": 11
+        },
+        {
+          "threshold": 3.0,
+          "accepted": 5,
+          "correct": 5
+        },
+        {
+          "threshold": 4.0,
+          "accepted": 0,
+          "correct": 0
+        }
+      ]
+    },
+    "transfer": {
+      "cal": {
+        "n": 1193,
+        "accepted": 1193,
+        "correct": 793,
+        "wrong": 400,
+        "refused": 0
+      },
+      "gate": {
+        "threshold": 0.75,
+        "accepted": 586,
+        "correct": 446
+      },
+      "grid": [
+        {
+          "threshold": 0.0,
+          "accepted": 1193,
+          "correct": 793
+        },
+        {
+          "threshold": 0.25,
+          "accepted": 994,
+          "correct": 691
+        },
+        {
+          "threshold": 0.5,
+          "accepted": 763,
+          "correct": 550
+        },
+        {
+          "threshold": 0.75,
+          "accepted": 586,
+          "correct": 446
+        },
+        {
+          "threshold": 1.0,
+          "accepted": 412,
+          "correct": 321
+        },
+        {
+          "threshold": 1.5,
+          "accepted": 165,
+          "correct": 137
+        },
+        {
+          "threshold": 2.0,
+          "accepted": 55,
+          "correct": 46
+        },
+        {
+          "threshold": 2.5,
+          "accepted": 13,
+          "correct": 10
+        },
+        {
+          "threshold": 3.0,
+          "accepted": 5,
+          "correct": 5
+        },
+        {
+          "threshold": 4.0,
+          "accepted": 0,
+          "correct": 0
+        }
+      ]
+    }
+  },
+  "holdout": {
+    "question": {
+      "all": {
+        "n": 600,
+        "accepted": 600,
+        "correct": 364,
+        "wrong": 236,
+        "refused": 0
+      },
+      "gate": {
+        "n": 600,
+        "accepted": 54,
+        "correct": 39,
+        "wrong": 15,
+        "refused": 546
+      },
+      "shuffled_passage": {
+        "n": 600,
+        "accepted": 600,
+        "correct": 364,
+        "wrong": 236,
+        "refused": 0
+      },
+      "changed_prediction": 0,
+      "record_digest": "f2ccb931c014518d1999ee9afad8223a05c711eb0a5847c37ea3557498a6a10f"
+    },
+    "pair": {
+      "all": {
+        "n": 600,
+        "accepted": 600,
+        "correct": 381,
+        "wrong": 219,
+        "refused": 0
+      },
+      "gate": {
+        "n": 600,
+        "accepted": 279,
+        "correct": 209,
+        "wrong": 70,
+        "refused": 321
+      },
+      "shuffled_passage": {
+        "n": 600,
+        "accepted": 600,
+        "correct": 328,
+        "wrong": 272,
+        "refused": 0
+      },
+      "changed_prediction": 215,
+      "record_digest": "252c0b7e769999a72dbe2d2617def771475e53d7193aefe939450994cd3cf546"
+    },
+    "transfer": {
+      "all": {
+        "n": 600,
+        "accepted": 600,
+        "correct": 378,
+        "wrong": 222,
+        "refused": 0
+      },
+      "gate": {
+        "n": 600,
+        "accepted": 272,
+        "correct": 202,
+        "wrong": 70,
+        "refused": 328
+      },
+      "shuffled_passage": {
+        "n": 600,
+        "accepted": 600,
+        "correct": 337,
+        "wrong": 263,
+        "refused": 0
+      },
+      "changed_prediction": 215,
+      "record_digest": "d8ff26fa2de946f922161c4d4efb185b71e4518f074087c4c945bb015ab9c593"
+    }
+  },
+  "majority": {
+    "cal": 760,
+    "hold": 369
+  },
+  "weights": {
+    "nli-question": {
+      "sha256": "bdbf3d150721a2421b471066ded6f5894a763a8152472a4da28f97198edecbcd",
+      "bytes": 393216
+    },
+    "nli-pair": {
+      "sha256": "c41f9bece554fabf27c83d7a0ffe4f74259c8344da2cf138f3753b3068248508",
+      "bytes": 393216
+    },
+    "question": {
+      "sha256": "8df7cd83317e636da16ba3f85512a2bb69daad8b384608a55204c4095c314979",
+      "bytes": 262144
+    },
+    "pair": {
+      "sha256": "0838324d9364a45e399adf823c5b03c00265a35e3717343b7c6487f11f20b36b",
+      "bytes": 262144
+    },
+    "transfer": {
+      "sha256": "c7bb7195688a1352f198aa1e12b17aee56042524be0e0d76244877752aeb3167",
+      "bytes": 262144
+    }
+  },
+  "controls": 4,
+  "wall_s": 12.813594494014978
+}
