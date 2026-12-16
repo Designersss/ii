@@ -1,0 +1,54 @@
+Fit 5670 questions, 5476 parsed, 4942 represented, 38 observed skeletons + OTHER; 121363 binding rows, 9679 positive.
+classes=39 epoch=1 rows=5670 loss=1.65611 train_acc=0.600353
+classes=39 epoch=2 rows=5670 loss=1.24363 train_acc=0.686596
+classes=39 epoch=3 rows=5670 loss=1.08343 train_acc=0.720811
+classes=39 epoch=4 rows=5670 loss=0.975913 train_acc=0.753263
+classes=39 epoch=5 rows=5670 loss=0.895239 train_acc=0.776367
+classes=39 epoch=6 rows=5670 loss=0.831207 train_acc=0.794356
+classes=2 epoch=1 rows=121363 loss=0.16506 train_acc=0.933225
+classes=2 epoch=2 rows=121363 loss=0.147271 train_acc=0.939825
+classes=2 epoch=3 rows=121363 loss=0.140876 train_acc=0.942198
+classes=2 epoch=4 rows=121363 loss=0.136787 train_acc=0.944027
+classes=2 epoch=5 rows=121363 loss=0.133656 train_acc=0.945354
+classes=2 epoch=6 rows=121363 loss=0.131196 train_acc=0.946779
+cal previous {'n': 581, 'numeric_gold': 570, 'multi_gold': 252, 'executions': 271, 'source_checks': 542, 'candidate': 271, 'numeric_candidate': 260, 'correct': 88, 'multi_candidate': 0, 'multi_correct': 0, 'shape_exact': 207, 'program_exact': 80, 'wrong_or_unscored': 183, 'refused': 310}
+cal greedy {'n': 581, 'numeric_gold': 570, 'multi_gold': 252, 'executions': 482, 'source_checks': 950, 'candidate': 478, 'numeric_candidate': 467, 'correct': 99, 'multi_candidate': 145, 'multi_correct': 52, 'shape_exact': 343, 'program_exact': 86, 'wrong_or_unscored': 379, 'refused': 103}
+cal beam {'n': 581, 'numeric_gold': 570, 'multi_gold': 252, 'executions': 3856, 'source_checks': 7679, 'candidate': 482, 'numeric_candidate': 471, 'correct': 166, 'multi_candidate': 139, 'multi_correct': 68, 'shape_exact': 336, 'program_exact': 149, 'wrong_or_unscored': 316, 'refused': 99}
+tatqa previous {'n': 1668, 'numeric_gold': 718, 'executions': 561, 'source_checks': 1122, 'candidate': 561, 'numeric_candidate': 267, 'correct': 76, 'multi_candidate': 0, 'multi_correct': 0, 'wrong_or_unscored': 485, 'refused': 1107}
+tatqa greedy {'n': 1668, 'numeric_gold': 718, 'executions': 1218, 'source_checks': 2441, 'candidate': 1218, 'numeric_candidate': 547, 'correct': 98, 'multi_candidate': 237, 'multi_correct': 22, 'wrong_or_unscored': 1120, 'refused': 450}
+tatqa beam {'n': 1668, 'numeric_gold': 718, 'executions': 9744, 'source_checks': 19576, 'candidate': 1218, 'numeric_candidate': 547, 'correct': 133, 'multi_candidate': 221, 'multi_correct': 36, 'wrong_or_unscored': 1085, 'refused': 450}
+{'selected_plans': 4228, 'selected_source_checks': 8451, 'synthetic': 2000, 'controls': 11, 'trace_sha256': '3784fabb9d7a03fdfcf0308d6de807014e578fe43d74d9d592f4e7b2501c38c1'} normalized question overlap 0
+=== refit ===
+classes=39 epoch=6 rows=5670 loss=0.831207 train_acc=0.794356
+shape_refit_rss_kib=15008 wall_s=0.26
+classes=2 epoch=6 rows=121363 loss=0.131196 train_acc=0.946779
+bind_refit_rss_kib=20760 wall_s=0.59
+Both weights byte-identical on fixed features. Independent selected trace replay, seeded arithmetic stress and UBSan index parity PASS.
+16132 candidate native executions; 32310 source checks during candidate evaluation (repeated variants); 4228 selected programs and 8451 source checks in independent audit; 2000 synthetic and 11 controls.
+Native rational binary 36744 B, smoke RSS 4056 KiB; shape 5111808 B, bind 262144 B, plans 1904 B. No end-to-end speed benchmark. Complete feature re-preparation and full model evaluation rerun not performed.
+f5173547e30cf9d61a003761a07b400464c989f3db9b4c2c925e4274d3b5f4b1  shape-0.bin
+a6f5dc4238c8525914d1e32926f04cf9683de0dcdd241894ea3a948f18ef6bee  shape-1.bin
+4d60a2a3f0feedeb4a415fe01b2a854872ded29af7d4b8bcf55c22d48e2030a6  shape-2.bin
+a7ba694ff68ebf109e7489725134c61f18d7d42dc64d1aeedceb46658656dcb7  shape-3.bin
+daade924de9f6dc500b060cbb61136469938927fbeb963e95a99e82c2c4738c5  bind-0.bin
+01273d98861981e54f40c3bd18494c2d0383a710655bb5a4f6fb6f9c86ff60cd  bind-1.bin
+9cf58e53f40461812853bfa7dd5397ff6a173a1a8a42ec9d89d94340b1260feb  bind-2.bin
+1494ae7824e3f0358020b15d678ec9a0776145a18643de541ed20b4af36b9e9b  bind-3.bin
+f06e4b7875ce61e63c1b153701da068adb847ce4444b671d2d71c945b5518eda  shape.bin
+65a5b2c984bb30390e9c9cd35718d66993bd368da6da643994b821d17cf6028f  bind.bin
+9c04ddfef6dc24b9b3056dd8f4991f6e04fee1c0e5607b8cc798210dd853a259  shape.weights
+366eed95fc567508e7053282cde3bc92331dd40efb79401d23cbf26cba602d0d  bind.weights
+a4d11979d61911adccece226d29759bfb387dc74a464e62e23d86683bb50d87e  plans.json
+3192e3f72014047936f390dcd2e3906ba3a277388647aca826909e750707057c  cal-0-records.json
+4e793c3eb76f6c70ce2c2e67ad4f9fddca0bc0c356dd88727b0c3e443c978562  cal-200-records.json
+ac4ec4ec3b0c1d0e35bb6eefa5116e48deb96ad2da579de6df5c57b5aa4c1c1c  cal-400-records.json
+6e15063f7f3d96484412afe8b0d2698567ba53ceaf6ddd0796134b2835fa9acd  tatqa-0-records.json
+5859ff8fab406d1f89b990001f1ce66583e3c31c4b20f9d3e0427b702bd9aeef  tatqa-1000-records.json
+8390100347600130d286312f0ce34fd9dc4ef12c07979f13a89f791e393e3e0c  tatqa-1200-records.json
+96c52e842e69392d6358326b5fbaab982d095899818cf2e1da733afe7fed0124  tatqa-1400-records.json
+729e4d087398281f76df663cd626082c9d3e0605739cd7bd762ffdf9fa22fc71  tatqa-1600-records.json
+c11a21cecd0a476c8114aee5f563cc759f18f1002622d70a19549d98cd404b73  tatqa-200-records.json
+2ea00cd3ebb49a12336745ef85c2eb21f30b3a76ebe16642ff6faf437c62b927  tatqa-400-records.json
+9c381b7d0a9f242f29d3a6d930ba1b16ab86bbd60f86786b38f848a5dba0b432  tatqa-600-records.json
+cb7a2c7a43a782be5a3000e78785dbf552053a9a10647bba29540b53c3ff1d75  tatqa-800-records.json
+737f3a230e9be019bf3fdef992849e006495aaa89e0c7f120f50fe5c6384072a  index.json
