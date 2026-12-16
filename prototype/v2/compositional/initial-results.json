@@ -1,0 +1,90 @@
+{
+  "fit": 5473,
+  "fit_shapes": 348,
+  "held_shapes": 33,
+  "training": {
+    "bank_rows": 5473,
+    "op_rows": 13470,
+    "arg_rows": 15994
+  },
+  "weights": {
+    "bank": "38600dd7c6f2d76a5f5e07a57a0a89470876edf49412b9b8628b0e9ac3b3a784",
+    "op": "93ac4c732a4e506a629ee636c8bb321930acc3d74927b46f31e5483d892b11e2",
+    "arg": "f79b0d571685c438439e7a8886d0a166fee060fa039fc0869284990734f9979c"
+  },
+  "controls": 5,
+  "cal": {
+    "metrics": {
+      "bank": {
+        "n": 581,
+        "parsed_gold": 563,
+        "unseen_gold": 54,
+        "accepted": 498,
+        "exact": 341,
+        "top3": 378,
+        "unseen_exact": 0,
+        "unseen_top3": 0,
+        "new_predicted": 0,
+        "multistep_exact": 110,
+        "late_gold": 57,
+        "late_exact": 2
+      },
+      "compositional": {
+        "expanded": 55896,
+        "n": 581,
+        "parsed_gold": 563,
+        "unseen_gold": 54,
+        "accepted": 581,
+        "exact": 345,
+        "top3": 424,
+        "unseen_exact": 0,
+        "unseen_top3": 0,
+        "new_predicted": 0,
+        "multistep_exact": 108,
+        "late_gold": 57,
+        "late_exact": 5
+      }
+    },
+    "records": "23a8616a0e70fc65dec088c6a3cab939da9287ad4e954914b2d7678711f10cfa",
+    "plans_checked": 2800,
+    "trace": "57f02c265f74317689684ef7cdaa5bbb029d9c2b98ca5ddcd2c2f374904baead",
+    "wall_s": 10.296169143053703
+  },
+  "shape_holdout": {
+    "metrics": {
+      "bank": {
+        "n": 197,
+        "parsed_gold": 197,
+        "unseen_gold": 197,
+        "accepted": 158,
+        "exact": 0,
+        "top3": 0,
+        "unseen_exact": 0,
+        "unseen_top3": 0,
+        "new_predicted": 0,
+        "multistep_exact": 0,
+        "late_gold": 75,
+        "late_exact": 0
+      },
+      "compositional": {
+        "expanded": 20664,
+        "n": 197,
+        "parsed_gold": 197,
+        "unseen_gold": 197,
+        "accepted": 197,
+        "exact": 0,
+        "top3": 0,
+        "unseen_exact": 0,
+        "unseen_top3": 0,
+        "new_predicted": 0,
+        "multistep_exact": 0,
+        "late_gold": 75,
+        "late_exact": 0
+      }
+    },
+    "records": "3f302aa20d9baaf7cd17c5b34401e7ea5ab1726dbf1a56b50adaadcbfa08543f",
+    "plans_checked": 922,
+    "trace": "158cf78184e2caf5691c8959dcb8e167e1bfe11af20405c1aeb0839f39cb7dc1",
+    "wall_s": 4.081462488044053
+  }
+}
