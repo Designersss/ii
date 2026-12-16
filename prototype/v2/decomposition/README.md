@@ -1,0 +1,32 @@
+# V2-04 — learned question-plan skeletons and native dependency scheduling
+
+Refs #72; parent e301fbd0f34a6cc69d56dc3aea7e9837cd32dd4b. Research-only, no change to default runtime or global knowledge. Hypothesis: explicit supervised question decomposition is a more useful intermediate target than another unconstrained answer-ranking head. [BREAK](https://allenai.github.io/Break/) provides human-annotated QDMR steps and operators. This experiment predicts only the operator/dependency skeleton, NOT the text of the steps, grounded operands, full QDMR, or the final answer. It is not a reproduction of the official BREAK evaluator.
+
+## Data and method
+Pinned [allenai/Break](https://github.com/allenai/Break/tree/cef3ed359754e5b0942bb1f90e6b12586898d593/break_dataset/QDMR-high-level), revision cef3ed359754e5b0942bb1f90e6b12586898d593. QDMR-high-level train.csv SHA256 265867ab38377454178b134754cbc282dd21735a5e18d0839841433186eb5898, dev.csv f0a8fe778e7a465e2b7c92d91d2f41d9ccd92b01dc90d70b71541d0d4472b637. Repository LICENSE MIT (software; review underlying source dataset terms independently). Raw questions and annotation files retained privately, no corpus text redistributed. Official train 17503, dev 3130 (475 CWQ,1273 DROP,1382 HOTPOT); official test not accessed. Split train by normalized question hash into fit 15784 and calibration 1719, no exact normalized overlap between these. Train/dev ID overlap zero, one exact normalized question overlap (reported separately); underlying source/semantic near-duplicates not assessed. Previous project experiments used HotpotQA; do not treat dataset family as wholly novel. Dev used once for frozen evaluation.
+
+Read operators and distinct sorted backward reference IDs from human decomposition. Reject malformed, forward/self references, unknown operators, including string None (unsupported). Invalid fit 79, calibration 6, dev 20; all remain in denominators, fit unknown/rare mapped to class 0, not silently excluded. Learn 45 most frequent observed valid skeletons with >=10 occurrences, plus OTHER class. Fit represented 15158/15784, dev 2996/3130. No synthesis of unseen structures; this is a finite classifier. Raw question only at inference: hashed word/bigram/trigram, boundary positions, capped length and cue counts, numbers masked; stable sorted feature IDs capped at 128; no dataset ID, parser, pretrained LLM, gold operators or answers used as input. Reuse unchanged #80 C++20 AdaGrad trainer, 32768 x 46 float weights, six epochs, seed 2026121521. Baselines: most frequent fit skeleton and normalized feature centroid per fit class, same features. Model selection: largest calibration coverage with precision >=.75 and >=100 accepted, finite margin grid 0,.5,1,1.5,2,3,4,5. Chosen 1.0; calibration 797/1024 exact, 1719 total. Margin is not a calibrated probability. No production promotion.
+
+## Held-out official dev
+Custom exact operator order plus distinct dependency sets; no literal operands, full decomposition text, official EM/SARI or execution assessed.
+| Method | Exact | Wrong | Refused |
+|---|---:|---:|---:|
+| Majority |833|2297|0|
+| Lexical centroid |1270|1848|12|
+| Learned, unfiltered (OTHER refuses) |2025|1069|36|
+| Learned, margin >=1.0 |1460|380|1290|
+
+Unfiltered exact 64.70% of all 3130, accepted precision 2025/3094. Selective exact 1460/1840 =79.35%, coverage 1840/3130. Full denominator exact 46.65%. Learned unfiltered exact by domain: CWQ 322/475, DROP 826/1273, HOTPOT 877/1382; selective 236/300,616/773,608/767 accepted respectively. On 3129 rows without exact normalized overlap, majority 833, centroid 1270, learned unfiltered 2024/3093 accepted, selective 1459/1839. Gain vs simple centroid is substantial on this specific structural target; not evidence of superior QA, general reasoning, or LLM comparison. Frequency/centroid baselines are limited, not a strong sequence-to-sequence baseline.
+
+## Native scheduling and verification
+schedule.cpp accepts only bounded (<=32 nodes), whitelisted operators with sorted unique backward dependency IDs; compute topological levels and ancestors reachable from final node. Emits unbound_plan; no source lookup, operation-specific arity/type validation, task execution, proof, or external effects. Levels are potential independent stages, not measured parallel execution. No use of predicted plans as verified facts. All 20230 accepted plans across calibration/dev repeated variants (48881 nodes) exactly matched independent Python levels and reachability; 2 plans include unused nodes. 10 native controls + 5 malformed protocol controls; UBSan identical full predicted-plan replay. Structural validity cannot ensure correct meaning. No default runtime integration.
+
+## Reproduction and resource measurements
+Python 3.14.4, NumPy 2.5.5, GCC 15.2 (existing VPS); reuse #80 fit.cpp pinned by frozen.txt. Download train.csv and dev.csv from pinned QDMR-high-level directory into private data path. From root:
+```sh
+bash prototype/v2/decomposition/run.sh /absolute/path/to/python /absolute/path/to/data /absolute/path/to/output
+```
+Full run.sh completed: feature bytes, plan metadata, weights, calibration selection, both evaluations and compact schedule index reproduced byte-identically; native/UBSan parity. Artifacts and original/full reproduction logs private VPS ii-v2-decomposition-20261216; digests, code and compact result index in repo. No text redistribution. Weights 6029312 B, metadata 2968 B (45 structures + counts), native scheduler 52640 B. Refit process RSS 19156 KiB, wall 1.78s; dev evaluation process RSS 56108 KiB, wall .91s incl feature processing, centroid generation and both model configurations; native one-plan smoke RSS 4124 KiB, wall rounded .00s. These are separate process measurements, not end-to-end answering latency or simultaneous full II footprint. No new external model, no speed superiority claim.
+
+## Decision
+GO for research on operator/dependency planning, NOT automatic execution: selective structure precision passes calibration target on held-out but still 380 wrong accepted plans and no grounded operands. Next bind literal arguments and relation constraints to predicted nodes using explicitly annotated steps, independently measure grounded intermediate queries and executed answers; keep evidence checking distinct from structural correctness. V2-04 remains open; V2-07 external comparisons NOT RUN. Mass education/public release NO-GO.

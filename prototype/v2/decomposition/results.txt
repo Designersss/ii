@@ -1,0 +1,96 @@
+=== train ===
+classes=46 epoch=1 rows=15784 loss=1.68631 train_acc=0.553472
+classes=46 epoch=2 rows=15784 loss=1.21928 train_acc=0.666561
+classes=46 epoch=3 rows=15784 loss=1.05446 train_acc=0.71167
+classes=46 epoch=4 rows=15784 loss=0.943199 train_acc=0.742904
+classes=46 epoch=5 rows=15784 loss=0.857795 train_acc=0.768626
+classes=46 epoch=6 rows=15784 loss=0.787822 train_acc=0.792258
+=== calibration ===
+cal majority {'n': 1719, 'valid': 1713, 'accepted': 1719, 'exact': 421, 'wrong': 1298, 'refused': 0, 'operator_sequence': 421, 'length_exact': 809}
+cal centroid {'n': 1719, 'valid': 1713, 'accepted': 1708, 'exact': 727, 'wrong': 981, 'refused': 11, 'operator_sequence': 730, 'length_exact': 946}
+cal 0.0 {'n': 1719, 'valid': 1713, 'accepted': 1700, 'exact': 1098, 'wrong': 602, 'refused': 19, 'operator_sequence': 1099, 'length_exact': 1245}
+cal 0.5 {'n': 1719, 'valid': 1713, 'accepted': 1342, 'exact': 964, 'wrong': 378, 'refused': 377, 'operator_sequence': 964, 'length_exact': 1058}
+cal 1.0 {'n': 1719, 'valid': 1713, 'accepted': 1024, 'exact': 797, 'wrong': 227, 'refused': 695, 'operator_sequence': 797, 'length_exact': 847}
+cal 1.5 {'n': 1719, 'valid': 1713, 'accepted': 741, 'exact': 617, 'wrong': 124, 'refused': 978, 'operator_sequence': 617, 'length_exact': 640}
+cal 2.0 {'n': 1719, 'valid': 1713, 'accepted': 522, 'exact': 458, 'wrong': 64, 'refused': 1197, 'operator_sequence': 458, 'length_exact': 465}
+cal 3.0 {'n': 1719, 'valid': 1713, 'accepted': 215, 'exact': 198, 'wrong': 17, 'refused': 1504, 'operator_sequence': 198, 'length_exact': 199}
+cal 4.0 {'n': 1719, 'valid': 1713, 'accepted': 65, 'exact': 62, 'wrong': 3, 'refused': 1654, 'operator_sequence': 62, 'length_exact': 62}
+cal 5.0 {'n': 1719, 'valid': 1713, 'accepted': 12, 'exact': 10, 'wrong': 2, 'refused': 1707, 'operator_sequence': 10, 'length_exact': 10}
+selection 1.0
+represented 1645 of 1719
+=== heldout dev ===
+dev majority {'n': 3130, 'valid': 3110, 'accepted': 3130, 'exact': 833, 'wrong': 2297, 'refused': 0, 'operator_sequence': 833, 'length_exact': 1532}
+CWQ majority {'n': 475, 'valid': 474, 'accepted': 475, 'exact': 195, 'wrong': 280, 'refused': 0, 'operator_sequence': 195, 'length_exact': 378}
+DROP majority {'n': 1273, 'valid': 1262, 'accepted': 1273, 'exact': 114, 'wrong': 1159, 'refused': 0, 'operator_sequence': 114, 'length_exact': 403}
+HOTPOT majority {'n': 1382, 'valid': 1374, 'accepted': 1382, 'exact': 524, 'wrong': 858, 'refused': 0, 'operator_sequence': 524, 'length_exact': 751}
+dev centroid {'n': 3130, 'valid': 3110, 'accepted': 3118, 'exact': 1270, 'wrong': 1848, 'refused': 12, 'operator_sequence': 1273, 'length_exact': 1686}
+CWQ centroid {'n': 475, 'valid': 474, 'accepted': 475, 'exact': 186, 'wrong': 289, 'refused': 0, 'operator_sequence': 186, 'length_exact': 250}
+DROP centroid {'n': 1273, 'valid': 1262, 'accepted': 1266, 'exact': 552, 'wrong': 714, 'refused': 7, 'operator_sequence': 554, 'length_exact': 679}
+HOTPOT centroid {'n': 1382, 'valid': 1374, 'accepted': 1377, 'exact': 532, 'wrong': 845, 'refused': 5, 'operator_sequence': 533, 'length_exact': 757}
+dev 0.0 {'n': 3130, 'valid': 3110, 'accepted': 3094, 'exact': 2025, 'wrong': 1069, 'refused': 36, 'operator_sequence': 2025, 'length_exact': 2312}
+CWQ 0.0 {'n': 475, 'valid': 474, 'accepted': 475, 'exact': 322, 'wrong': 153, 'refused': 0, 'operator_sequence': 322, 'length_exact': 372}
+DROP 0.0 {'n': 1273, 'valid': 1262, 'accepted': 1242, 'exact': 826, 'wrong': 416, 'refused': 31, 'operator_sequence': 826, 'length_exact': 891}
+HOTPOT 0.0 {'n': 1382, 'valid': 1374, 'accepted': 1377, 'exact': 877, 'wrong': 500, 'refused': 5, 'operator_sequence': 877, 'length_exact': 1049}
+dev 1.0 {'n': 3130, 'valid': 3110, 'accepted': 1840, 'exact': 1460, 'wrong': 380, 'refused': 1290, 'operator_sequence': 1460, 'length_exact': 1551}
+CWQ 1.0 {'n': 475, 'valid': 474, 'accepted': 300, 'exact': 236, 'wrong': 64, 'refused': 175, 'operator_sequence': 236, 'length_exact': 251}
+DROP 1.0 {'n': 1273, 'valid': 1262, 'accepted': 773, 'exact': 616, 'wrong': 157, 'refused': 500, 'operator_sequence': 616, 'length_exact': 646}
+HOTPOT 1.0 {'n': 1382, 'valid': 1374, 'accepted': 767, 'exact': 608, 'wrong': 159, 'refused': 615, 'operator_sequence': 608, 'length_exact': 654}
+represented 2996 of 3130
+eval_rss_kib=56108 wall_s=0.91
+=== full reproduction ===
+fit 15784 calibration 1719 classes 46 fit represented 15158 fit valid 15705
+classes=46 epoch=1 rows=15784 loss=1.68631 train_acc=0.553472
+classes=46 epoch=2 rows=15784 loss=1.21928 train_acc=0.666561
+classes=46 epoch=3 rows=15784 loss=1.05446 train_acc=0.71167
+classes=46 epoch=4 rows=15784 loss=0.943199 train_acc=0.742904
+classes=46 epoch=5 rows=15784 loss=0.857795 train_acc=0.768626
+classes=46 epoch=6 rows=15784 loss=0.787822 train_acc=0.792258
+train_rss_kib=19156 wall_s=1.78
+cal majority {'n': 1719, 'valid': 1713, 'accepted': 1719, 'exact': 421, 'wrong': 1298, 'refused': 0, 'operator_sequence': 421, 'length_exact': 809}
+cal centroid {'n': 1719, 'valid': 1713, 'accepted': 1708, 'exact': 727, 'wrong': 981, 'refused': 11, 'operator_sequence': 730, 'length_exact': 946}
+cal 0.0 {'n': 1719, 'valid': 1713, 'accepted': 1700, 'exact': 1098, 'wrong': 602, 'refused': 19, 'operator_sequence': 1099, 'length_exact': 1245}
+cal 0.5 {'n': 1719, 'valid': 1713, 'accepted': 1342, 'exact': 964, 'wrong': 378, 'refused': 377, 'operator_sequence': 964, 'length_exact': 1058}
+cal 1.0 {'n': 1719, 'valid': 1713, 'accepted': 1024, 'exact': 797, 'wrong': 227, 'refused': 695, 'operator_sequence': 797, 'length_exact': 847}
+cal 1.5 {'n': 1719, 'valid': 1713, 'accepted': 741, 'exact': 617, 'wrong': 124, 'refused': 978, 'operator_sequence': 617, 'length_exact': 640}
+cal 2.0 {'n': 1719, 'valid': 1713, 'accepted': 522, 'exact': 458, 'wrong': 64, 'refused': 1197, 'operator_sequence': 458, 'length_exact': 465}
+cal 3.0 {'n': 1719, 'valid': 1713, 'accepted': 215, 'exact': 198, 'wrong': 17, 'refused': 1504, 'operator_sequence': 198, 'length_exact': 199}
+cal 4.0 {'n': 1719, 'valid': 1713, 'accepted': 65, 'exact': 62, 'wrong': 3, 'refused': 1654, 'operator_sequence': 62, 'length_exact': 62}
+cal 5.0 {'n': 1719, 'valid': 1713, 'accepted': 12, 'exact': 10, 'wrong': 2, 'refused': 1707, 'operator_sequence': 10, 'length_exact': 10}
+selection 1.0
+represented 1645 of 1719
+dev majority {'n': 3130, 'valid': 3110, 'accepted': 3130, 'exact': 833, 'wrong': 2297, 'refused': 0, 'operator_sequence': 833, 'length_exact': 1532}
+CWQ majority {'n': 475, 'valid': 474, 'accepted': 475, 'exact': 195, 'wrong': 280, 'refused': 0, 'operator_sequence': 195, 'length_exact': 378}
+DROP majority {'n': 1273, 'valid': 1262, 'accepted': 1273, 'exact': 114, 'wrong': 1159, 'refused': 0, 'operator_sequence': 114, 'length_exact': 403}
+HOTPOT majority {'n': 1382, 'valid': 1374, 'accepted': 1382, 'exact': 524, 'wrong': 858, 'refused': 0, 'operator_sequence': 524, 'length_exact': 751}
+dev centroid {'n': 3130, 'valid': 3110, 'accepted': 3118, 'exact': 1270, 'wrong': 1848, 'refused': 12, 'operator_sequence': 1273, 'length_exact': 1686}
+CWQ centroid {'n': 475, 'valid': 474, 'accepted': 475, 'exact': 186, 'wrong': 289, 'refused': 0, 'operator_sequence': 186, 'length_exact': 250}
+DROP centroid {'n': 1273, 'valid': 1262, 'accepted': 1266, 'exact': 552, 'wrong': 714, 'refused': 7, 'operator_sequence': 554, 'length_exact': 679}
+HOTPOT centroid {'n': 1382, 'valid': 1374, 'accepted': 1377, 'exact': 532, 'wrong': 845, 'refused': 5, 'operator_sequence': 533, 'length_exact': 757}
+dev 0.0 {'n': 3130, 'valid': 3110, 'accepted': 3094, 'exact': 2025, 'wrong': 1069, 'refused': 36, 'operator_sequence': 2025, 'length_exact': 2312}
+CWQ 0.0 {'n': 475, 'valid': 474, 'accepted': 475, 'exact': 322, 'wrong': 153, 'refused': 0, 'operator_sequence': 322, 'length_exact': 372}
+DROP 0.0 {'n': 1273, 'valid': 1262, 'accepted': 1242, 'exact': 826, 'wrong': 416, 'refused': 31, 'operator_sequence': 826, 'length_exact': 891}
+HOTPOT 0.0 {'n': 1382, 'valid': 1374, 'accepted': 1377, 'exact': 877, 'wrong': 500, 'refused': 5, 'operator_sequence': 877, 'length_exact': 1049}
+dev 1.0 {'n': 3130, 'valid': 3110, 'accepted': 1840, 'exact': 1460, 'wrong': 380, 'refused': 1290, 'operator_sequence': 1460, 'length_exact': 1551}
+CWQ 1.0 {'n': 475, 'valid': 474, 'accepted': 300, 'exact': 236, 'wrong': 64, 'refused': 175, 'operator_sequence': 236, 'length_exact': 251}
+DROP 1.0 {'n': 1273, 'valid': 1262, 'accepted': 773, 'exact': 616, 'wrong': 157, 'refused': 500, 'operator_sequence': 616, 'length_exact': 646}
+HOTPOT 1.0 {'n': 1382, 'valid': 1374, 'accepted': 767, 'exact': 608, 'wrong': 159, 'refused': 615, 'operator_sequence': 608, 'length_exact': 654}
+represented 2996 of 3130
+train/dev exact normalized question overlap 1 ID overlap 0
+native schedule parity {'plans': 20230, 'steps': 48881, 'unused': 2} protocol controls 5 PASS digest 8b382832a1069c222111c5ca9f23a12c0d42517f64f70395709b623785b7913c
+full feature/model/selection/evaluation/schedule parity PASS
+nonoverlap rows 3129
+majority accepted 3129 exact 833
+centroid accepted 3117 exact 1270
+0.0 accepted 3093 exact 2024
+1.0 accepted 1839 exact 1459
+unbound_plan	0	0	1	R,1,2,3
+native_schedule_rss_kib=4124 wall_s=0.00
+Native scheduler controls=10 PASS; protocol controls=5 PASS; UBSan output/index identical.
+Native schedule 52640 bytes; weights 6029312 bytes; meta 2968 bytes.
+3a8e3ffe4d7973b826f8d6b90bfcbdcd694cdee45d6f8c68fcd65df0a8010253  fit.bin
+925feb1964973b9c7005d42261e4f5e4d3f6f2f977234959d656ee41249cdc6c  meta.json
+e3f533c926c95e078b9047746d679e5c976e50df908de3b83f5f7f206eff13fe  weights.bin
+35cb3cc994af96db63310531b67a8884181f975db863d8478e7fe03552460428  selection.json
+88e41865230fb254f465be68d5bad75173551f41b28c7f0965729c62c2a64a1a  cal-records.json
+2e836779f3931b78ffb7ab109f308c0f4bb1eab5cc3e550e0673610a96f051d8  dev-records.json
+a674807e40b7c433fa73bc135a7f78dd84d8dd175d589c0f3385f247928b1129  index.json
