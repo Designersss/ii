@@ -1,0 +1,39 @@
+fit {'questions': 15705, 'steps': 39415, 'examples': 339966, 'positive': 125870}
+prepare_rss_kib=22936 wall_s=10.82
+classes=2 epoch=1 rows=339966 loss=0.400858 train_acc=0.814923
+classes=2 epoch=2 rows=339966 loss=0.359075 train_acc=0.838952
+classes=2 epoch=3 rows=339966 loss=0.346677 train_acc=0.844896
+classes=2 epoch=4 rows=339966 loss=0.3395 train_acc=0.848588
+fit_rss_kib=38680 wall_s=1.05
+cal coverage {'valid': 1713, 'steps': 4366, 'gold': 15333, 'copyable': 13395, 'fully_copyable': 782, 'f1': 0.0}
+cal oracle:-1.0 {'tp': 12297, 'pred': 19229, 'gold': 15333, 'step_exact': 674, 'steps': 4366, 'n': 1719, 'accepted': 1713, 'skeleton_exact': 1713, 'plan_exact': 149, 'joint': 149, 'f1': 0.7115907644233551}
+cal oracle:-0.5 {'tp': 11482, 'pred': 16419, 'gold': 15333, 'step_exact': 837, 'steps': 4366, 'n': 1719, 'accepted': 1713, 'skeleton_exact': 1713, 'plan_exact': 178, 'joint': 178, 'f1': 0.7232300327538422}
+cal oracle:0.0 {'tp': 10341, 'pred': 13592, 'gold': 15333, 'step_exact': 896, 'steps': 4366, 'n': 1719, 'accepted': 1713, 'skeleton_exact': 1713, 'plan_exact': 199, 'joint': 199, 'f1': 0.7150216076058773}
+cal oracle:0.5 {'tp': 8862, 'pred': 10873, 'gold': 15333, 'step_exact': 767, 'steps': 4366, 'n': 1719, 'accepted': 1713, 'skeleton_exact': 1713, 'plan_exact': 160, 'joint': 160, 'f1': 0.6763336640464016}
+cal oracle:1.0 {'tp': 7070, 'pred': 8249, 'gold': 15333, 'step_exact': 546, 'steps': 4366, 'n': 1719, 'accepted': 1713, 'skeleton_exact': 1713, 'plan_exact': 117, 'joint': 117, 'f1': 0.5996098719362225}
+cal predicted:-1.0 {'tp': 11320, 'pred': 18394, 'gold': 15333, 'steps': 4366, 'n': 1719, 'accepted': 1700, 'skeleton_exact': 1098, 'step_exact': 560, 'plan_exact': 80, 'joint': 79, 'f1': 0.6712722744388768}
+cal predicted:-0.5 {'tp': 10691, 'pred': 16226, 'gold': 15333, 'steps': 4366, 'n': 1719, 'accepted': 1700, 'step_exact': 690, 'skeleton_exact': 1098, 'plan_exact': 109, 'joint': 109, 'f1': 0.677524636395323}
+cal predicted:0.0 {'tp': 9755, 'pred': 13791, 'gold': 15333, 'steps': 4366, 'n': 1719, 'accepted': 1700, 'step_exact': 756, 'skeleton_exact': 1098, 'plan_exact': 133, 'joint': 133, 'f1': 0.6698942452959759}
+cal predicted:0.5 {'tp': 8417, 'pred': 11213, 'gold': 15333, 'steps': 4366, 'n': 1719, 'accepted': 1700, 'step_exact': 649, 'plan_exact': 102, 'skeleton_exact': 1098, 'joint': 101, 'f1': 0.6341445038800573}
+cal predicted:1.0 {'pred': 8567, 'gold': 15333, 'steps': 4366, 'n': 1719, 'accepted': 1700, 'tp': 6725, 'step_exact': 458, 'skeleton_exact': 1098, 'plan_exact': 72, 'joint': 71, 'f1': 0.5627615062761506}
+selection -0.5
+dev coverage {'valid': 3110, 'steps': 7915, 'gold': 27777, 'copyable': 24401, 'fully_copyable': 1459, 'f1': 0.0}
+dev oracle:-0.5 {'tp': 21005, 'pred': 29812, 'gold': 27777, 'step_exact': 1567, 'steps': 7915, 'n': 3130, 'accepted': 3110, 'skeleton_exact': 3110, 'plan_exact': 321, 'joint': 321, 'f1': 0.729479588115786}
+dev oracle:all {'tp': 24401, 'pred': 66636, 'gold': 27777, 'steps': 7915, 'n': 3110, 'accepted': 3110, 'skeleton_exact': 3110, 'step_exact': 231, 'plan_exact': 220, 'joint': 220, 'f1': 0.5168991558365903}
+dev oracle:position {'tp': 11125, 'pred': 26189, 'gold': 27777, 'step_exact': 544, 'steps': 7915, 'plan_exact': 321, 'n': 3110, 'accepted': 3110, 'skeleton_exact': 3110, 'joint': 321, 'f1': 0.41229663121224475}
+dev predicted:-0.5 {'tp': 19566, 'pred': 29421, 'gold': 27777, 'step_exact': 1301, 'steps': 7915, 'n': 3130, 'accepted': 3094, 'skeleton_exact': 2025, 'plan_exact': 202, 'joint': 201, 'f1': 0.6841497954473933}
+dev selective:-0.5 {'tp': 11571, 'pred': 16327, 'gold': 27777, 'step_exact': 962, 'steps': 7915, 'n': 3130, 'accepted': 1840, 'skeleton_exact': 1460, 'plan_exact': 131, 'joint': 131, 'f1': 0.5247143116270633}
+eval_rss_kib=50228 wall_s=5.73
+=== execution ===
+{"counts": {"derived": 52, "real": 688, "synthetic": 1000, "unknown": 100, "witnesses": 1534}, "output_sha256": "edd51b2c7ade29cf0ffcb4bc05a5355f11f8a551d68416dbf9a3b296fae0ed55", "projection_sha256": "e506c3b567606a99f5591bb59d6ba59cb978bd9dbc6e4ab202ea6a1f32706f4a"}
+11 native controls PASS; UBSan all 1840 structured plans identical. Initial compile name collision and two test-script defects corrected before final verified results.
+Executor bytes 145328; anchor weights 262144; executor one-plan smoke RSS 4480 KiB (includes projection).
+Full feature/model/selection/evaluation and execution replay PASS (separate commands).
+3bef2fbffe922f5e984aaf8d63b385231e35a5ad3c702c680297cab4feb43647  anchor-fit.bin
+56bc0aad2c5498d56e77a0800d1f3f0363cbfbb826e813e430e45ef363bd3d7d  anchor.weights
+ff47ed4e041362e54f0e1a2eedf7be21f8862af5519147826a3408ce90c96b74  selection.json
+acc69e14b1abd4c383012c13785369a8002f78e13863766f3bce205884024c5b  cal-summary.json
+6728c9957e084bafff23938324e51ca25f5ef57f23631c9af166eb8d47f98734  dev-summary.json
+07d3df1e2a02d8e467df12b4819a0ab76ebb08ac21ea977af8eafa3ed264adf6  cal-index.json
+ab7f521e09684de760d9dfece0462ed772358b93c54f508235429ad1cc508c6c  dev-index.json
+bf95d4785f636a91356a0ded69b481a25b95fa6dfc05e67a12f7cfc441792126  exec-results.json
