@@ -10,7 +10,7 @@
 | V2-01 Архитектура | Согласована и зафиксирована |
 | V2-02 Сильные эталоны | CPU A/B пилот; сильный эталон отложен до сравнения |
 | V2-03 Адаптивное ядро | Нативный цикл и первый обучаемый маршрутизатор PASS; выигрыша над эвристикой нет |
-| V2-04 Обучаемый смысл | FinQA ограниченный сквозной цикл 86/883; надёжная совместная привязка операндов и общие планы открыты |
+| V2-04 Обучаемый смысл | FinQA test совместная привязка 186/1147 против 94; многосоставные планы и надёжность открыты |
 | V2-05 Приобретение навыков | Первый ограниченный синтез, проверка, версия и откат PASS |
 | V2-06 Модель мира | Первые приобретённые переходы и планирование 120/120 synthetic PASS |
 | V2-07 Независимая оценка | Сравнение моделей отложено, raw coverage gate не пройден |
@@ -233,3 +233,5 @@ V2-04 learned decomposition skeletons: [report](prototype/v2/decomposition/READM
 V2-04 content anchors + typed execution: [report](prototype/v2/grounded-plan/README.md), #72. BREAK 15705 fit valid/339966 token-node rows, reused 3130 dev: gold-skeleton anchor F1 .729480 vs all words .516899; predicted skeleton .684150, joint exact content sets+skeleton 201/3130. Typed executor separately 688 direct-pair +52 derived-pair real projection plans, 1000 synthetic computation,100 correct unknown refusals; 1534 witness checks,11 controls, UBSan, full feature/model/evaluation replay PASS. No automatic anchor-to-operand translation or raw QA execution. No default runtime change or external comparison; next role-specific operand binding and fresh end-to-end QA. Mass NO-GO.
 
 V2-04 raw financial document -> checked arithmetic: [report](prototype/v2/finqa/README.md), #72. FinQA 5670 fit/581 cal/883 official dev, 73916 operand rows, own 1 MiB weights. Raw pipeline one binary op, custom answer metric: 86 correct/441 candidates/883 total, 355 wrong, 442 refused, 82 exact programs. Gate FAIL; 437/475 supported gold operand pairs available, 282/441 identical selected values. 1407 native executions, 1424 independent source checks, 8 controls, full preparation/fit/eval parity and UBSan dev replay PASS. No official scorer, general BREAK binding, baseline comparison or production promotion. Next joint operand binding with relation/unit constraints, fresh evaluation. V2-07 NOT RUN, mass NO-GO.
+
+V2-04 joint financial operand binding: [report](prototype/v2/joint-finqa/README.md), #72. 2702 fit questions,46649 pair rows; calibration selects weight2 (88 vs36 correct), gate FAIL. Fresh FinQA official test 1147: independent→joint 94→186 correct, 85→180 exact ordered programs, 375→6 equal operand values, both 551 candidates. Nonoverlap 93→184/1139; 106 paired gains,14 losses. 4914 independent source/arithmetic checks,4826 native executions, full feature/fit/calibration reproduction and UBSan test parity PASS. Custom score, no official scorer or external comparison. No default promotion. Next multi-step references and typed unit/period grounding on fresh data. Mass NO-GO.
