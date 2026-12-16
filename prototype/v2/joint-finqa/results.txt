@@ -1,0 +1,34 @@
+Fit 2702 questions, 46649 ordered-pair rows, 2978 positives.
+classes=2 epoch=1 rows=46649 loss=0.178771 train_acc=0.937791
+classes=2 epoch=2 rows=46649 loss=0.166153 train_acc=0.939506
+classes=2 epoch=3 rows=46649 loss=0.163068 train_acc=0.940406
+classes=2 epoch=4 rows=46649 loss=0.16143 train_acc=0.941135
+classes=2 epoch=5 rows=46649 loss=0.160205 train_acc=0.941071
+classes=2 epoch=6 rows=46649 loss=0.159213 train_acc=0.941328
+cal baseline:0.0 {'supported': 293, 'source': 542, 'native': 532, 'n': 581, 'candidate': 271, 'correct': 36, 'exact': 35, 'same': 193, 'wrong': 235, 'refused': 310}
+cal distinct:0.0 {'supported': 293, 'source': 542, 'native': 532, 'n': 581, 'candidate': 271, 'correct': 63, 'exact': 59, 'same': 7, 'wrong': 208, 'refused': 310}
+cal joint:0.5 {'supported': 293, 'source': 542, 'native': 532, 'n': 581, 'candidate': 271, 'correct': 83, 'exact': 78, 'same': 28, 'wrong': 188, 'refused': 310}
+cal joint:1.0 {'supported': 293, 'source': 542, 'native': 532, 'n': 581, 'candidate': 271, 'correct': 85, 'exact': 80, 'same': 10, 'wrong': 186, 'refused': 310}
+cal joint:2.0 {'supported': 293, 'source': 542, 'native': 532, 'n': 581, 'candidate': 271, 'correct': 88, 'exact': 80, 'same': 4, 'wrong': 183, 'refused': 310}
+{'mode': ['joint', 2.0], 'gate': None}
+test baseline:0.0 {'supported': 596, 'source': 1102, 'native': 1083, 'n': 1147, 'candidate': 551, 'correct': 94, 'exact': 85, 'same': 375, 'wrong': 457, 'refused': 596}
+test joint:2.0 {'supported': 596, 'source': 1102, 'native': 1083, 'n': 1147, 'candidate': 551, 'correct': 186, 'exact': 180, 'same': 6, 'wrong': 365, 'refused': 596}
+test_rss_kib=89744 wall_s=14.00
+no exact train-question overlap 1139
+baseline:0.0 correct 93 candidate 547 round5_numeric_or_boolean 94
+joint:2.0 correct 184 candidate 547 round5_numeric_or_boolean 186
+paired gains 106 paired losses 14
+4914 independent numeric-source and arithmetic checks PASS; 4826 native executions across 7 configurations; four feature blocks, refit, calibration and UBSan test replay byte-identical. No calibration gate passed.
+b5ad8b315adea959d6399f15b2371d0867328dda74571c3e57c87cfddb4b0c6e  op.weights
+a7ac6ee846db1fa59ab66efeb95edbbfe62166e5e09754697d2817c0e7535243  operand.weights
+a134d834220be1351dcc3922694419b6ebccf5746a5e6c765af879aea6ce5225  pair-0.bin
+bbc0606af120fc6f70b8f69f7673b927f4c846e170d8287f35ea27504e88ee19  pair-1.bin
+72387d250c6bcf4573d2cc72bd6eb654e80a487f9c16d17564fee32c4febd7ea  pair-2.bin
+ffd110232deab725a69dabaa935babd5c02cabfdbb870657d18c5e1b35010468  pair-3.bin
+9066ad5a55f2b8114cf392c69adf9c966036ba5738a1374e286bc276a871ece8  pair.bin
+a18cfe2c40cacc96e98672b97b89bca6aef2c957f1d0357c06ca1ec7dfc28b5b  pair.weights
+1fa85045940085992a5e82830c4ce505daa58815fc941aea10e4003351ad3243  selection.json
+0beb8e53b5bd8c04a821bd4f59555c40df79d626d2abf7d9fb6cfa9cb9ea50e0  cal-records.json
+685924a417967d345da31b90920562f16cdbb626e667b06a3628b9ce52ef0cca  test-records.json
+3d5e4b14c1e2dc9229ac763b890fc4cfcd3c56b8a5921904fdf3a5a9540ed8c0  cal-summary.json
+43923876bebd158af4f5ce02ccba7adbba95c49d3c4e59cf6ef96c8c3a573f6b  test-summary.json

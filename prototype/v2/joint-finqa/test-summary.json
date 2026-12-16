@@ -1,0 +1,1 @@
+{"baseline:0.0": {"candidate": 551, "correct": 94, "exact": 85, "n": 1147, "native": 1083, "refused": 596, "same": 375, "source": 1102, "supported": 596, "wrong": 457}, "joint:2.0": {"candidate": 551, "correct": 186, "exact": 180, "n": 1147, "native": 1083, "refused": 596, "same": 6, "source": 1102, "supported": 596, "wrong": 365}}
