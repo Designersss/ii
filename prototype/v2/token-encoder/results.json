@@ -1,0 +1,498 @@
+{
+  "calibration": {
+    "SNLI": {
+      "sparse": {
+        "n": 1200,
+        "accepted": 1200,
+        "correct": 811,
+        "wrong": 389,
+        "refused": 0
+      },
+      "neural": {
+        "nli": {
+          "n": 1200,
+          "accepted": 1200,
+          "correct": 771,
+          "wrong": 429,
+          "refused": 0
+        }
+      },
+      "blend_grid": [
+        [
+          811,
+          "sparse",
+          0.0
+        ],
+        [
+          833,
+          "nli",
+          0.25
+        ],
+        [
+          832,
+          "nli",
+          0.5
+        ],
+        [
+          822,
+          "nli",
+          1.0
+        ],
+        [
+          801,
+          "nli",
+          2.0
+        ]
+      ],
+      "selected": [
+        833,
+        "nli",
+        0.25
+      ],
+      "gate": {
+        "threshold": 0.5,
+        "n": 1200,
+        "accepted": 906,
+        "correct": 700,
+        "wrong": 206,
+        "refused": 294
+      },
+      "sparse_gate": {
+        "threshold": 0.5,
+        "n": 1200,
+        "accepted": 807,
+        "correct": 633,
+        "wrong": 174,
+        "refused": 393
+      }
+    },
+    "BoolQ": {
+      "sparse": {
+        "n": 1193,
+        "accepted": 1193,
+        "correct": 796,
+        "wrong": 397,
+        "refused": 0
+      },
+      "neural": {
+        "direct": {
+          "n": 1193,
+          "accepted": 1193,
+          "correct": 703,
+          "wrong": 490,
+          "refused": 0
+        },
+        "direct-early": {
+          "n": 1193,
+          "accepted": 1193,
+          "correct": 785,
+          "wrong": 408,
+          "refused": 0
+        },
+        "transfer": {
+          "n": 1193,
+          "accepted": 1193,
+          "correct": 733,
+          "wrong": 460,
+          "refused": 0
+        },
+        "transfer-early": {
+          "n": 1193,
+          "accepted": 1193,
+          "correct": 779,
+          "wrong": 414,
+          "refused": 0
+        }
+      },
+      "blend_grid": [
+        [
+          796,
+          "sparse",
+          0.0
+        ],
+        [
+          766,
+          "direct",
+          0.25
+        ],
+        [
+          740,
+          "direct",
+          0.5
+        ],
+        [
+          724,
+          "direct",
+          1.0
+        ],
+        [
+          716,
+          "direct",
+          2.0
+        ],
+        [
+          800,
+          "direct-early",
+          0.25
+        ],
+        [
+          805,
+          "direct-early",
+          0.5
+        ],
+        [
+          803,
+          "direct-early",
+          1.0
+        ],
+        [
+          793,
+          "direct-early",
+          2.0
+        ],
+        [
+          793,
+          "transfer",
+          0.25
+        ],
+        [
+          780,
+          "transfer",
+          0.5
+        ],
+        [
+          759,
+          "transfer",
+          1.0
+        ],
+        [
+          742,
+          "transfer",
+          2.0
+        ],
+        [
+          800,
+          "transfer-early",
+          0.25
+        ],
+        [
+          800,
+          "transfer-early",
+          0.5
+        ],
+        [
+          810,
+          "transfer-early",
+          1.0
+        ],
+        [
+          798,
+          "transfer-early",
+          2.0
+        ]
+      ],
+      "selected": [
+        810,
+        "transfer-early",
+        1.0
+      ],
+      "gate": {
+        "threshold": 1.5,
+        "n": 1193,
+        "accepted": 478,
+        "correct": 369,
+        "wrong": 109,
+        "refused": 715
+      },
+      "sparse_gate": {
+        "threshold": 0.75,
+        "n": 1193,
+        "accepted": 589,
+        "correct": 444,
+        "wrong": 145,
+        "refused": 604
+      }
+    }
+  },
+  "heldout": {
+    "SNLI": {
+      "sparse": {
+        "all": {
+          "n": 1200,
+          "accepted": 1200,
+          "correct": 845,
+          "wrong": 355,
+          "refused": 0
+        },
+        "record_digest": "f4227d60d01ed865bfa2535124e5d51f8aa7d691e83ea5b2494c50fdf34f6136",
+        "paired_vs_sparse": {
+          "gains": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "gate": {
+          "n": 1200,
+          "accepted": 829,
+          "correct": 673,
+          "wrong": 156,
+          "refused": 371
+        }
+      },
+      "nli": {
+        "all": {
+          "n": 1200,
+          "accepted": 1200,
+          "correct": 779,
+          "wrong": 421,
+          "refused": 0
+        },
+        "record_digest": "0d29664c8a6a8cf4431b1b0941dba3d1455624bc8593fc05abdf53d92e2a065c",
+        "paired_vs_sparse": {
+          "gains": 122,
+          "losses": 188,
+          "p": 0.00021181821274061778
+        }
+      },
+      "selected": {
+        "all": {
+          "n": 1200,
+          "accepted": 1200,
+          "correct": 857,
+          "wrong": 343,
+          "refused": 0
+        },
+        "record_digest": "4d30e43f3a979c4ead96df6227c967a0f2ab5be03af0c1a5ca9a6076f9000c51",
+        "paired_vs_sparse": {
+          "gains": 49,
+          "losses": 37,
+          "p": 0.23537986221105522
+        },
+        "gate": {
+          "n": 1200,
+          "accepted": 906,
+          "correct": 718,
+          "wrong": 188,
+          "refused": 294
+        },
+        "rotated_passage": {
+          "n": 1200,
+          "accepted": 1200,
+          "correct": 631,
+          "wrong": 569,
+          "refused": 0
+        },
+        "changed_predictions": 463
+      },
+      "majority": {
+        "correct": 410,
+        "n": 1200,
+        "note": "hindsight majority label upper bound for constant classifier"
+      }
+    },
+    "BoolQ": {
+      "sparse": {
+        "all": {
+          "n": 600,
+          "accepted": 600,
+          "correct": 395,
+          "wrong": 205,
+          "refused": 0
+        },
+        "record_digest": "16e33d51c2f3639deda950d61e01cc373442d0549c71b5328c7da2934ea6aa55",
+        "paired_vs_sparse": {
+          "gains": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "gate": {
+          "n": 600,
+          "accepted": 300,
+          "correct": 229,
+          "wrong": 71,
+          "refused": 300
+        }
+      },
+      "direct": {
+        "all": {
+          "n": 600,
+          "accepted": 600,
+          "correct": 368,
+          "wrong": 232,
+          "refused": 0
+        },
+        "record_digest": "b4d0b2426547883558b892cfe99766acb4599f5884aaef081f1edf000f4bdeec",
+        "paired_vs_sparse": {
+          "gains": 70,
+          "losses": 97,
+          "p": 0.0439023853580117
+        }
+      },
+      "direct-early": {
+        "all": {
+          "n": 600,
+          "accepted": 600,
+          "correct": 397,
+          "wrong": 203,
+          "refused": 0
+        },
+        "record_digest": "ddae55ddc4c3d809b7e79432bb935f58788b7a0a5e02cf00f496df9fb803f221",
+        "paired_vs_sparse": {
+          "gains": 61,
+          "losses": 59,
+          "p": 0.9273150210898833
+        }
+      },
+      "transfer": {
+        "all": {
+          "n": 600,
+          "accepted": 600,
+          "correct": 374,
+          "wrong": 226,
+          "refused": 0
+        },
+        "record_digest": "1e8c130c897254f46e631325fc40353dd2cf29d5938ac86e100512c60daa2c85",
+        "paired_vs_sparse": {
+          "gains": 67,
+          "losses": 88,
+          "p": 0.10787772038387636
+        }
+      },
+      "transfer-early": {
+        "all": {
+          "n": 600,
+          "accepted": 600,
+          "correct": 388,
+          "wrong": 212,
+          "refused": 0
+        },
+        "record_digest": "ebd92f82b324921e752efec365a0933dc030bc968c75d6f045caec4117caf122",
+        "paired_vs_sparse": {
+          "gains": 54,
+          "losses": 61,
+          "p": 0.5760121204363974
+        }
+      },
+      "selected": {
+        "all": {
+          "n": 600,
+          "accepted": 600,
+          "correct": 397,
+          "wrong": 203,
+          "refused": 0
+        },
+        "record_digest": "fa44c25f49c2720962bafc383b02440652e539203eaf37d16393dafbfea9fd26",
+        "paired_vs_sparse": {
+          "gains": 33,
+          "losses": 31,
+          "p": 0.9006532462520331
+        },
+        "gate": {
+          "n": 600,
+          "accepted": 271,
+          "correct": 211,
+          "wrong": 60,
+          "refused": 329
+        },
+        "rotated_passage": {
+          "n": 600,
+          "accepted": 600,
+          "correct": 366,
+          "wrong": 234,
+          "refused": 0
+        },
+        "changed_predictions": 147
+      },
+      "majority": {
+        "correct": 385,
+        "n": 600,
+        "note": "hindsight majority label upper bound for constant classifier"
+      }
+    }
+  },
+  "weights": {
+    "nli": {
+      "sha256": "4b3f67b1f227b2d245fc85adda7603b53b92d5a29d54677656e894be790f7b1e",
+      "file_bytes": 805006,
+      "array_bytes": 803340
+    },
+    "direct": {
+      "sha256": "d26f06060141832315550b68edd16ab8f42d4a5e692d9735accce47cc4e6eb43",
+      "file_bytes": 804810,
+      "array_bytes": 803144
+    },
+    "direct-early": {
+      "sha256": "bd9766373ae70c1a0d58430ef8dfd2a724e1e9b21e207f38a08e4b5469c7ab9b",
+      "file_bytes": 804810,
+      "array_bytes": 803144
+    },
+    "transfer": {
+      "sha256": "c5b1af2bf9975393b8352f5ad795c60f72e280f9bd43b910757be676a0bdd2cb",
+      "file_bytes": 804810,
+      "array_bytes": 803144
+    },
+    "transfer-early": {
+      "sha256": "d328bbe43b0472227ec4a24e2cd3e80adc42c5c9d06ae860704088b3a3bb98e0",
+      "file_bytes": 804810,
+      "array_bytes": 803144
+    }
+  },
+  "gradient_controls": [
+    [
+      "E",
+      0.036209821701049805,
+      0.036211054772138596
+    ],
+    [
+      "C",
+      -0.00762939453125,
+      -0.007628493942320347
+    ],
+    [
+      "cb",
+      -0.06836652755737305,
+      -0.06837360560894012
+    ],
+    [
+      "G",
+      0.005602836608886719,
+      0.00560199748724699
+    ],
+    [
+      "gb",
+      0.07295608520507812,
+      0.07293763756752014
+    ],
+    [
+      "H",
+      -0.016987323760986328,
+      -0.016976557672023773
+    ],
+    [
+      "hb",
+      -0.20039081573486328,
+      -0.20037251710891724
+    ]
+  ],
+  "repeat_training": {
+    "nli": true,
+    "direct": true,
+    "transfer": true
+  },
+  "latency_ms": {
+    "sparse": {
+      "n": 100,
+      "p50": 0.2295085,
+      "p95": 0.30445094999999994
+    },
+    "neural_early": {
+      "n": 100,
+      "p50": 0.32690149999999996,
+      "p95": 0.39958944999999996
+    },
+    "selected": {
+      "n": 100,
+      "p50": 0.5525059999999999,
+      "p95": 0.7005985
+    }
+  }
+}
