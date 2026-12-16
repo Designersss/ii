@@ -1,0 +1,56 @@
+{
+  "native_regression": {
+    "n": 286,
+    "parity": 286,
+    "correct": 268
+  },
+  "reports": {
+    "n": 100,
+    "numeric": 49,
+    "candidate": 39,
+    "correct": 6,
+    "frozen_oracle": 11,
+    "dynamic_oracle": 13,
+    "composed_oracle": 12,
+    "union_oracle": 18
+  },
+  "controls": {
+    "gate_requests": 5,
+    "scope_digest_and_repeat": 2,
+    "invalid_inputs": 6
+  },
+  "raw_regression": {
+    "GSM8K-test": {
+      "n": 1319,
+      "parity": 1319,
+      "candidate": 1169,
+      "correct": 48
+    },
+    "SVAMP": {
+      "n": 1000,
+      "parity": 1000,
+      "candidate": 1000,
+      "correct": 31
+    }
+  },
+  "fresh_uid_digest": "27fbe475630db2dae2e4e6117fd3654926867985f6494428df388a473327499c",
+  "report_counters": {
+    "text_requests": 386,
+    "report_requests": 100,
+    "word_attempts": 16,
+    "candidate_executions": 1984,
+    "dynamic_retrieval_requests": 2884,
+    "dynamic_register_requests": 215,
+    "composition_expansions": 15444,
+    "source_checks": 4031,
+    "register_checks": 2429
+  },
+  "delegation": {
+    "delegated": 22,
+    "inline": 52
+  },
+  "report_digest": "5b516034e5f92de1a246602cf80675bca585cdb807ea44ade1d536020dc95516",
+  "frozen_predictor_parity": 100,
+  "serial_ubsan_report_parity": 100,
+  "wall_s": 30.20811239897739
+}
