@@ -1,0 +1,480 @@
+{
+  "calibration": {
+    "sparse": {
+      "n": 1200,
+      "correct": 811,
+      "pred_counts": [
+        378,
+        405,
+        417
+      ]
+    },
+    "selection": {
+      "syntax": {
+        "grid": [
+          [
+            811,
+            0.0
+          ],
+          [
+            811,
+            0.25
+          ],
+          [
+            805,
+            0.5
+          ],
+          [
+            796,
+            1.0
+          ],
+          [
+            786,
+            2.0
+          ]
+        ],
+        "alpha": 0.0,
+        "role_only": {
+          "n": 1200,
+          "correct": 533,
+          "pred_counts": [
+            536,
+            153,
+            511
+          ]
+        }
+      },
+      "events": {
+        "grid": [
+          [
+            811,
+            0.0
+          ],
+          [
+            811,
+            0.25
+          ],
+          [
+            805,
+            0.5
+          ],
+          [
+            798,
+            1.0
+          ],
+          [
+            777,
+            2.0
+          ]
+        ],
+        "alpha": 0.0,
+        "role_only": {
+          "n": 1200,
+          "correct": 556,
+          "pred_counts": [
+            493,
+            187,
+            520
+          ]
+        }
+      }
+    }
+  },
+  "groups": {
+    "regression": {
+      "metrics": {
+        "sparse": {
+          "n": 1200,
+          "correct": 845,
+          "pred_counts": [
+            386,
+            375,
+            439
+          ],
+          "gains": 0,
+          "losses": 0,
+          "digest": "1cd9673e4056d388474877be30448b87a4e940da5f1798ee1c33b38c2cd171a2"
+        },
+        "context-blend": {
+          "n": 1200,
+          "correct": 857,
+          "pred_counts": [
+            408,
+            382,
+            410
+          ],
+          "gains": 49,
+          "losses": 37,
+          "digest": "7866f7f364a510a85e435dccb792bdd724a3c07832092c71b478f00f4c060970"
+        },
+        "syntax-only": {
+          "n": 1200,
+          "correct": 550,
+          "pred_counts": [
+            549,
+            135,
+            516
+          ],
+          "gains": 114,
+          "losses": 409,
+          "digest": "fd7d2ede9c374d70bfcc2108557069e3a0d19d75a5f23fd9c6970193292940ce"
+        },
+        "syntax-blend": {
+          "n": 1200,
+          "correct": 845,
+          "pred_counts": [
+            386,
+            375,
+            439
+          ],
+          "gains": 0,
+          "losses": 0,
+          "digest": "1cd9673e4056d388474877be30448b87a4e940da5f1798ee1c33b38c2cd171a2"
+        },
+        "events-only": {
+          "n": 1200,
+          "correct": 568,
+          "pred_counts": [
+            487,
+            183,
+            530
+          ],
+          "gains": 114,
+          "losses": 391,
+          "digest": "8382be244ed8cf0eeda2330a24cb29b3e85c7520fabbbe6bcc929ebf1ae9a464"
+        },
+        "events-blend": {
+          "n": 1200,
+          "correct": 845,
+          "pred_counts": [
+            386,
+            375,
+            439
+          ],
+          "gains": 0,
+          "losses": 0,
+          "digest": "1cd9673e4056d388474877be30448b87a4e940da5f1798ee1c33b38c2cd171a2"
+        }
+      },
+      "swap_flags": {
+        "syntax": {
+          "n": 2,
+          "gold_nonentailment": 1
+        },
+        "events": {
+          "n": 2,
+          "gold_nonentailment": 1
+        }
+      }
+    },
+    "hans": {
+      "metrics": {
+        "sparse": {
+          "n": 600,
+          "correct": 322,
+          "pred_counts": [
+            600,
+            0
+          ],
+          "gains": 0,
+          "losses": 0,
+          "digest": "a0ee989ed2a0a2e3626520afa4032e06144865c8c8f6357293c9f4cd2069eaf2",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 106
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 122
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 0
+          }
+        },
+        "context-blend": {
+          "n": 600,
+          "correct": 322,
+          "pred_counts": [
+            600,
+            0
+          ],
+          "gains": 0,
+          "losses": 0,
+          "digest": "a0ee989ed2a0a2e3626520afa4032e06144865c8c8f6357293c9f4cd2069eaf2",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 106
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 122
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 0
+          }
+        },
+        "syntax-only": {
+          "n": 600,
+          "correct": 324,
+          "pred_counts": [
+            598,
+            2
+          ],
+          "gains": 2,
+          "losses": 0,
+          "digest": "936e514111a9c4cbb0f50cd3b31345167a5329a296fb9b81d13e35a2f1cea1f7",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 106
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 124
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 0
+          }
+        },
+        "syntax-blend": {
+          "n": 600,
+          "correct": 322,
+          "pred_counts": [
+            600,
+            0
+          ],
+          "gains": 0,
+          "losses": 0,
+          "digest": "a0ee989ed2a0a2e3626520afa4032e06144865c8c8f6357293c9f4cd2069eaf2",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 106
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 122
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 0
+          }
+        },
+        "events-only": {
+          "n": 600,
+          "correct": 324,
+          "pred_counts": [
+            598,
+            2
+          ],
+          "gains": 2,
+          "losses": 0,
+          "digest": "936e514111a9c4cbb0f50cd3b31345167a5329a296fb9b81d13e35a2f1cea1f7",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 106
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 124
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 0
+          }
+        },
+        "events-blend": {
+          "n": 600,
+          "correct": 322,
+          "pred_counts": [
+            600,
+            0
+          ],
+          "gains": 0,
+          "losses": 0,
+          "digest": "a0ee989ed2a0a2e3626520afa4032e06144865c8c8f6357293c9f4cd2069eaf2",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 106
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 122
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 0
+          }
+        },
+        "syntax-swap-veto": {
+          "n": 600,
+          "correct": 366,
+          "pred_counts": [
+            556,
+            44
+          ],
+          "gains": 44,
+          "losses": 0,
+          "digest": "283180e6ccea2aa8e812e4db05c38bd88e8da148dde1b3703228b28d4a78ee34",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 150
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 122
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 17
+          }
+        },
+        "context-syntax-swap-veto": {
+          "n": 600,
+          "correct": 366,
+          "pred_counts": [
+            556,
+            44
+          ],
+          "gains": 44,
+          "losses": 0,
+          "digest": "283180e6ccea2aa8e812e4db05c38bd88e8da148dde1b3703228b28d4a78ee34",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 150
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 122
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 17
+          }
+        },
+        "events-swap-veto": {
+          "n": 600,
+          "correct": 354,
+          "pred_counts": [
+            568,
+            32
+          ],
+          "gains": 32,
+          "losses": 0,
+          "digest": "b0dbd962a2031deb0bc0b00b7513ac18b7f8531aed9da27822743583ba95a726",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 138
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 122
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 13
+          }
+        },
+        "context-events-swap-veto": {
+          "n": 600,
+          "correct": 354,
+          "pred_counts": [
+            568,
+            32
+          ],
+          "gains": 32,
+          "losses": 0,
+          "digest": "b0dbd962a2031deb0bc0b00b7513ac18b7f8531aed9da27822743583ba95a726",
+          "by_heuristic": {
+            "constituent": {
+              "n": 184,
+              "correct": 94
+            },
+            "lexical_overlap": {
+              "n": 207,
+              "correct": 138
+            },
+            "subsequence": {
+              "n": 209,
+              "correct": 122
+            }
+          },
+          "subject_object_swap": {
+            "n": 17,
+            "correct": 13
+          }
+        }
+      },
+      "swap_flags": {
+        "syntax": {
+          "n": 44,
+          "gold_nonentailment": 44
+        },
+        "events": {
+          "n": 32,
+          "gold_nonentailment": 32
+        }
+      }
+    }
+  },
+  "weights": {
+    "syntax": "ff3ccb910d0d670140f97bd3bc5bd0c50bcd7fa5cf2615e865dc15e784df5928",
+    "events": "93a9173367d7757562bdec1882a12dd91f14161af62e8710e29befbc4b2dc1bd"
+  },
+  "controls": 3
+}
