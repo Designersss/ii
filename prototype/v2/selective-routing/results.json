@@ -1,0 +1,934 @@
+{
+  "controls": 6,
+  "target_precision": 0.75,
+  "groups": {
+    "snli": {
+      "sparse-all": {
+        "n": 1200,
+        "accepted": 1200,
+        "correct": 844,
+        "wrong": 356,
+        "refused": 0,
+        "precision": 0.7033333333333334,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "digest": "75b9ee58bac7118bf1677552499a9f583bf6ce9444f9f859e402e0c39d06c0bb",
+        "slices": {
+          "multi-verb": {
+            "n": 571,
+            "accepted": 571,
+            "correct": 412,
+            "wrong": 159,
+            "refused": 0,
+            "precision": 0.7215411558669002,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 102,
+            "accepted": 102,
+            "correct": 97,
+            "wrong": 5,
+            "refused": 0,
+            "precision": 0.9509803921568627,
+            "context_calls": 0,
+            "parse_calls": 0
+          }
+        }
+      },
+      "context-all": {
+        "n": 1200,
+        "accepted": 1200,
+        "correct": 853,
+        "wrong": 347,
+        "refused": 0,
+        "precision": 0.7108333333333333,
+        "context_calls": 1200,
+        "parse_calls": 0,
+        "digest": "8ec00bc3d98134c7e854383da7da8bc10c92d48517c5c36a3543f96a0df3af76",
+        "slices": {
+          "multi-verb": {
+            "n": 571,
+            "accepted": 571,
+            "correct": 410,
+            "wrong": 161,
+            "refused": 0,
+            "precision": 0.7180385288966725,
+            "context_calls": 571,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 102,
+            "accepted": 102,
+            "correct": 97,
+            "wrong": 5,
+            "refused": 0,
+            "precision": 0.9509803921568627,
+            "context_calls": 102,
+            "parse_calls": 0
+          }
+        }
+      },
+      "context-guard": {
+        "n": 1200,
+        "accepted": 1200,
+        "correct": 853,
+        "wrong": 347,
+        "refused": 0,
+        "precision": 0.7108333333333333,
+        "context_calls": 1200,
+        "parse_calls": 423,
+        "digest": "8ec00bc3d98134c7e854383da7da8bc10c92d48517c5c36a3543f96a0df3af76",
+        "slices": {
+          "multi-verb": {
+            "n": 571,
+            "accepted": 571,
+            "correct": 410,
+            "wrong": 161,
+            "refused": 0,
+            "precision": 0.7180385288966725,
+            "context_calls": 571,
+            "parse_calls": 195
+          },
+          "overlap": {
+            "n": 102,
+            "accepted": 102,
+            "correct": 97,
+            "wrong": 5,
+            "refused": 0,
+            "precision": 0.9509803921568627,
+            "context_calls": 102,
+            "parse_calls": 102
+          }
+        }
+      },
+      "sparse-selected": {
+        "n": 1200,
+        "accepted": 830,
+        "correct": 660,
+        "wrong": 170,
+        "refused": 370,
+        "precision": 0.7951807228915663,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "digest": "36895f7521b6c4e835453746cea6f9ccb4de94a34613fefa4b49f0fae3623b7e",
+        "slices": {
+          "multi-verb": {
+            "n": 571,
+            "accepted": 392,
+            "correct": 316,
+            "wrong": 76,
+            "refused": 179,
+            "precision": 0.8061224489795918,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 102,
+            "accepted": 101,
+            "correct": 96,
+            "wrong": 5,
+            "refused": 1,
+            "precision": 0.9504950495049505,
+            "context_calls": 0,
+            "parse_calls": 0
+          }
+        }
+      },
+      "context-selected": {
+        "n": 1200,
+        "accepted": 932,
+        "correct": 729,
+        "wrong": 203,
+        "refused": 268,
+        "precision": 0.7821888412017167,
+        "context_calls": 1200,
+        "parse_calls": 0,
+        "digest": "2dee6f09abf5cc9adb52a46513f1271e1a49e838108dfcdbeeb82db837c93754",
+        "slices": {
+          "multi-verb": {
+            "n": 571,
+            "accepted": 445,
+            "correct": 349,
+            "wrong": 96,
+            "refused": 126,
+            "precision": 0.7842696629213484,
+            "context_calls": 571,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 102,
+            "accepted": 101,
+            "correct": 96,
+            "wrong": 5,
+            "refused": 1,
+            "precision": 0.9504950495049505,
+            "context_calls": 102,
+            "parse_calls": 0
+          }
+        }
+      },
+      "full-guard-selected": {
+        "n": 1200,
+        "accepted": 932,
+        "correct": 729,
+        "wrong": 203,
+        "refused": 268,
+        "precision": 0.7821888412017167,
+        "context_calls": 1200,
+        "parse_calls": 348,
+        "digest": "2dee6f09abf5cc9adb52a46513f1271e1a49e838108dfcdbeeb82db837c93754",
+        "slices": {
+          "multi-verb": {
+            "n": 571,
+            "accepted": 445,
+            "correct": 349,
+            "wrong": 96,
+            "refused": 126,
+            "precision": 0.7842696629213484,
+            "context_calls": 571,
+            "parse_calls": 164
+          },
+          "overlap": {
+            "n": 102,
+            "accepted": 101,
+            "correct": 96,
+            "wrong": 5,
+            "refused": 1,
+            "precision": 0.9504950495049505,
+            "context_calls": 102,
+            "parse_calls": 101
+          }
+        }
+      },
+      "router-selected": {
+        "n": 1200,
+        "accepted": 977,
+        "correct": 747,
+        "wrong": 230,
+        "refused": 223,
+        "precision": 0.7645854657113613,
+        "context_calls": 370,
+        "parse_calls": 0,
+        "digest": "c24ca2b9a02dd07eda79dc4cc16d5f2d263268e8ebd7cc5c5cc534d9b070e134",
+        "slices": {
+          "multi-verb": {
+            "n": 571,
+            "accepted": 471,
+            "correct": 359,
+            "wrong": 112,
+            "refused": 100,
+            "precision": 0.7622080679405521,
+            "context_calls": 179,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 102,
+            "accepted": 101,
+            "correct": 96,
+            "wrong": 5,
+            "refused": 1,
+            "precision": 0.9504950495049505,
+            "context_calls": 1,
+            "parse_calls": 0
+          }
+        }
+      }
+    },
+    "hans": {
+      "sparse-all": {
+        "n": 2400,
+        "accepted": 2400,
+        "correct": 1215,
+        "wrong": 1185,
+        "refused": 0,
+        "precision": 0.50625,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "digest": "e9a15a094703faaea3fdf53af7e04da21717008ab4bb228799712b2fced03c65",
+        "slices": {
+          "lexical_overlap": {
+            "n": 785,
+            "accepted": 785,
+            "correct": 418,
+            "wrong": 367,
+            "refused": 0,
+            "precision": 0.532484076433121,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subsequence": {
+            "n": 787,
+            "accepted": 787,
+            "correct": 405,
+            "wrong": 382,
+            "refused": 0,
+            "precision": 0.5146124523506989,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "constituent": {
+            "n": 828,
+            "accepted": 828,
+            "correct": 392,
+            "wrong": 436,
+            "refused": 0,
+            "precision": 0.47342995169082125,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subject-object-swap": {
+            "n": 84,
+            "accepted": 84,
+            "correct": 0,
+            "wrong": 84,
+            "refused": 0,
+            "precision": 0.0,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "multi-verb": {
+            "n": 1300,
+            "accepted": 1300,
+            "correct": 561,
+            "wrong": 739,
+            "refused": 0,
+            "precision": 0.43153846153846154,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 2400,
+            "accepted": 2400,
+            "correct": 1215,
+            "wrong": 1185,
+            "refused": 0,
+            "precision": 0.50625,
+            "context_calls": 0,
+            "parse_calls": 0
+          }
+        }
+      },
+      "context-all": {
+        "n": 2400,
+        "accepted": 2400,
+        "correct": 1215,
+        "wrong": 1185,
+        "refused": 0,
+        "precision": 0.50625,
+        "context_calls": 2400,
+        "parse_calls": 0,
+        "digest": "e9a15a094703faaea3fdf53af7e04da21717008ab4bb228799712b2fced03c65",
+        "slices": {
+          "lexical_overlap": {
+            "n": 785,
+            "accepted": 785,
+            "correct": 418,
+            "wrong": 367,
+            "refused": 0,
+            "precision": 0.532484076433121,
+            "context_calls": 785,
+            "parse_calls": 0
+          },
+          "subsequence": {
+            "n": 787,
+            "accepted": 787,
+            "correct": 405,
+            "wrong": 382,
+            "refused": 0,
+            "precision": 0.5146124523506989,
+            "context_calls": 787,
+            "parse_calls": 0
+          },
+          "constituent": {
+            "n": 828,
+            "accepted": 828,
+            "correct": 392,
+            "wrong": 436,
+            "refused": 0,
+            "precision": 0.47342995169082125,
+            "context_calls": 828,
+            "parse_calls": 0
+          },
+          "subject-object-swap": {
+            "n": 84,
+            "accepted": 84,
+            "correct": 0,
+            "wrong": 84,
+            "refused": 0,
+            "precision": 0.0,
+            "context_calls": 84,
+            "parse_calls": 0
+          },
+          "multi-verb": {
+            "n": 1300,
+            "accepted": 1300,
+            "correct": 561,
+            "wrong": 739,
+            "refused": 0,
+            "precision": 0.43153846153846154,
+            "context_calls": 1300,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 2400,
+            "accepted": 2400,
+            "correct": 1215,
+            "wrong": 1185,
+            "refused": 0,
+            "precision": 0.50625,
+            "context_calls": 2400,
+            "parse_calls": 0
+          }
+        }
+      },
+      "context-guard": {
+        "n": 2400,
+        "accepted": 2206,
+        "correct": 1215,
+        "wrong": 991,
+        "refused": 194,
+        "precision": 0.5507706255666365,
+        "context_calls": 2400,
+        "parse_calls": 2400,
+        "digest": "b613dcec3262adbdb859abdfdb709d5e24beb31a6336fefa178a87b155c0073a",
+        "slices": {
+          "lexical_overlap": {
+            "n": 785,
+            "accepted": 591,
+            "correct": 418,
+            "wrong": 173,
+            "refused": 194,
+            "precision": 0.7072758037225042,
+            "context_calls": 785,
+            "parse_calls": 785
+          },
+          "subsequence": {
+            "n": 787,
+            "accepted": 787,
+            "correct": 405,
+            "wrong": 382,
+            "refused": 0,
+            "precision": 0.5146124523506989,
+            "context_calls": 787,
+            "parse_calls": 787
+          },
+          "constituent": {
+            "n": 828,
+            "accepted": 828,
+            "correct": 392,
+            "wrong": 436,
+            "refused": 0,
+            "precision": 0.47342995169082125,
+            "context_calls": 828,
+            "parse_calls": 828
+          },
+          "subject-object-swap": {
+            "n": 84,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 84,
+            "precision": null,
+            "context_calls": 84,
+            "parse_calls": 84
+          },
+          "multi-verb": {
+            "n": 1300,
+            "accepted": 1282,
+            "correct": 561,
+            "wrong": 721,
+            "refused": 18,
+            "precision": 0.437597503900156,
+            "context_calls": 1300,
+            "parse_calls": 1300
+          },
+          "overlap": {
+            "n": 2400,
+            "accepted": 2206,
+            "correct": 1215,
+            "wrong": 991,
+            "refused": 194,
+            "precision": 0.5507706255666365,
+            "context_calls": 2400,
+            "parse_calls": 2400
+          }
+        }
+      },
+      "sparse-selected": {
+        "n": 2400,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "refused": 2400,
+        "precision": null,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "digest": "5226694256f8efee51c8057365e3dc58c5f386f65e3d3dadab7b37a660feeed3",
+        "slices": {
+          "lexical_overlap": {
+            "n": 785,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 785,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subsequence": {
+            "n": 787,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 787,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "constituent": {
+            "n": 828,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 828,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subject-object-swap": {
+            "n": 84,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 84,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "multi-verb": {
+            "n": 1300,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 1300,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 2400,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 2400,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          }
+        }
+      },
+      "context-selected": {
+        "n": 2400,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "refused": 2400,
+        "precision": null,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "digest": "5226694256f8efee51c8057365e3dc58c5f386f65e3d3dadab7b37a660feeed3",
+        "slices": {
+          "lexical_overlap": {
+            "n": 785,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 785,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subsequence": {
+            "n": 787,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 787,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "constituent": {
+            "n": 828,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 828,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subject-object-swap": {
+            "n": 84,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 84,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "multi-verb": {
+            "n": 1300,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 1300,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 2400,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 2400,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          }
+        }
+      },
+      "full-guard-selected": {
+        "n": 2400,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "refused": 2400,
+        "precision": null,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "digest": "5226694256f8efee51c8057365e3dc58c5f386f65e3d3dadab7b37a660feeed3",
+        "slices": {
+          "lexical_overlap": {
+            "n": 785,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 785,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subsequence": {
+            "n": 787,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 787,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "constituent": {
+            "n": 828,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 828,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subject-object-swap": {
+            "n": 84,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 84,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "multi-verb": {
+            "n": 1300,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 1300,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 2400,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 2400,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          }
+        }
+      },
+      "router-selected": {
+        "n": 2400,
+        "accepted": 0,
+        "correct": 0,
+        "wrong": 0,
+        "refused": 2400,
+        "precision": null,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "digest": "5226694256f8efee51c8057365e3dc58c5f386f65e3d3dadab7b37a660feeed3",
+        "slices": {
+          "lexical_overlap": {
+            "n": 785,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 785,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subsequence": {
+            "n": 787,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 787,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "constituent": {
+            "n": 828,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 828,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "subject-object-swap": {
+            "n": 84,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 84,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "multi-verb": {
+            "n": 1300,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 1300,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          },
+          "overlap": {
+            "n": 2400,
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "refused": 2400,
+            "precision": null,
+            "context_calls": 0,
+            "parse_calls": 0
+          }
+        }
+      },
+      "context-forced-veto": {
+        "n": 2400,
+        "accepted": 2400,
+        "correct": 1409,
+        "wrong": 991,
+        "refused": 0,
+        "precision": 0.5870833333333333,
+        "context_calls": 2400,
+        "parse_calls": 2400,
+        "slices": {
+          "lexical_overlap": {
+            "n": 785,
+            "accepted": 785,
+            "correct": 612,
+            "wrong": 173,
+            "refused": 0,
+            "precision": 0.7796178343949045,
+            "context_calls": 785,
+            "parse_calls": 785
+          },
+          "subsequence": {
+            "n": 787,
+            "accepted": 787,
+            "correct": 405,
+            "wrong": 382,
+            "refused": 0,
+            "precision": 0.5146124523506989,
+            "context_calls": 787,
+            "parse_calls": 787
+          },
+          "constituent": {
+            "n": 828,
+            "accepted": 828,
+            "correct": 392,
+            "wrong": 436,
+            "refused": 0,
+            "precision": 0.47342995169082125,
+            "context_calls": 828,
+            "parse_calls": 828
+          },
+          "subject-object-swap": {
+            "n": 84,
+            "accepted": 84,
+            "correct": 84,
+            "wrong": 0,
+            "refused": 0,
+            "precision": 1.0,
+            "context_calls": 84,
+            "parse_calls": 84
+          },
+          "multi-verb": {
+            "n": 1300,
+            "accepted": 1300,
+            "correct": 579,
+            "wrong": 721,
+            "refused": 0,
+            "precision": 0.4453846153846154,
+            "context_calls": 1300,
+            "parse_calls": 1300
+          },
+          "overlap": {
+            "n": 2400,
+            "accepted": 2400,
+            "correct": 1409,
+            "wrong": 991,
+            "refused": 0,
+            "precision": 0.5870833333333333,
+            "context_calls": 2400,
+            "parse_calls": 2400
+          }
+        }
+      }
+    }
+  },
+  "selection": {
+    "snli": {
+      "sparse": [
+        [
+          0.0,
+          "none",
+          0.5
+        ],
+        {
+          "n": 1200,
+          "accepted": 807,
+          "correct": 633,
+          "wrong": 174,
+          "refused": 393,
+          "precision": 0.7843866171003717,
+          "context_calls": 0,
+          "parse_calls": 0
+        }
+      ],
+      "context": [
+        [
+          1000000000.0,
+          "none",
+          0.5
+        ],
+        {
+          "n": 1200,
+          "accepted": 906,
+          "correct": 700,
+          "wrong": 206,
+          "refused": 294,
+          "precision": 0.7726269315673289,
+          "context_calls": 1200,
+          "parse_calls": 0
+        }
+      ],
+      "full-guard": [
+        [
+          1000000000.0,
+          "entailment",
+          0.5
+        ],
+        {
+          "n": 1200,
+          "accepted": 905,
+          "correct": 700,
+          "wrong": 205,
+          "refused": 295,
+          "precision": 0.7734806629834254,
+          "context_calls": 1200,
+          "parse_calls": 316
+        }
+      ],
+      "router": [
+        [
+          0.5,
+          "none",
+          0.5
+        ],
+        {
+          "n": 1200,
+          "accepted": 945,
+          "correct": 720,
+          "wrong": 225,
+          "refused": 255,
+          "precision": 0.7619047619047619,
+          "context_calls": 393,
+          "parse_calls": 0
+        }
+      ]
+    },
+    "hans": {
+      "sparse": null,
+      "context": null,
+      "full-guard": null,
+      "router": null
+    }
+  },
+  "snli_at_75pct_coverage": {
+    "sparse": {
+      "n": 1200,
+      "accepted": 900,
+      "correct": 702,
+      "wrong": 198,
+      "refused": 300,
+      "precision": 0.78,
+      "context_calls": 0,
+      "parse_calls": 0
+    },
+    "context": {
+      "n": 1200,
+      "accepted": 900,
+      "correct": 709,
+      "wrong": 191,
+      "refused": 300,
+      "precision": 0.7877777777777778,
+      "context_calls": 1200,
+      "parse_calls": 0
+    },
+    "router": {
+      "n": 1200,
+      "accepted": 900,
+      "correct": 705,
+      "wrong": 195,
+      "refused": 300,
+      "precision": 0.7833333333333333,
+      "context_calls": 370,
+      "parse_calls": 0
+    }
+  }
+}
