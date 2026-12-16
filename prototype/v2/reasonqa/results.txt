@@ -1,0 +1,62 @@
+=== fit ===
+rank fit 2026121604 1 pairs 2400 loss 0.44752
+rank fit 2026121604 2 pairs 2400 loss 0.22504
+rank fit 2026121604 3 pairs 2400 loss 0.16467
+rank fit 2026121604 4 pairs 2400 loss 0.14595
+rank fit 2026121604 5 pairs 2400 loss 0.12448
+rank fit 2026121604 6 pairs 2400 loss 0.11667
+rank fit 2026121604 7 pairs 2400 loss 0.1048
+rank fit 2026121604 8 pairs 2400 loss 0.10957
+=== development ===
+evaluated 1000 25
+evaluated 1000 50
+evaluated 1000 75
+evaluated 1000 100
+old:0.0 {'n': 100, 'sp_row_f1': 54.84523809523802, 'docs': 148, 'doc_gold': 200, 'both': 52, 'sp_tp': 152, 'sp_pred': 300, 'sp_gold': 245, 'sp_em': 5, 'em': 13, 'f1': 17.9, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 61, 'answer_candidate_any': 76, 'answer_candidate_selected': 49, 'bound': 0, 'computed': 0, 'sp_f1': 0.5577981651376147, 'answer_f1': 0.179, 'sp_macro_f1': 0.5484523809523801}
+answer:0.0 {'n': 100, 'sp_row_f1': 54.84523809523802, 'docs': 148, 'doc_gold': 200, 'both': 52, 'sp_tp': 152, 'sp_pred': 300, 'sp_gold': 245, 'sp_em': 5, 'em': 13, 'f1': 17.9, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 61, 'answer_candidate_any': 76, 'answer_candidate_selected': 49, 'bound': 0, 'computed': 0, 'sp_f1': 0.5577981651376147, 'answer_f1': 0.179, 'sp_macro_f1': 0.5484523809523801}
+answer:0.25 {'n': 100, 'sp_row_f1': 54.84523809523802, 'docs': 148, 'doc_gold': 200, 'both': 52, 'sp_tp': 152, 'sp_pred': 300, 'sp_gold': 245, 'sp_em': 5, 'em': 13, 'f1': 16.3, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 58, 'answer_candidate_any': 76, 'answer_candidate_selected': 49, 'bound': 0, 'computed': 0, 'sp_f1': 0.5577981651376147, 'answer_f1': 0.163, 'sp_macro_f1': 0.5484523809523801}
+answer:0.5 {'n': 100, 'sp_row_f1': 54.84523809523802, 'docs': 148, 'doc_gold': 200, 'both': 52, 'sp_tp': 152, 'sp_pred': 300, 'sp_gold': 245, 'sp_em': 5, 'em': 15, 'f1': 18.05, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 57, 'answer_candidate_any': 76, 'answer_candidate_selected': 49, 'bound': 0, 'computed': 0, 'sp_f1': 0.5577981651376147, 'answer_f1': 0.1805, 'sp_macro_f1': 0.5484523809523801}
+answer:1.0 {'n': 100, 'sp_row_f1': 54.84523809523802, 'docs': 148, 'doc_gold': 200, 'both': 52, 'sp_tp': 152, 'sp_pred': 300, 'sp_gold': 245, 'sp_em': 5, 'em': 14, 'f1': 17.55, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 60, 'answer_candidate_any': 76, 'answer_candidate_selected': 49, 'bound': 0, 'computed': 0, 'sp_f1': 0.5577981651376147, 'answer_f1': 0.17550000000000002, 'sp_macro_f1': 0.5484523809523801}
+answer:2.0 {'n': 100, 'sp_row_f1': 54.84523809523802, 'docs': 148, 'doc_gold': 200, 'both': 52, 'sp_tp': 152, 'sp_pred': 300, 'sp_gold': 245, 'sp_em': 5, 'em': 11, 'f1': 14.55, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 62, 'answer_candidate_any': 76, 'answer_candidate_selected': 49, 'bound': 0, 'computed': 0, 'sp_f1': 0.5577981651376147, 'answer_f1': 0.14550000000000002, 'sp_macro_f1': 0.5484523809523801}
+route:0.0 {'n': 100, 'sp_row_f1': 61.407142857142766, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 298, 'sp_gold': 245, 'sp_em': 8, 'em': 13, 'f1': 17.65, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 69, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 0, 'sp_f1': 0.6151012891344383, 'answer_f1': 0.1765, 'sp_macro_f1': 0.6140714285714277}
+route:0.25 {'n': 100, 'sp_row_f1': 61.407142857142766, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 298, 'sp_gold': 245, 'sp_em': 8, 'em': 13, 'f1': 16.55, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 67, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 0, 'sp_f1': 0.6151012891344383, 'answer_f1': 0.1655, 'sp_macro_f1': 0.6140714285714277}
+route:0.5 {'n': 100, 'sp_row_f1': 61.407142857142766, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 298, 'sp_gold': 245, 'sp_em': 8, 'em': 15, 'f1': 18.55, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 65, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 0, 'sp_f1': 0.6151012891344383, 'answer_f1': 0.1855, 'sp_macro_f1': 0.6140714285714277}
+route:1.0 {'n': 100, 'sp_row_f1': 61.407142857142766, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 298, 'sp_gold': 245, 'sp_em': 8, 'em': 14, 'f1': 17.55, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 66, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 0, 'sp_f1': 0.6151012891344383, 'answer_f1': 0.17550000000000002, 'sp_macro_f1': 0.6140714285714277}
+route:2.0 {'n': 100, 'sp_row_f1': 61.407142857142766, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 298, 'sp_gold': 245, 'sp_em': 8, 'em': 11, 'f1': 14.55, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 68, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 0, 'sp_f1': 0.6151012891344383, 'answer_f1': 0.14550000000000002, 'sp_macro_f1': 0.6140714285714277}
+compare:0.0 {'n': 100, 'sp_row_f1': 61.80714285714277, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 296, 'sp_gold': 245, 'sp_em': 10, 'em': 14, 'f1': 18.65, 'answered': 100, 'joint': 3, 'answer_source_valid': 98, 'answer_gold_source': 67, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 2, 'sp_f1': 0.6173752310536045, 'answer_f1': 0.1865, 'sp_macro_f1': 0.6180714285714277}
+compare:0.25 {'n': 100, 'sp_row_f1': 61.80714285714277, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 296, 'sp_gold': 245, 'sp_em': 10, 'em': 14, 'f1': 17.55, 'answered': 100, 'joint': 3, 'answer_source_valid': 98, 'answer_gold_source': 65, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 2, 'sp_f1': 0.6173752310536045, 'answer_f1': 0.17550000000000002, 'sp_macro_f1': 0.6180714285714277}
+compare:0.5 {'n': 100, 'sp_row_f1': 61.80714285714277, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 296, 'sp_gold': 245, 'sp_em': 10, 'em': 16, 'f1': 19.549999999999997, 'answered': 100, 'joint': 3, 'answer_source_valid': 98, 'answer_gold_source': 63, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 2, 'sp_f1': 0.6173752310536045, 'answer_f1': 0.19549999999999998, 'sp_macro_f1': 0.6180714285714277}
+compare:1.0 {'n': 100, 'sp_row_f1': 61.80714285714277, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 296, 'sp_gold': 245, 'sp_em': 10, 'em': 15, 'f1': 19.21666666666667, 'answered': 100, 'joint': 3, 'answer_source_valid': 98, 'answer_gold_source': 64, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 2, 'sp_f1': 0.6173752310536045, 'answer_f1': 0.19216666666666668, 'sp_macro_f1': 0.6180714285714277}
+compare:2.0 {'n': 100, 'sp_row_f1': 61.80714285714277, 'docs': 167, 'doc_gold': 200, 'both': 70, 'sp_tp': 167, 'sp_pred': 296, 'sp_gold': 245, 'sp_em': 10, 'em': 12, 'f1': 16.21666666666667, 'answered': 100, 'joint': 3, 'answer_source_valid': 98, 'answer_gold_source': 66, 'answer_candidate_any': 76, 'answer_candidate_selected': 53, 'bound': 22, 'computed': 2, 'sp_f1': 0.6173752310536045, 'answer_f1': 0.16216666666666668, 'sp_macro_f1': 0.6180714285714277}
+frozen {'mode': 'compare', 'weight': 0.5}
+wall_s 15.946
+dev_rss_kib=183664 wall_s=17.04
+=== heldout ===
+evaluated 1200 25
+evaluated 1200 50
+evaluated 1200 75
+evaluated 1200 100
+old:0.0 {'n': 100, 'sp_row_f1': 52.03809523809519, 'docs': 147, 'doc_gold': 200, 'both': 55, 'sp_tp': 142, 'sp_pred': 299, 'sp_gold': 237, 'sp_em': 7, 'em': 10, 'f1': 12.371428571428572, 'answered': 100, 'joint': 1, 'answer_source_valid': 100, 'answer_gold_source': 59, 'answer_candidate_any': 71, 'answer_candidate_selected': 41, 'bound': 0, 'computed': 0, 'sp_f1': 0.5298507462686567, 'answer_f1': 0.12371428571428572, 'sp_macro_f1': 0.5203809523809518}
+bridge old:0.0 {'n': 77, 'sp_row_f1': 39.77142857142855, 'docs': 115, 'doc_gold': 154, 'both': 45, 'sp_tp': 110, 'sp_pred': 230, 'sp_gold': 187, 'sp_em': 7, 'em': 9, 'f1': 10.8, 'answered': 77, 'joint': 1, 'answer_source_valid': 77, 'answer_gold_source': 41, 'answer_candidate_any': 62, 'answer_candidate_selected': 35, 'bound': 0, 'computed': 0, 'sp_f1': 0.5275779376498801, 'answer_f1': 0.14025974025974028, 'sp_macro_f1': 0.516512059369202}
+comparison old:0.0 {'n': 23, 'sp_row_f1': 12.26666666666667, 'docs': 32, 'doc_gold': 46, 'both': 10, 'sp_tp': 32, 'sp_pred': 69, 'sp_gold': 50, 'sp_em': 0, 'em': 1, 'f1': 1.5714285714285714, 'answered': 23, 'joint': 0, 'answer_source_valid': 23, 'answer_gold_source': 18, 'answer_candidate_any': 9, 'answer_candidate_selected': 6, 'bound': 0, 'computed': 0, 'sp_f1': 0.5378151260504201, 'answer_f1': 0.06832298136645963, 'sp_macro_f1': 0.5333333333333334}
+compare:0.5 {'n': 100, 'sp_row_f1': 55.57142857142851, 'docs': 158, 'doc_gold': 200, 'both': 65, 'sp_tp': 151, 'sp_pred': 299, 'sp_gold': 237, 'sp_em': 8, 'em': 10, 'f1': 12.100000000000001, 'answered': 100, 'joint': 2, 'answer_source_valid': 100, 'answer_gold_source': 63, 'answer_candidate_any': 71, 'answer_candidate_selected': 41, 'bound': 19, 'computed': 0, 'sp_f1': 0.5634328358208955, 'answer_f1': 0.12100000000000001, 'sp_macro_f1': 0.5557142857142852}
+bridge compare:0.5 {'n': 77, 'sp_row_f1': 39.77142857142855, 'docs': 114, 'doc_gold': 154, 'both': 44, 'sp_tp': 110, 'sp_pred': 230, 'sp_gold': 187, 'sp_em': 7, 'em': 9, 'f1': 11.100000000000001, 'answered': 77, 'joint': 1, 'answer_source_valid': 77, 'answer_gold_source': 43, 'answer_candidate_any': 62, 'answer_candidate_selected': 35, 'bound': 3, 'computed': 0, 'sp_f1': 0.5275779376498801, 'answer_f1': 0.14415584415584418, 'sp_macro_f1': 0.516512059369202}
+comparison compare:0.5 {'n': 23, 'sp_row_f1': 15.800000000000002, 'docs': 44, 'doc_gold': 46, 'both': 21, 'sp_tp': 41, 'sp_pred': 69, 'sp_gold': 50, 'sp_em': 1, 'em': 1, 'f1': 1.0, 'answered': 23, 'joint': 1, 'answer_source_valid': 23, 'answer_gold_source': 20, 'answer_candidate_any': 9, 'answer_candidate_selected': 6, 'bound': 16, 'computed': 0, 'sp_f1': 0.6890756302521008, 'answer_f1': 0.043478260869565216, 'sp_macro_f1': 0.6869565217391306}
+wall_s 15.051
+test_rss_kib=181240 wall_s=16.26
+=== reproduction ===
+rank fit 2026121604 7 pairs 2400 loss 0.1048
+rank fit 2026121604 8 pairs 2400 loss 0.10957
+refit_rss_kib=376224 wall_s=1.36
+Model, selections, metrics and operation records reproduced byte-identically from fixed features. Full feature regeneration not repeated.
+12 controls PASS; metric accounting 1800 repeated-configuration rows; no exact normalized question or ID overlap among train/dev/heldout.
+Computed dev 2 correct 1 joint 1; heldout 0 computed. Source value extraction heuristic not a semantic proof.
+New weights file 4224 bytes, plus frozen docqa weights 13012 bytes; no native port.
+dfaafc7e4ad7de945e9bb9522c64a22509c8b96b4c680ef7312530b2ec56a272  answer.npy
+523a1a998557af019a7fa322a51fbd97ecc13c30cdda2b868492a2ea924905a3  selection.json
+25b609cec94bae1d298f5156126d0de6001868d4d11769d8a1fcd940b4b38d1e  metrics-1000.json
+9c9e2834d1c14806c1d390f97104d9f5a2ae6afc7e435bf0803a109d7ad77f7e  metrics-1200.json
+35f656ce05124c0af73c49b728fcd09bc927502e431232d03876b89594a39032  ops-1000.json
+0e40236b38dd4f5970d6d2cf4b47e3bfd8d04feb8136de4e41e401f320d7f382  ops-1200.json
+7e8fb99170c61cdfeea62b8985e4d3ddc503241cbb2b2706d7040258e94f8fdc  features-1000.npz
+c3dfd763b17d481c5e8bbd51eb403726d2433c4a7502552ebc61128def365ed1  features-1100.npz
