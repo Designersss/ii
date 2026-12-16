@@ -1,0 +1,38 @@
+{'questions': 5670, 'operand_rows': 73916, 'positive': 5926, 'supported_targets': 3108}
+classes=6 epoch=1 rows=5670 loss=0.805761 train_acc=0.722928
+classes=6 epoch=2 rows=5670 loss=0.605957 train_acc=0.799647
+classes=6 epoch=3 rows=5670 loss=0.531554 train_acc=0.828042
+classes=6 epoch=4 rows=5670 loss=0.483061 train_acc=0.844797
+classes=6 epoch=5 rows=5670 loss=0.447198 train_acc=0.860494
+classes=6 epoch=6 rows=5670 loss=0.418943 train_acc=0.87478
+classes=2 epoch=1 rows=73916 loss=0.175688 train_acc=0.929298
+classes=2 epoch=2 rows=73916 loss=0.162612 train_acc=0.934371
+classes=2 epoch=3 rows=73916 loss=0.158284 train_acc=0.936333
+classes=2 epoch=4 rows=73916 loss=0.155437 train_acc=0.937551
+classes=2 epoch=5 rows=73916 loss=0.153441 train_acc=0.938552
+classes=2 epoch=6 rows=73916 loss=0.151782 train_acc=0.939418
+cal unfiltered {'n': 581, 'supported_gold': 293, 'accepted': 271, 'correct': 36, 'wrong': 235, 'refused': 310, 'program_exact': 35} checks {'native': 532, 'source': 542}
+gate None no admitted mode
+dev unfiltered {'n': 883, 'supported_gold': 475, 'accepted': 441, 'correct': 86, 'wrong': 355, 'refused': 442, 'program_exact': 82} checks {'native': 875, 'source': 882}
+gate None no admitted mode
+eval_rss_kib=78488 wall_s=4.07
+=== independent audit ===
+{"cal":{"codes":"RRWWWCWRRRRWWRRRRRRWWRRRWRRRWWCCWRRCRWRRRWRRRWWWRWWWRWWWRRRRRRRWCCRWWWWWRRRRWWRRRRWRRRRWRWRWRRRWWWCRWRRWRRRWRCCRRRWWRWRRRWCRWRCRWRRRRRWWWRRRWWWRRRCWRRWWWWWWRRRRWCWWRCWRRRRRWRRWRRRWRRRRWWRRWWRRRWCRRWRWRWRRRWWRWRWWRCWRWWWRCRRCRRWWRRWRRRRWRRWWRWCWRCWWWCRRWWWRWWRWWWRWRWRRRRRRWCWWWWCRRWWRWWWWRCRWRRRRRWWRWRCWWRRRWWWRRWRRRWWRWWRRRCRWWWRWRWRRRRRWWRWRWRRRWWRRWRWWRRWRRRWCRWRRWWRRRWRWRRRWRCWWWWRWRRRRRCRRWRRWWRCRRRWRRWWWRWRRRWWRRRWRWRRWRWRWWWWRWRWRWRRWRRRRRWRWCRRRWCWRWWRRRRWRWRRRRRRRWRRRRWWRWRRWRWWRRRWWRRRRWRRWRRWWRWRRWRRWRCWWWWRWRCRRWRRRRWWRRRRWRWWWRRWWRWWRWRWWRCWRWWRRWWRRWWWRRRRWWWWCW","counts":{"both_gold_source_rows":198,"candidate":271,"correct":36,"n":581,"program_exact":35,"refused":310,"same_values":193,"supported_gold":293,"wrong":235},"sha256":"ded1a876af253b97c7ade9ad8bd60550d74097c2957ad48a1fc5f6c19f3c4e35"},"controls":8,"dev":{"codes":"RRWWRCWWWCRWCWRCRWRRRWWRRRRRWCRWRRCCRRRWRRRWWRWRWRWWRWRCRWCWRWRWRWRRRWRRRWRRRWWRWRWRRRRWRWWRRRRRWCCWRCWWRCRRRWWRWRWWRRWRWWCRRRRWRRWRWRCRRWRRWRRWRCRRWWRRRCWCRWWRRRRRRRWRRRCWRRWRWRWRCCWRCWRWRRWRWWWCWWRWCRRRWWWRRWCRWRWRRRRRRRWRRRWWWWRWWWWRRRRRRRWWRWRRWWWRWWRRCRWCRRRWWRWWRCRWRWRWWWRWWRRRRWRWRRRWWCWRCWWWWWRWRCWWRRRWWWRRRWCWWRWRWRCRCWWRRRRRWRCRWWRWRRWRWCRRWWWWWWRRWWRWWWRWRRWRRWRWWRWWWCWRWRCWRWRWWWRRRWWWWWRRWRWRWRWRRWRWRRCRRWRCRCRWWCRRRWRRWCRRWWRWRRWRRRWRWWCRRRRRCCRWCRRWWRRRRWRWWWRWWRRRCRWRRRRWRRWRRRWRRWWCRWRWCRRRRRRRWWRWRWRWRWWRWRWRRRWRRCWRWWWWCWWWWRCWRRWRCWWRRRRWRWWWRWRWRRRRWWRRRRWRRWRRWCRRWRWWRRWWRWRWWRRRRWWRRCRCWWWRWWRRRRWRRRRRRWRRRCWWWRRRRWRWCCWWRRRRCWRCRWRWRCRWWWRWWCWRRWRWRWRRRRCRWWRWRCCRCRCRRRWWRWWWRWRRRRWRRWWWRRWWRWWRCRRRWRWRRWCRCCRWWWWCRWRWRCRRRRWWRWWRRCWRWWWWRRRRWRWWWRRRRWRRWRWRRRWWRRRRWRCCWRRWCWCWCWRWWWRCRRRRRWWWRWCWRWWRRRWWRWRWWWRRWRRWRWWRRWWWRWCRRCRWWWRWRWRWRWWCRRW","counts":{"both_gold_source_rows":329,"candidate":441,"correct":86,"n":883,"program_exact":82,"refused":442,"same_values":282,"supported_gold":475,"wrong":355},"sha256":"5f92b6e4b9e8a4f16b1fbe29090e0ffc0005986f9094e93dae33848e79026bf6"},"exact_question_overlap":[8,17,1],"source_checks":1424}
+=== reproduction ===
+classes=2 epoch=5 rows=73916 loss=0.153441 train_acc=0.938552
+classes=2 epoch=6 rows=73916 loss=0.151782 train_acc=0.939418
+cal unfiltered {'n': 581, 'supported_gold': 293, 'accepted': 271, 'correct': 36, 'wrong': 235, 'refused': 310, 'program_exact': 35} checks {'native': 532, 'source': 542}
+gate None no admitted mode
+dev unfiltered {'n': 883, 'supported_gold': 475, 'accepted': 441, 'correct': 86, 'wrong': 355, 'refused': 442, 'program_exact': 82} checks {'native': 875, 'source': 882}
+gate None no admitted mode
+full preparation/fit/evaluation parity PASS
+UBSan dev predictions and verification index identical; 8 arithmetic controls PASS; 1424 independent source/arithmetic checks.
+Dev supported gold 475, both gold operands in top100 candidates 437; correct predicted op 355/441, supported-gold correct answers 85, outside supported-gold 1.
+Both model weights total 1048576 bytes. No official FinQA scorer run; no calibration gate met.
+eecf6e1b3cf66d653106077f62a45740d41db24dcc4d56e3fa1fabbfb652eecd  op.bin
+d472049a09786be2cbf584107b8c79bb8e71cfd2c03d3ea894c09f8f6b75ad75  operand.bin
+b5ad8b315adea959d6399f15b2371d0867328dda74571c3e57c87cfddb4b0c6e  op.weights
+a7ac6ee846db1fa59ab66efeb95edbbfe62166e5e09754697d2817c0e7535243  operand.weights
+addfe1269a3deb141261461ef195ba3bbbd9591c23aaeff8b746ea300d3e022d  selection.json
+ded1a876af253b97c7ade9ad8bd60550d74097c2957ad48a1fc5f6c19f3c4e35  cal-records.json
+5f92b6e4b9e8a4f16b1fbe29090e0ffc0005986f9094e93dae33848e79026bf6  dev-records.json
