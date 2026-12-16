@@ -1,0 +1,109 @@
+{
+  "load_ms": 549.1880879271775,
+  "groups": {
+    "snli": {
+      "sparse-all": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 0.130802,
+        "p95_ms": 0.19783199999999998,
+        "total_ms": 32.949446,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "parity": true
+      },
+      "context-all": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 0.40859199999999996,
+        "p95_ms": 0.52923855,
+        "total_ms": 100.533375,
+        "context_calls": 240,
+        "parse_calls": 0,
+        "parity": true
+      },
+      "context-guard": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 0.605936,
+        "p95_ms": 11.361661699999997,
+        "total_ms": 864.332029,
+        "context_calls": 240,
+        "parse_calls": 94,
+        "parity": true
+      },
+      "sparse-selected": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 0.150533,
+        "p95_ms": 0.22428139999999996,
+        "total_ms": 38.191786,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "parity": true
+      },
+      "context-selected": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 0.5057294999999999,
+        "p95_ms": 0.6651914499999999,
+        "total_ms": 122.715017,
+        "context_calls": 240,
+        "parse_calls": 0,
+        "parity": true
+      },
+      "full-guard-selected": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 0.6269914999999999,
+        "p95_ms": 11.561995999999999,
+        "total_ms": 789.363298,
+        "context_calls": 240,
+        "parse_calls": 74,
+        "parity": true
+      },
+      "router-selected": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 0.2081885,
+        "p95_ms": 0.6003575,
+        "total_ms": 68.258044,
+        "context_calls": 68,
+        "parse_calls": 0,
+        "parity": true
+      }
+    },
+    "hans": {
+      "sparse-all": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 0.120687,
+        "p95_ms": 0.176802,
+        "total_ms": 30.552783,
+        "context_calls": 0,
+        "parse_calls": 0,
+        "parity": true
+      },
+      "context-all": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 0.4101275,
+        "p95_ms": 0.53864,
+        "total_ms": 101.388454,
+        "context_calls": 240,
+        "parse_calls": 0,
+        "parity": true
+      },
+      "context-guard": {
+        "n": 120,
+        "repeats": 2,
+        "p50_ms": 4.725103,
+        "p95_ms": 5.75739045,
+        "total_ms": 1132.383637,
+        "context_calls": 240,
+        "parse_calls": 240,
+        "parity": true
+      }
+    }
+  }
+}
