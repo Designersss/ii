@@ -10,7 +10,7 @@
 | V2-01 Архитектура | Согласована и зафиксирована |
 | V2-02 Сильные эталоны | CPU A/B пилот; сильный эталон отложен до сравнения |
 | V2-03 Адаптивное ядро | Нативный цикл и первый обучаемый маршрутизатор PASS; выигрыша над эвристикой нет |
-| V2-04 Обучаемый смысл | HotpotQA новый блок: поиск 65/100 обоих документов, ответ 10/100; нужны декомпозиция вопроса и промежуточные отношения |
+| V2-04 Обучаемый смысл | BREAK структура плана 2025/3130; выборочно 1460/1840, привязка операндов и исполнение открыты |
 | V2-05 Приобретение навыков | Первый ограниченный синтез, проверка, версия и откат PASS |
 | V2-06 Модель мира | Первые приобретённые переходы и планирование 120/120 synthetic PASS |
 | V2-07 Независимая оценка | Сравнение моделей отложено, raw coverage gate не пройден |
@@ -227,3 +227,5 @@ V2-04 cross-sentence binding: [report](prototype/v2/discourse/README.md), #72. b
 V2-04 real document QA diagnostic: [report](prototype/v2/docqa/README.md), #72. HotpotQA distractor 200 train/100 validation fixed rows, simple vs learned retrieval with same answer head: both docs 36→52, support macro F1 48.49→54.85%, answer EM 9→13, joint EM 1→2. Learned comparison subset retrieval regresses (14→2/22 both docs); gold-support oracle only 18/100 exact. 200 source/score checks, weights/predictions reproduced byte-identically from fixed features; full feature regeneration not repeated. No promotion or native port, V2-07 external comparison NOT RUN, mass NO-GO. Next question-conditioned semantic relation/answer grounding and comparison reasoning.
 
 V2-04 question-conditioned reasoning pilot: [report](prototype/v2/reasonqa/README.md), #72. Frozen 200 train/100 reused dev/100 fresh HotpotQA validation (1200–1299). Both docs 55→65, comparison subset 10→21/23, support macro F1 52.04→55.57%, answer EM unchanged 10/100, joint 1→2. Date hypothesis dev 1/2 exact, heldout no applicable cases. 12 controls, 1800 repeated-config metric checks, weights/metrics/operations byte-identical replay from fixed features; no full feature regeneration. No promotion or native port, no external model comparison. Next explicit question decomposition and intermediate relation grounding supervision, not more ad hoc retrieval features. Mass NO-GO.
+
+V2-04 learned decomposition skeletons: [report](prototype/v2/decomposition/README.md), #72. BREAK QDMR-high-level 15784 fit/1719 calibration/3130 official dev. Majority/centroid/learned exact operator+dependency skeleton 833/1270/2025; margin1 frozen selective 1460/1840 accepted, 1290 refusals, 380 wrong. One normalized train/dev overlap excluded diagnostic 2024/3129 unfiltered. 20230 native/Python plan schedules, 48881 nodes, 10+5 controls, UBSan, full source-to-evaluation reproduction PASS. No literal operands, operation execution, answer or full QDMR metric, no default runtime promotion. Next ground intermediate arguments/relations and execute checked steps. V2-07 external comparisons NOT RUN, mass NO-GO.
