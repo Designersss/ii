@@ -1,0 +1,190 @@
+{
+  "controls": 7,
+  "train_rows": {
+    "0": 114655,
+    "1": 5097
+  },
+  "selection": {
+    "b": {
+      "selected": {
+        "threshold": 0.0,
+        "f1": 0.2671564940346242,
+        "exact": 145
+      },
+      "grid": [
+        {
+          "threshold": -2.0,
+          "f1": 0.25710790075947176,
+          "exact": 5
+        },
+        {
+          "threshold": -1.5,
+          "f1": 0.24715621514452898,
+          "exact": 14
+        },
+        {
+          "threshold": -1.0,
+          "f1": 0.24970938801833428,
+          "exact": 51
+        },
+        {
+          "threshold": -0.5,
+          "f1": 0.26101657107500176,
+          "exact": 106
+        },
+        {
+          "threshold": 0.0,
+          "f1": 0.2671564940346242,
+          "exact": 145
+        },
+        {
+          "threshold": 0.5,
+          "f1": 0.26500516734239604,
+          "exact": 155
+        },
+        {
+          "threshold": 1.0,
+          "f1": 0.2604340567612688,
+          "exact": 156
+        },
+        {
+          "threshold": 1.5,
+          "f1": 0.2604340567612688,
+          "exact": 156
+        },
+        {
+          "threshold": 2.0,
+          "f1": 0.2604340567612688,
+          "exact": 156
+        }
+      ]
+    },
+    "g": {
+      "selected": {
+        "threshold": 0.0,
+        "f1": 0.27070911837188966,
+        "exact": 147
+      },
+      "grid": [
+        {
+          "threshold": -2.0,
+          "f1": 0.25878033835103664,
+          "exact": 5
+        },
+        {
+          "threshold": -1.5,
+          "f1": 0.24962229849542034,
+          "exact": 15
+        },
+        {
+          "threshold": -1.0,
+          "f1": 0.2474952600946905,
+          "exact": 51
+        },
+        {
+          "threshold": -0.5,
+          "f1": 0.26828397441919977,
+          "exact": 108
+        },
+        {
+          "threshold": 0.0,
+          "f1": 0.27070911837188966,
+          "exact": 147
+        },
+        {
+          "threshold": 0.5,
+          "f1": 0.26842356308132603,
+          "exact": 155
+        },
+        {
+          "threshold": 1.0,
+          "f1": 0.2629382303839733,
+          "exact": 157
+        },
+        {
+          "threshold": 1.5,
+          "f1": 0.2604340567612688,
+          "exact": 156
+        },
+        {
+          "threshold": 2.0,
+          "f1": 0.2604340567612688,
+          "exact": 156
+        }
+      ]
+    }
+  },
+  "coverage": {
+    "anchor": 612,
+    "nonempty_edge_graph": 196,
+    "direct_nonempty": 23,
+    "closure_nonempty": 23,
+    "multi_step_questions": 0,
+    "gold_spans": 1928,
+    "candidate_gold": 1921
+  },
+  "weights": {
+    "b": "494b3180828ea43495ea02ebf03a35713f9bc40f9683aac4b98cd98e5fd36fa5",
+    "g": "b45735fdcd36d6ee69900bfed3fa80f314a2ee2ac44dbad08d30c10a97ad95cc"
+  },
+  "metrics": {
+    "order": {
+      "n": 849,
+      "macro_f1": 0.08950906004211953,
+      "exact": 0,
+      "wrong": 581,
+      "refused": 268,
+      "empty_prediction": 0,
+      "answer_span_recall": 0.370850622406639,
+      "digest": "e7f108550d82f7fc200df09b4ba145b203e62b0600edcd3cd4f8239de028fc0e"
+    },
+    "direct": {
+      "n": 849,
+      "macro_f1": 0.011313029334230748,
+      "exact": 2,
+      "wrong": 21,
+      "refused": 826,
+      "empty_prediction": 0,
+      "answer_span_recall": 0.00933609958506224,
+      "digest": "8dd0a1a04b9dd730f0606b09b69bb4d8fa20abb9538a40dcd381f75b8f465105"
+    },
+    "closure": {
+      "n": 849,
+      "macro_f1": 0.011313029334230748,
+      "exact": 2,
+      "wrong": 21,
+      "refused": 826,
+      "empty_prediction": 0,
+      "answer_span_recall": 0.00933609958506224,
+      "digest": "8dd0a1a04b9dd730f0606b09b69bb4d8fa20abb9538a40dcd381f75b8f465105"
+    },
+    "b": {
+      "n": 849,
+      "macro_f1": 0.22556611037176405,
+      "exact": 174,
+      "wrong": 675,
+      "refused": 0,
+      "empty_prediction": 731,
+      "answer_span_recall": 0.027489626556016597,
+      "digest": "73bf66dcffe78cce855f8a05a25465ce80639e060aecb77ff78d19b45f1e2706"
+    },
+    "g": {
+      "n": 849,
+      "macro_f1": 0.2340766745360385,
+      "exact": 178,
+      "wrong": 671,
+      "refused": 0,
+      "empty_prediction": 729,
+      "answer_span_recall": 0.03163900414937759,
+      "digest": "94217797476086f0fb0ba5ccd11fac1605007d622391ea735e6aaa7ae890eef2"
+    }
+  },
+  "paired_f1": {
+    "graph_minus_base": 0.008510564164274412,
+    "doc_bootstrap_95": [
+      0.0021322005688667123,
+      0.016065928307730674
+    ],
+    "documents": 79
+  }
+}
